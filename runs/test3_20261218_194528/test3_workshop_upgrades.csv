@@ -1,0 +1,65 @@
+round,city,workshop,old_level,new_level,cost,step1_pct,step2_pct
+1,Ragusa,Sawmill,1,2,400,100.0,100.0
+1,Genoa,Cannon Foundry,1,2,400,92.2719,92.2719
+1,Alexandria,Mill,1,2,400,75.9613,75.9613
+1,Naples,Presshouse,1,2,400,100.0,100.0
+1,Tunis,Kiln,1,2,400,100.0,100.0
+1,Barcelona,Weaver,1,2,400,30.2063,30.2063
+1,Venice,Carpenter / Shipyard,1,2,400,50.0,50.0
+1,Constantinople,Apothecary,1,2,400,50.0,50.0
+2,Barcelona,Spinner,1,2,400,75.58,86.0918
+2,Constantinople,Silk Weaver,1,2,400,50.0,66.6667
+2,Venice,Carpenter / Shipyard,2,3,900,50.0,33.3333
+2,Naples,Winery / Brewery,1,2,400,34.4334,51.2274
+2,Genoa,Cannon Foundry,2,3,900,90.8883,83.2984
+2,Alexandria,Bakery,1,2,400,36.9426,53.9534
+2,Tunis,Kiln,2,3,900,100.0,100.0
+2,Ragusa,Sawmill,2,3,900,100.0,100.0
+3,Genoa,Cannon Foundry,3,4,1800,35.1791,15.3191
+3,Naples,Presshouse,2,3,900,81.4454,81.4454
+3,Alexandria,Bakery,2,3,900,33.4256,33.4256
+3,Venice,Mint,1,2,400,50.0,75.0
+3,Constantinople,Silk Weaver,2,3,900,50.0,50.0
+3,Tunis,Kiln,3,4,1800,100.0,100.0
+3,Ragusa,Sawmill,3,4,1800,100.0,100.0
+3,Barcelona,Spinner,2,3,900,60.0701,60.0701
+4,Ragusa,Sawmill,4,5,3200,100.0,100.0
+4,Genoa,Smelter,1,2,400,100.0,100.0
+4,Venice,Mint,2,3,900,50.0,60.0
+4,Alexandria,Bakery,3,4,1800,37.4377,28.5172
+4,Constantinople,Apothecary,2,3,900,50.0,60.0
+4,Tunis,Kiln,4,5,3200,100.0,100.0
+4,Barcelona,Weaver,2,3,900,64.4621,73.1244
+4,Naples,Presshouse,3,4,1800,91.6133,87.9263
+5,Ragusa,Smithy,1,2,400,100.0,100.0
+5,Barcelona,Weaver,3,4,1800,73.0677,73.0677
+5,Naples,Presshouse,4,5,3200,97.9802,96.0403
+5,Genoa,Smelter,2,3,900,43.7175,60.8381
+5,Tunis,Tannery,1,2,400,100.0,100.0
+5,Alexandria,Mill,2,3,900,64.9702,78.7659
+5,Constantinople,Apothecary,3,4,1800,50.0,50.0
+5,Venice,Mint,3,4,1800,50.0,50.0
+6,Ragusa,Smithy,2,3,900,100.0,100.0
+6,Barcelona,Weaver,4,5,3200,78.6914,73.4727
+6,Alexandria,Bakery,4,5,3200,46.2333,39.2066
+6,Venice,Carpenter / Shipyard,3,4,1800,50.0,57.1429
+6,Constantinople,Silk Weaver,3,4,1800,50.0,57.1429
+6,Naples,Winery / Brewery,2,3,900,100.0,100.0
+6,Tunis,Tannery,2,3,900,100.0,100.0
+6,Genoa,Smelter,3,4,1800,59.1645,65.8913
+7,Venice,Carpenter / Shipyard,4,5,3200,50.0,50.0
+7,Alexandria,Mill,3,4,1800,100.0,100.0
+7,Barcelona,Spinner,3,4,1800,100.0,100.0
+7,Ragusa,Smithy,3,4,1800,100.0,100.0
+7,Tunis,Tannery,3,4,1800,100.0,100.0
+7,Constantinople,Apothecary,4,5,3200,50.0,50.0
+7,Genoa,Smelter,4,5,3200,78.7995,78.7995
+7,Naples,Winery / Brewery,3,4,1800,100.0,100.0
+8,Constantinople,Silk Weaver,4,5,3200,100.0,100.0
+8,Genoa,Cannon Foundry,4,5,3200,100.0,100.0
+8,Alexandria,Mill,4,5,3200,100.0,100.0
+8,Ragusa,Smithy,4,5,3200,100.0,100.0
+8,Tunis,Tannery,4,5,3200,100.0,100.0
+8,Venice,Mint,4,5,3200,100.0,100.0
+8,Naples,Winery / Brewery,4,5,3200,100.0,100.0
+8,Barcelona,Spinner,4,5,3200,100.0,100.0

@@ -1,0 +1,10 @@
+[
+  {"name":"Venice","population":1400,"wealth":1000000,"workshops":["Carpenter / Shipyard","Mint"],"rawGeneration":{"Silver Ore":4,"Olives":18},"x":770,"y":250},
+  {"name":"Genoa","population":1200,"wealth":1000000,"workshops":["Smelter","Cannon Foundry"],"rawGeneration":{"Tin & Copper":9,"Grain":45},"x":360,"y":205},
+  {"name":"Constantinople","population":1500,"wealth":1000000,"workshops":["Silk Weaver","Apothecary"],"rawGeneration":{"Raw Silk":6,"Barley":30},"x":1050,"y":275},
+  {"name":"Alexandria","population":1300,"wealth":1000000,"workshops":["Mill","Bakery"],"rawGeneration":{"Grain":45,"Copper Ore":13},"x":940,"y":550},
+  {"name":"Barcelona","population":1000,"wealth":1000000,"workshops":["Spinner","Weaver"],"rawGeneration":{"Wool":20,"Raw Hide":16},"x":180,"y":350},
+  {"name":"Naples","population":1100,"wealth":1000000,"workshops":["Presshouse","Winery / Brewery"],"rawGeneration":{"Grapes":26,"Iron Ore":18},"x":660,"y":410},
+  {"name":"Tunis","population":900,"wealth":1000000,"workshops":["Tannery","Kiln"],"rawGeneration":{"Clay":60,"Flax":12,"Linen Rags":20},"x":480,"y":510},
+  {"name":"Ragusa","population":800,"wealth":1000000,"workshops":["Sawmill","Smithy"],"rawGeneration":{"Timber":23,"Herbs":10,"Limestone":14},"x":820,"y":350}
+]
