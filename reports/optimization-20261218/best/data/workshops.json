@@ -1,0 +1,276 @@
+{
+  "upgradeLevels": [
+    {
+      "level": 1,
+      "quota": 25,
+      "cost": 0
+    },
+    {
+      "level": 2,
+      "quota": 43,
+      "cost": 400
+    },
+    {
+      "level": 3,
+      "quota": 68,
+      "cost": 900
+    },
+    {
+      "level": 4,
+      "quota": 99,
+      "cost": 1800
+    },
+    {
+      "level": 5,
+      "quota": 137,
+      "cost": 3200
+    }
+  ],
+  "workshops": [
+    {
+      "name": "Mill",
+      "recipes": [
+        [
+          "Grain",
+          "Flour",
+          2
+        ],
+        [
+          "Barley",
+          "Malt",
+          2
+        ],
+        [
+          "Herbs",
+          "Dried Herbs",
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Smelter",
+      "recipes": [
+        [
+          "Iron Ore",
+          "Wrought Iron",
+          2
+        ],
+        [
+          "Copper Ore",
+          "Copper",
+          2
+        ],
+        [
+          "Silver Ore",
+          "Silver",
+          2
+        ],
+        [
+          "Tin & Copper",
+          "Bronze",
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Sawmill",
+      "recipes": [
+        [
+          "Timber",
+          "Planks",
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Spinner",
+      "recipes": [
+        [
+          "Wool",
+          "Yarn",
+          2
+        ],
+        [
+          "Flax",
+          "Linen Thread",
+          2
+        ],
+        [
+          "Raw Silk",
+          "Silk Thread",
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Tannery",
+      "recipes": [
+        [
+          "Raw Hide",
+          "Leather",
+          2
+        ],
+        [
+          "Leather",
+          "Boots & Saddles",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Kiln",
+      "recipes": [
+        [
+          "Clay",
+          "Raw Vessels",
+          2
+        ],
+        [
+          "Raw Vessels",
+          "Pottery / Amphorae",
+          4
+        ],
+        [
+          "Limestone",
+          "Quicklime",
+          2
+        ],
+        [
+          "Quicklime",
+          "Mortar",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Presshouse",
+      "recipes": [
+        [
+          "Grapes",
+          "Must",
+          2
+        ],
+        [
+          "Olives",
+          "Olive Oil",
+          4
+        ],
+        [
+          "Linen Rags",
+          "Paper Pulp",
+          2
+        ],
+        [
+          "Paper Pulp",
+          "Paper",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Bakery",
+      "recipes": [
+        [
+          "Flour",
+          "Bread / Hardtack",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Winery / Brewery",
+      "recipes": [
+        [
+          "Must",
+          "Wine",
+          4
+        ],
+        [
+          "Malt",
+          "Ale",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Smithy",
+      "recipes": [
+        [
+          "Wrought Iron",
+          "Iron Tools",
+          4
+        ],
+        [
+          "Copper",
+          "Pots & Kettles",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Carpenter / Shipyard",
+      "recipes": [
+        [
+          "Planks",
+          "Furniture & Hull Parts",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Weaver",
+      "recipes": [
+        [
+          "Yarn",
+          "Wool Cloth",
+          4
+        ],
+        [
+          "Linen Thread",
+          "Linen Cloth / Sailcloth",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Apothecary",
+      "recipes": [
+        [
+          "Dried Herbs",
+          "Medicines & Salves",
+          6
+        ]
+      ]
+    },
+    {
+      "name": "Mint",
+      "recipes": [
+        [
+          "Silver",
+          "Silverware / Coins",
+          6
+        ]
+      ]
+    },
+    {
+      "name": "Cannon Foundry",
+      "recipes": [
+        [
+          "Bronze",
+          "Cannons & Bells",
+          6
+        ]
+      ]
+    },
+    {
+      "name": "Silk Weaver",
+      "recipes": [
+        [
+          "Silk Thread",
+          "Silk Cloth",
+          6
+        ]
+      ]
+    }
+  ]
+}

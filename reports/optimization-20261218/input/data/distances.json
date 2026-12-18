@@ -1,0 +1,10 @@
+{
+  "Venice":{"Venice":0,"Genoa":1100,"Constantinople":1650,"Alexandria":2150,"Barcelona":1800,"Naples":950,"Tunis":1250,"Ragusa":550},
+  "Genoa":{"Venice":1100,"Genoa":0,"Constantinople":2050,"Alexandria":2400,"Barcelona":750,"Naples":550,"Tunis":900,"Ragusa":1250},
+  "Constantinople":{"Venice":1650,"Genoa":2050,"Constantinople":0,"Alexandria":1350,"Barcelona":2450,"Naples":1450,"Tunis":1750,"Ragusa":1150},
+  "Alexandria":{"Venice":2150,"Genoa":2400,"Constantinople":1350,"Alexandria":0,"Barcelona":2750,"Naples":1850,"Tunis":1700,"Ragusa":1650},
+  "Barcelona":{"Venice":1800,"Genoa":750,"Constantinople":2450,"Alexandria":2750,"Barcelona":0,"Naples":1050,"Tunis":850,"Ragusa":1950},
+  "Naples":{"Venice":950,"Genoa":550,"Constantinople":1450,"Alexandria":1850,"Barcelona":1050,"Naples":0,"Tunis":550,"Ragusa":700},
+  "Tunis":{"Venice":1250,"Genoa":900,"Constantinople":1750,"Alexandria":1700,"Barcelona":850,"Naples":550,"Tunis":0,"Ragusa":1150},
+  "Ragusa":{"Venice":550,"Genoa":1250,"Constantinople":1150,"Alexandria":1650,"Barcelona":1950,"Naples":700,"Tunis":1150,"Ragusa":0}
+}

@@ -1,0 +1,3986 @@
+{
+  "candidates": 100,
+  "rounds": 200,
+  "seeds": [
+    42
+  ],
+  "search_seed": 2026,
+  "baseline": {
+    "score": 8.638640460451036,
+    "mean_fulfillment": 0.11438125894713279,
+    "worst_fulfillment": 0.008430361547590986,
+    "min_retention": 0.13333333333333333,
+    "floor_city_rounds": 904,
+    "total_trades": 13711,
+    "total_trade_units": 22030,
+    "cities": [
+      {
+        "city": "Venice",
+        "initial_population": 1400,
+        "final_population": 200,
+        "final_wealth": 0,
+        "mean_fulfillment": 0.008430361547590986,
+        "final_fulfillment": 0.0,
+        "floor_rounds": 102
+      },
+      {
+        "city": "Genoa",
+        "initial_population": 1200,
+        "final_population": 200,
+        "final_wealth": 0,
+        "mean_fulfillment": 0.017728455850427545,
+        "final_fulfillment": 0.0,
+        "floor_rounds": 110
+      },
+      {
+        "city": "Constantinople",
+        "initial_population": 1500,
+        "final_population": 200,
+        "final_wealth": 1,
+        "mean_fulfillment": 0.015843802447051285,
+        "final_fulfillment": 0.0,
+        "floor_rounds": 99
+      },
+      {
+        "city": "Alexandria",
+        "initial_population": 1300,
+        "final_population": 200,
+        "final_wealth": 5,
+        "mean_fulfillment": 0.3979835921075666,
+        "final_fulfillment": 0.4,
+        "floor_rounds": 106
+      },
+      {
+        "city": "Barcelona",
+        "initial_population": 1000,
+        "final_population": 200,
+        "final_wealth": 0,
+        "mean_fulfillment": 0.18463234947145157,
+        "final_fulfillment": 0.15384615384615385,
+        "floor_rounds": 119
+      },
+      {
+        "city": "Naples",
+        "initial_population": 1100,
+        "final_population": 200,
+        "final_wealth": 14,
+        "mean_fulfillment": 0.2157382444771866,
+        "final_fulfillment": 0.18518518518518517,
+        "floor_rounds": 114
+      },
+      {
+        "city": "Tunis",
+        "initial_population": 900,
+        "final_population": 200,
+        "final_wealth": 0,
+        "mean_fulfillment": 0.041010255918133114,
+        "final_fulfillment": 0.0,
+        "floor_rounds": 124
+      },
+      {
+        "city": "Ragusa",
+        "initial_population": 800,
+        "final_population": 200,
+        "final_wealth": 0,
+        "mean_fulfillment": 0.03368300975765459,
+        "final_fulfillment": 0.0,
+        "floor_rounds": 130
+      }
+    ],
+    "goods": [
+      {
+        "item": "Bread / Hardtack",
+        "demand": 28259,
+        "produced": 6000,
+        "consumed": 6389,
+        "traded": 2193
+      },
+      {
+        "item": "Ale",
+        "demand": 14179,
+        "produced": 8,
+        "consumed": 233,
+        "traded": 0
+      },
+      {
+        "item": "Wine",
+        "demand": 11969,
+        "produced": 24434,
+        "consumed": 2343,
+        "traded": 720
+      },
+      {
+        "item": "Wool Cloth",
+        "demand": 8241,
+        "produced": 1406,
+        "consumed": 1412,
+        "traded": 358
+      },
+      {
+        "item": "Linen Cloth / Sailcloth",
+        "demand": 7311,
+        "produced": 235,
+        "consumed": 351,
+        "traded": 0
+      },
+      {
+        "item": "Medicines & Salves",
+        "demand": 3384,
+        "produced": 8,
+        "consumed": 66,
+        "traded": 3
+      }
+    ],
+    "series": [
+      {
+        "round": 1,
+        "fulfillment": 0.9840672736535157,
+        "population": 9338,
+        "wealth": 2742
+      },
+      {
+        "round": 2,
+        "fulfillment": 0.21018459931418118,
+        "population": 9154,
+        "wealth": 1038
+      },
+      {
+        "round": 3,
+        "fulfillment": 0.1414258939497242,
+        "population": 8970,
+        "wealth": 923
+      },
+      {
+        "round": 4,
+        "fulfillment": 0.12183842175656237,
+        "population": 8791,
+        "wealth": 377
+      },
+      {
+        "round": 5,
+        "fulfillment": 0.14744764301403107,
+        "population": 8615,
+        "wealth": 1093
+      },
+      {
+        "round": 6,
+        "fulfillment": 0.121505921867617,
+        "population": 8443,
+        "wealth": 815
+      },
+      {
+        "round": 7,
+        "fulfillment": 0.1428879043365243,
+        "population": 8273,
+        "wealth": 1441
+      },
+      {
+        "round": 8,
+        "fulfillment": 0.16348016924030195,
+        "population": 8108,
+        "wealth": 1096
+      },
+      {
+        "round": 9,
+        "fulfillment": 0.1446721813001763,
+        "population": 7946,
+        "wealth": 716
+      },
+      {
+        "round": 10,
+        "fulfillment": 0.1448084164795395,
+        "population": 7787,
+        "wealth": 1267
+      },
+      {
+        "round": 11,
+        "fulfillment": 0.15689707961911947,
+        "population": 7631,
+        "wealth": 866
+      },
+      {
+        "round": 12,
+        "fulfillment": 0.1369362518212423,
+        "population": 7478,
+        "wealth": 1321
+      },
+      {
+        "round": 13,
+        "fulfillment": 0.16950517266969545,
+        "population": 7328,
+        "wealth": 907
+      },
+      {
+        "round": 14,
+        "fulfillment": 0.11179401888427334,
+        "population": 7181,
+        "wealth": 1310
+      },
+      {
+        "round": 15,
+        "fulfillment": 0.15239847271469453,
+        "population": 7038,
+        "wealth": 802
+      },
+      {
+        "round": 16,
+        "fulfillment": 0.13500326791588232,
+        "population": 6898,
+        "wealth": 1161
+      },
+      {
+        "round": 17,
+        "fulfillment": 0.1717770900813187,
+        "population": 6761,
+        "wealth": 1473
+      },
+      {
+        "round": 18,
+        "fulfillment": 0.14919513861638306,
+        "population": 6625,
+        "wealth": 831
+      },
+      {
+        "round": 19,
+        "fulfillment": 0.1443244487917333,
+        "population": 6492,
+        "wealth": 1164
+      },
+      {
+        "round": 20,
+        "fulfillment": 0.15042832749770418,
+        "population": 6362,
+        "wealth": 1413
+      },
+      {
+        "round": 21,
+        "fulfillment": 0.14988861892598068,
+        "population": 6235,
+        "wealth": 1623
+      },
+      {
+        "round": 22,
+        "fulfillment": 0.18467946541100264,
+        "population": 6110,
+        "wealth": 1779
+      },
+      {
+        "round": 23,
+        "fulfillment": 0.1961827196083753,
+        "population": 5987,
+        "wealth": 1927
+      },
+      {
+        "round": 24,
+        "fulfillment": 0.20688873810578134,
+        "population": 5867,
+        "wealth": 2012
+      },
+      {
+        "round": 25,
+        "fulfillment": 0.2232003811919664,
+        "population": 5750,
+        "wealth": 2071
+      },
+      {
+        "round": 26,
+        "fulfillment": 0.21325410385112248,
+        "population": 5635,
+        "wealth": 1274
+      },
+      {
+        "round": 27,
+        "fulfillment": 0.14810300668356935,
+        "population": 5523,
+        "wealth": 1385
+      },
+      {
+        "round": 28,
+        "fulfillment": 0.18166884018726837,
+        "population": 5412,
+        "wealth": 1470
+      },
+      {
+        "round": 29,
+        "fulfillment": 0.18312733850668628,
+        "population": 5304,
+        "wealth": 1526
+      },
+      {
+        "round": 30,
+        "fulfillment": 0.1858418069217871,
+        "population": 5198,
+        "wealth": 1601
+      },
+      {
+        "round": 31,
+        "fulfillment": 0.17487573418905655,
+        "population": 5094,
+        "wealth": 1621
+      },
+      {
+        "round": 32,
+        "fulfillment": 0.2027376895653398,
+        "population": 4992,
+        "wealth": 1633
+      },
+      {
+        "round": 33,
+        "fulfillment": 0.24306060953041253,
+        "population": 4892,
+        "wealth": 1659
+      },
+      {
+        "round": 34,
+        "fulfillment": 0.197442393728313,
+        "population": 4793,
+        "wealth": 1623
+      },
+      {
+        "round": 35,
+        "fulfillment": 0.22118985421265983,
+        "population": 4698,
+        "wealth": 1626
+      },
+      {
+        "round": 36,
+        "fulfillment": 0.18476348489890776,
+        "population": 4606,
+        "wealth": 1598
+      },
+      {
+        "round": 37,
+        "fulfillment": 0.1850693678998238,
+        "population": 4514,
+        "wealth": 1558
+      },
+      {
+        "round": 38,
+        "fulfillment": 0.21822685297514363,
+        "population": 4422,
+        "wealth": 1519
+      },
+      {
+        "round": 39,
+        "fulfillment": 0.18095691135943623,
+        "population": 4333,
+        "wealth": 1471
+      },
+      {
+        "round": 40,
+        "fulfillment": 0.1879327331412726,
+        "population": 4248,
+        "wealth": 1410
+      },
+      {
+        "round": 41,
+        "fulfillment": 0.20772547172046504,
+        "population": 4164,
+        "wealth": 1347
+      },
+      {
+        "round": 42,
+        "fulfillment": 0.20336757228443028,
+        "population": 4080,
+        "wealth": 1290
+      },
+      {
+        "round": 43,
+        "fulfillment": 0.18594229096827297,
+        "population": 3998,
+        "wealth": 1216
+      },
+      {
+        "round": 44,
+        "fulfillment": 0.22631478551159348,
+        "population": 3918,
+        "wealth": 1206
+      },
+      {
+        "round": 45,
+        "fulfillment": 0.1893853088950634,
+        "population": 3840,
+        "wealth": 1128
+      },
+      {
+        "round": 46,
+        "fulfillment": 0.18103177583006463,
+        "population": 3762,
+        "wealth": 1036
+      },
+      {
+        "round": 47,
+        "fulfillment": 0.16364310118297132,
+        "population": 3687,
+        "wealth": 949
+      },
+      {
+        "round": 48,
+        "fulfillment": 0.18029713479363105,
+        "population": 3614,
+        "wealth": 877
+      },
+      {
+        "round": 49,
+        "fulfillment": 0.1854023097472145,
+        "population": 3542,
+        "wealth": 810
+      },
+      {
+        "round": 50,
+        "fulfillment": 0.18336289173786408,
+        "population": 3471,
+        "wealth": 727
+      },
+      {
+        "round": 51,
+        "fulfillment": 0.16975298340929124,
+        "population": 3401,
+        "wealth": 658
+      },
+      {
+        "round": 52,
+        "fulfillment": 0.12601852666545854,
+        "population": 3333,
+        "wealth": 582
+      },
+      {
+        "round": 53,
+        "fulfillment": 0.14419915960903434,
+        "population": 3266,
+        "wealth": 508
+      },
+      {
+        "round": 54,
+        "fulfillment": 0.13164005710012205,
+        "population": 3200,
+        "wealth": 435
+      },
+      {
+        "round": 55,
+        "fulfillment": 0.13326652774229863,
+        "population": 3136,
+        "wealth": 362
+      },
+      {
+        "round": 56,
+        "fulfillment": 0.14486885464165708,
+        "population": 3073,
+        "wealth": 298
+      },
+      {
+        "round": 57,
+        "fulfillment": 0.12086191392168473,
+        "population": 3012,
+        "wealth": 237
+      },
+      {
+        "round": 58,
+        "fulfillment": 0.11231003431822181,
+        "population": 2951,
+        "wealth": 199
+      },
+      {
+        "round": 59,
+        "fulfillment": 0.11539561311607652,
+        "population": 2892,
+        "wealth": 134
+      },
+      {
+        "round": 60,
+        "fulfillment": 0.11503283120431941,
+        "population": 2834,
+        "wealth": 132
+      },
+      {
+        "round": 61,
+        "fulfillment": 0.11186269372845728,
+        "population": 2777,
+        "wealth": 110
+      },
+      {
+        "round": 62,
+        "fulfillment": 0.10962813766972096,
+        "population": 2722,
+        "wealth": 52
+      },
+      {
+        "round": 63,
+        "fulfillment": 0.10266047513803661,
+        "population": 2668,
+        "wealth": 75
+      },
+      {
+        "round": 64,
+        "fulfillment": 0.10655849424856485,
+        "population": 2614,
+        "wealth": 54
+      },
+      {
+        "round": 65,
+        "fulfillment": 0.097474128540305,
+        "population": 2561,
+        "wealth": 74
+      },
+      {
+        "round": 66,
+        "fulfillment": 0.10912204492367536,
+        "population": 2510,
+        "wealth": 63
+      },
+      {
+        "round": 67,
+        "fulfillment": 0.10242743660537851,
+        "population": 2460,
+        "wealth": 30
+      },
+      {
+        "round": 68,
+        "fulfillment": 0.10940782474704755,
+        "population": 2412,
+        "wealth": 40
+      },
+      {
+        "round": 69,
+        "fulfillment": 0.0983035876652898,
+        "population": 2364,
+        "wealth": 55
+      },
+      {
+        "round": 70,
+        "fulfillment": 0.10418424500881601,
+        "population": 2316,
+        "wealth": 76
+      },
+      {
+        "round": 71,
+        "fulfillment": 0.10123262506050963,
+        "population": 2270,
+        "wealth": 43
+      },
+      {
+        "round": 72,
+        "fulfillment": 0.10231841730156878,
+        "population": 2230,
+        "wealth": 38
+      },
+      {
+        "round": 73,
+        "fulfillment": 0.1037613295332548,
+        "population": 2190,
+        "wealth": 23
+      },
+      {
+        "round": 74,
+        "fulfillment": 0.09749150211083878,
+        "population": 2150,
+        "wealth": 54
+      },
+      {
+        "round": 75,
+        "fulfillment": 0.09183838318366448,
+        "population": 2111,
+        "wealth": 23
+      },
+      {
+        "round": 76,
+        "fulfillment": 0.09347831639287014,
+        "population": 2073,
+        "wealth": 23
+      },
+      {
+        "round": 77,
+        "fulfillment": 0.09292694854869732,
+        "population": 2039,
+        "wealth": 22
+      },
+      {
+        "round": 78,
+        "fulfillment": 0.09684312103666942,
+        "population": 2006,
+        "wealth": 19
+      },
+      {
+        "round": 79,
+        "fulfillment": 0.10161404607525297,
+        "population": 1974,
+        "wealth": 46
+      },
+      {
+        "round": 80,
+        "fulfillment": 0.0923408168020237,
+        "population": 1943,
+        "wealth": 91
+      },
+      {
+        "round": 81,
+        "fulfillment": 0.09433132227249874,
+        "population": 1912,
+        "wealth": 16
+      },
+      {
+        "round": 82,
+        "fulfillment": 0.09106544771018456,
+        "population": 1884,
+        "wealth": 77
+      },
+      {
+        "round": 83,
+        "fulfillment": 0.10161070161070161,
+        "population": 1858,
+        "wealth": 36
+      },
+      {
+        "round": 84,
+        "fulfillment": 0.1100855543043043,
+        "population": 1833,
+        "wealth": 19
+      },
+      {
+        "round": 85,
+        "fulfillment": 0.09505464565948438,
+        "population": 1808,
+        "wealth": 40
+      },
+      {
+        "round": 86,
+        "fulfillment": 0.08803130929791271,
+        "population": 1784,
+        "wealth": 43
+      },
+      {
+        "round": 87,
+        "fulfillment": 0.09213800904977376,
+        "population": 1764,
+        "wealth": 70
+      },
+      {
+        "round": 88,
+        "fulfillment": 0.09828930328930328,
+        "population": 1745,
+        "wealth": 21
+      },
+      {
+        "round": 89,
+        "fulfillment": 0.08978158156498674,
+        "population": 1726,
+        "wealth": 45
+      },
+      {
+        "round": 90,
+        "fulfillment": 0.08990758962950286,
+        "population": 1708,
+        "wealth": 66
+      },
+      {
+        "round": 91,
+        "fulfillment": 0.08795183404558404,
+        "population": 1692,
+        "wealth": 23
+      },
+      {
+        "round": 92,
+        "fulfillment": 0.08807784211010017,
+        "population": 1678,
+        "wealth": 24
+      },
+      {
+        "round": 93,
+        "fulfillment": 0.0921091811414392,
+        "population": 1664,
+        "wealth": 51
+      },
+      {
+        "round": 94,
+        "fulfillment": 0.09731227106227107,
+        "population": 1651,
+        "wealth": 27
+      },
+      {
+        "round": 95,
+        "fulfillment": 0.09797843599567738,
+        "population": 1640,
+        "wealth": 36
+      },
+      {
+        "round": 96,
+        "fulfillment": 0.08610576923076924,
+        "population": 1631,
+        "wealth": 28
+      },
+      {
+        "round": 97,
+        "fulfillment": 0.07923076923076923,
+        "population": 1623,
+        "wealth": 23
+      },
+      {
+        "round": 98,
+        "fulfillment": 0.08807692307692308,
+        "population": 1615,
+        "wealth": 40
+      },
+      {
+        "round": 99,
+        "fulfillment": 0.09083333333333334,
+        "population": 1610,
+        "wealth": 21
+      },
+      {
+        "round": 100,
+        "fulfillment": 0.09615384615384616,
+        "population": 1606,
+        "wealth": 26
+      },
+      {
+        "round": 101,
+        "fulfillment": 0.08814102564102565,
+        "population": 1602,
+        "wealth": 7
+      },
+      {
+        "round": 102,
+        "fulfillment": 0.09987179487179487,
+        "population": 1600,
+        "wealth": 39
+      },
+      {
+        "round": 103,
+        "fulfillment": 0.09437321937321938,
+        "population": 1600,
+        "wealth": 8
+      },
+      {
+        "round": 104,
+        "fulfillment": 0.08846153846153847,
+        "population": 1600,
+        "wealth": 50
+      },
+      {
+        "round": 105,
+        "fulfillment": 0.09131410256410256,
+        "population": 1600,
+        "wealth": 49
+      },
+      {
+        "round": 106,
+        "fulfillment": 0.09006410256410256,
+        "population": 1600,
+        "wealth": 31
+      },
+      {
+        "round": 107,
+        "fulfillment": 0.08814102564102565,
+        "population": 1600,
+        "wealth": 39
+      },
+      {
+        "round": 108,
+        "fulfillment": 0.09334935897435898,
+        "population": 1600,
+        "wealth": 24
+      },
+      {
+        "round": 109,
+        "fulfillment": 0.08583333333333333,
+        "population": 1600,
+        "wealth": 31
+      },
+      {
+        "round": 110,
+        "fulfillment": 0.09423076923076923,
+        "population": 1600,
+        "wealth": 33
+      },
+      {
+        "round": 111,
+        "fulfillment": 0.08814102564102565,
+        "population": 1600,
+        "wealth": 25
+      },
+      {
+        "round": 112,
+        "fulfillment": 0.09294871794871795,
+        "population": 1600,
+        "wealth": 31
+      },
+      {
+        "round": 113,
+        "fulfillment": 0.09403846153846154,
+        "population": 1600,
+        "wealth": 48
+      },
+      {
+        "round": 114,
+        "fulfillment": 0.09082621082621083,
+        "population": 1600,
+        "wealth": 18
+      },
+      {
+        "round": 115,
+        "fulfillment": 0.08770833333333333,
+        "population": 1600,
+        "wealth": 62
+      },
+      {
+        "round": 116,
+        "fulfillment": 0.08687500000000001,
+        "population": 1600,
+        "wealth": 9
+      },
+      {
+        "round": 117,
+        "fulfillment": 0.06,
+        "population": 1600,
+        "wealth": 48
+      },
+      {
+        "round": 118,
+        "fulfillment": 0.08582621082621084,
+        "population": 1600,
+        "wealth": 11
+      },
+      {
+        "round": 119,
+        "fulfillment": 0.095,
+        "population": 1600,
+        "wealth": 7
+      },
+      {
+        "round": 120,
+        "fulfillment": 0.0889102564102564,
+        "population": 1600,
+        "wealth": 14
+      },
+      {
+        "round": 121,
+        "fulfillment": 0.09591346153846154,
+        "population": 1600,
+        "wealth": 9
+      },
+      {
+        "round": 122,
+        "fulfillment": 0.08872685185185185,
+        "population": 1600,
+        "wealth": 25
+      },
+      {
+        "round": 123,
+        "fulfillment": 0.08351851851851852,
+        "population": 1600,
+        "wealth": 21
+      },
+      {
+        "round": 124,
+        "fulfillment": 0.08730769230769231,
+        "population": 1600,
+        "wealth": 18
+      },
+      {
+        "round": 125,
+        "fulfillment": 0.09211538461538461,
+        "population": 1600,
+        "wealth": 15
+      },
+      {
+        "round": 126,
+        "fulfillment": 0.09211538461538463,
+        "population": 1600,
+        "wealth": 37
+      },
+      {
+        "round": 127,
+        "fulfillment": 0.07846153846153847,
+        "population": 1600,
+        "wealth": 36
+      },
+      {
+        "round": 128,
+        "fulfillment": 0.09307692307692308,
+        "population": 1600,
+        "wealth": 20
+      },
+      {
+        "round": 129,
+        "fulfillment": 0.08533653846153846,
+        "population": 1600,
+        "wealth": 15
+      },
+      {
+        "round": 130,
+        "fulfillment": 0.1028846153846154,
+        "population": 1600,
+        "wealth": 31
+      },
+      {
+        "round": 131,
+        "fulfillment": 0.08923076923076922,
+        "population": 1600,
+        "wealth": 35
+      },
+      {
+        "round": 132,
+        "fulfillment": 0.09307692307692308,
+        "population": 1600,
+        "wealth": 13
+      },
+      {
+        "round": 133,
+        "fulfillment": 0.09495192307692307,
+        "population": 1600,
+        "wealth": 36
+      },
+      {
+        "round": 134,
+        "fulfillment": 0.09033653846153847,
+        "population": 1600,
+        "wealth": 32
+      },
+      {
+        "round": 135,
+        "fulfillment": 0.09884615384615385,
+        "population": 1600,
+        "wealth": 21
+      },
+      {
+        "round": 136,
+        "fulfillment": 0.0865954415954416,
+        "population": 1600,
+        "wealth": 11
+      },
+      {
+        "round": 137,
+        "fulfillment": 0.08653846153846154,
+        "population": 1600,
+        "wealth": 7
+      },
+      {
+        "round": 138,
+        "fulfillment": 0.09,
+        "population": 1600,
+        "wealth": 50
+      },
+      {
+        "round": 139,
+        "fulfillment": 0.09807692307692308,
+        "population": 1600,
+        "wealth": 17
+      },
+      {
+        "round": 140,
+        "fulfillment": 0.08653846153846154,
+        "population": 1600,
+        "wealth": 21
+      },
+      {
+        "round": 141,
+        "fulfillment": 0.08687500000000001,
+        "population": 1600,
+        "wealth": 23
+      },
+      {
+        "round": 142,
+        "fulfillment": 0.09211538461538463,
+        "population": 1600,
+        "wealth": 41
+      },
+      {
+        "round": 143,
+        "fulfillment": 0.08730769230769231,
+        "population": 1600,
+        "wealth": 22
+      },
+      {
+        "round": 144,
+        "fulfillment": 0.09866809116809117,
+        "population": 1600,
+        "wealth": 43
+      },
+      {
+        "round": 145,
+        "fulfillment": 0.09884615384615385,
+        "population": 1600,
+        "wealth": 10
+      },
+      {
+        "round": 146,
+        "fulfillment": 0.09,
+        "population": 1600,
+        "wealth": 27
+      },
+      {
+        "round": 147,
+        "fulfillment": 0.039230769230769236,
+        "population": 1600,
+        "wealth": 17
+      },
+      {
+        "round": 148,
+        "fulfillment": 0.08923076923076922,
+        "population": 1600,
+        "wealth": 23
+      },
+      {
+        "round": 149,
+        "fulfillment": 0.08499999999999999,
+        "population": 1600,
+        "wealth": 24
+      },
+      {
+        "round": 150,
+        "fulfillment": 0.09288461538461538,
+        "population": 1600,
+        "wealth": 23
+      },
+      {
+        "round": 151,
+        "fulfillment": 0.08923076923076924,
+        "population": 1600,
+        "wealth": 19
+      },
+      {
+        "round": 152,
+        "fulfillment": 0.09288461538461538,
+        "population": 1600,
+        "wealth": 37
+      },
+      {
+        "round": 153,
+        "fulfillment": 0.09211538461538461,
+        "population": 1600,
+        "wealth": 26
+      },
+      {
+        "round": 154,
+        "fulfillment": 0.08814102564102565,
+        "population": 1600,
+        "wealth": 38
+      },
+      {
+        "round": 155,
+        "fulfillment": 0.09314102564102564,
+        "population": 1600,
+        "wealth": 7
+      },
+      {
+        "round": 156,
+        "fulfillment": 0.091875,
+        "population": 1600,
+        "wealth": 20
+      },
+      {
+        "round": 157,
+        "fulfillment": 0.07288461538461538,
+        "population": 1600,
+        "wealth": 13
+      },
+      {
+        "round": 158,
+        "fulfillment": 0.09073539886039886,
+        "population": 1600,
+        "wealth": 22
+      },
+      {
+        "round": 159,
+        "fulfillment": 0.08923076923076924,
+        "population": 1600,
+        "wealth": 37
+      },
+      {
+        "round": 160,
+        "fulfillment": 0.08610576923076924,
+        "population": 1600,
+        "wealth": 28
+      },
+      {
+        "round": 161,
+        "fulfillment": 0.09314102564102564,
+        "population": 1600,
+        "wealth": 33
+      },
+      {
+        "round": 162,
+        "fulfillment": 0.09346153846153847,
+        "population": 1600,
+        "wealth": 21
+      },
+      {
+        "round": 163,
+        "fulfillment": 0.09083333333333334,
+        "population": 1600,
+        "wealth": 38
+      },
+      {
+        "round": 164,
+        "fulfillment": 0.09585648148148147,
+        "population": 1600,
+        "wealth": 26
+      },
+      {
+        "round": 165,
+        "fulfillment": 0.1049804131054131,
+        "population": 1600,
+        "wealth": 14
+      },
+      {
+        "round": 166,
+        "fulfillment": 0.08693910256410256,
+        "population": 1600,
+        "wealth": 26
+      },
+      {
+        "round": 167,
+        "fulfillment": 0.07288461538461538,
+        "population": 1600,
+        "wealth": 36
+      },
+      {
+        "round": 168,
+        "fulfillment": 0.09211538461538463,
+        "population": 1600,
+        "wealth": 35
+      },
+      {
+        "round": 169,
+        "fulfillment": 0.09168269230769231,
+        "population": 1600,
+        "wealth": 29
+      },
+      {
+        "round": 170,
+        "fulfillment": 0.09242877492877492,
+        "population": 1600,
+        "wealth": 12
+      },
+      {
+        "round": 171,
+        "fulfillment": 0.09307692307692308,
+        "population": 1600,
+        "wealth": 22
+      },
+      {
+        "round": 172,
+        "fulfillment": 0.09122685185185185,
+        "population": 1600,
+        "wealth": 15
+      },
+      {
+        "round": 173,
+        "fulfillment": 0.08423076923076923,
+        "population": 1600,
+        "wealth": 30
+      },
+      {
+        "round": 174,
+        "fulfillment": 0.09423076923076923,
+        "population": 1600,
+        "wealth": 35
+      },
+      {
+        "round": 175,
+        "fulfillment": 0.09480769230769232,
+        "population": 1600,
+        "wealth": 10
+      },
+      {
+        "round": 176,
+        "fulfillment": 0.08533653846153846,
+        "population": 1600,
+        "wealth": 22
+      },
+      {
+        "round": 177,
+        "fulfillment": 0.07448717948717948,
+        "population": 1600,
+        "wealth": 21
+      },
+      {
+        "round": 178,
+        "fulfillment": 0.08737891737891737,
+        "population": 1600,
+        "wealth": 27
+      },
+      {
+        "round": 179,
+        "fulfillment": 0.09064102564102564,
+        "population": 1600,
+        "wealth": 12
+      },
+      {
+        "round": 180,
+        "fulfillment": 0.09403846153846154,
+        "population": 1600,
+        "wealth": 36
+      },
+      {
+        "round": 181,
+        "fulfillment": 0.09423076923076923,
+        "population": 1600,
+        "wealth": 34
+      },
+      {
+        "round": 182,
+        "fulfillment": 0.095,
+        "population": 1600,
+        "wealth": 36
+      },
+      {
+        "round": 183,
+        "fulfillment": 0.09147435897435897,
+        "population": 1600,
+        "wealth": 20
+      },
+      {
+        "round": 184,
+        "fulfillment": 0.08903846153846154,
+        "population": 1600,
+        "wealth": 62
+      },
+      {
+        "round": 185,
+        "fulfillment": 0.09288461538461538,
+        "population": 1600,
+        "wealth": 39
+      },
+      {
+        "round": 186,
+        "fulfillment": 0.08923076923076924,
+        "population": 1600,
+        "wealth": 23
+      },
+      {
+        "round": 187,
+        "fulfillment": 0.07423076923076924,
+        "population": 1600,
+        "wealth": 24
+      },
+      {
+        "round": 188,
+        "fulfillment": 0.09083333333333334,
+        "population": 1600,
+        "wealth": 31
+      },
+      {
+        "round": 189,
+        "fulfillment": 0.09791666666666667,
+        "population": 1600,
+        "wealth": 11
+      },
+      {
+        "round": 190,
+        "fulfillment": 0.09903846153846153,
+        "population": 1600,
+        "wealth": 28
+      },
+      {
+        "round": 191,
+        "fulfillment": 0.08653846153846154,
+        "population": 1600,
+        "wealth": 23
+      },
+      {
+        "round": 192,
+        "fulfillment": 0.09150462962962963,
+        "population": 1600,
+        "wealth": 21
+      },
+      {
+        "round": 193,
+        "fulfillment": 0.09371794871794872,
+        "population": 1600,
+        "wealth": 43
+      },
+      {
+        "round": 194,
+        "fulfillment": 0.09535256410256411,
+        "population": 1600,
+        "wealth": 26
+      },
+      {
+        "round": 195,
+        "fulfillment": 0.0954861111111111,
+        "population": 1600,
+        "wealth": 13
+      },
+      {
+        "round": 196,
+        "fulfillment": 0.08346153846153846,
+        "population": 1600,
+        "wealth": 41
+      },
+      {
+        "round": 197,
+        "fulfillment": 0.09423076923076923,
+        "population": 1600,
+        "wealth": 28
+      },
+      {
+        "round": 198,
+        "fulfillment": 0.09769230769230769,
+        "population": 1600,
+        "wealth": 23
+      },
+      {
+        "round": 199,
+        "fulfillment": 0.08462428774928775,
+        "population": 1600,
+        "wealth": 24
+      },
+      {
+        "round": 200,
+        "fulfillment": 0.09237891737891737,
+        "population": 1600,
+        "wealth": 20
+      }
+    ]
+  },
+  "best": {
+    "candidate": 77,
+    "factors": {
+      "raw_factor": 0.250835409001616,
+      "quota_factor": 1.242325913387217,
+      "pp_factor": 1.635551696344301
+    },
+    "metrics": {
+      "score": 9.118589325935572,
+      "mean_fulfillment": 0.12304489019664483,
+      "worst_fulfillment": 0.009989271647888768,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 894,
+      "total_trades": 13145,
+      "total_trade_units": 21516,
+      "cities": [
+        {
+          "city": "Venice",
+          "initial_population": 1400,
+          "final_population": 200,
+          "final_wealth": 0,
+          "mean_fulfillment": 0.009989271647888768,
+          "final_fulfillment": 0.0,
+          "floor_rounds": 102
+        },
+        {
+          "city": "Genoa",
+          "initial_population": 1200,
+          "final_population": 200,
+          "final_wealth": 0,
+          "mean_fulfillment": 0.0190014985137195,
+          "final_fulfillment": 0.0,
+          "floor_rounds": 110
+        },
+        {
+          "city": "Constantinople",
+          "initial_population": 1500,
+          "final_population": 200,
+          "final_wealth": 1,
+          "mean_fulfillment": 0.01922982935049638,
+          "final_fulfillment": 0.0,
+          "floor_rounds": 99
+        },
+        {
+          "city": "Alexandria",
+          "initial_population": 1300,
+          "final_population": 200,
+          "final_wealth": 9,
+          "mean_fulfillment": 0.4136511551422272,
+          "final_fulfillment": 0.4,
+          "floor_rounds": 101
+        },
+        {
+          "city": "Barcelona",
+          "initial_population": 1000,
+          "final_population": 200,
+          "final_wealth": 0,
+          "mean_fulfillment": 0.19120907492794154,
+          "final_fulfillment": 0.15384615384615385,
+          "floor_rounds": 119
+        },
+        {
+          "city": "Naples",
+          "initial_population": 1100,
+          "final_population": 200,
+          "final_wealth": 4,
+          "mean_fulfillment": 0.23320649548118166,
+          "final_fulfillment": 0.18518518518518517,
+          "floor_rounds": 109
+        },
+        {
+          "city": "Tunis",
+          "initial_population": 900,
+          "final_population": 200,
+          "final_wealth": 7,
+          "mean_fulfillment": 0.05836922925966688,
+          "final_fulfillment": 0.0,
+          "floor_rounds": 124
+        },
+        {
+          "city": "Ragusa",
+          "initial_population": 800,
+          "final_population": 200,
+          "final_wealth": 0,
+          "mean_fulfillment": 0.03970256725003666,
+          "final_fulfillment": 0.0,
+          "floor_rounds": 130
+        }
+      ],
+      "goods": [
+        {
+          "item": "Bread / Hardtack",
+          "demand": 28436,
+          "produced": 47048,
+          "consumed": 6998,
+          "traded": 2640
+        },
+        {
+          "item": "Ale",
+          "demand": 14295,
+          "produced": 8,
+          "consumed": 233,
+          "traded": 0
+        },
+        {
+          "item": "Wine",
+          "demand": 12064,
+          "produced": 43651,
+          "consumed": 2582,
+          "traded": 924
+        },
+        {
+          "item": "Wool Cloth",
+          "demand": 8295,
+          "produced": 27295,
+          "consumed": 1652,
+          "traded": 597
+        },
+        {
+          "item": "Linen Cloth / Sailcloth",
+          "demand": 7356,
+          "produced": 248,
+          "consumed": 364,
+          "traded": 0
+        },
+        {
+          "item": "Medicines & Salves",
+          "demand": 3410,
+          "produced": 8,
+          "consumed": 66,
+          "traded": 3
+        }
+      ],
+      "series": [
+        {
+          "round": 1,
+          "fulfillment": 0.9840672736535157,
+          "population": 9338,
+          "wealth": 2758
+        },
+        {
+          "round": 2,
+          "fulfillment": 0.21217120645703832,
+          "population": 9154,
+          "wealth": 614
+        },
+        {
+          "round": 3,
+          "fulfillment": 0.14038908925969917,
+          "population": 8970,
+          "wealth": 1026
+        },
+        {
+          "round": 4,
+          "fulfillment": 0.14142132407678934,
+          "population": 8791,
+          "wealth": 478
+        },
+        {
+          "round": 5,
+          "fulfillment": 0.1435366337803584,
+          "population": 8615,
+          "wealth": 1193
+        },
+        {
+          "round": 6,
+          "fulfillment": 0.13811165706133827,
+          "population": 8443,
+          "wealth": 973
+        },
+        {
+          "round": 7,
+          "fulfillment": 0.1509495410832691,
+          "population": 8273,
+          "wealth": 720
+        },
+        {
+          "round": 8,
+          "fulfillment": 0.13536883095604982,
+          "population": 8108,
+          "wealth": 1320
+        },
+        {
+          "round": 9,
+          "fulfillment": 0.16760708789497994,
+          "population": 7946,
+          "wealth": 1031
+        },
+        {
+          "round": 10,
+          "fulfillment": 0.14852603088035507,
+          "population": 7787,
+          "wealth": 1530
+        },
+        {
+          "round": 11,
+          "fulfillment": 0.1904037951897673,
+          "population": 7631,
+          "wealth": 1109
+        },
+        {
+          "round": 12,
+          "fulfillment": 0.16595178204797478,
+          "population": 7478,
+          "wealth": 1554
+        },
+        {
+          "round": 13,
+          "fulfillment": 0.19423192610565157,
+          "population": 7328,
+          "wealth": 1070
+        },
+        {
+          "round": 14,
+          "fulfillment": 0.14039716958067638,
+          "population": 7181,
+          "wealth": 1456
+        },
+        {
+          "round": 15,
+          "fulfillment": 0.19545810298002167,
+          "population": 7038,
+          "wealth": 1782
+        },
+        {
+          "round": 16,
+          "fulfillment": 0.18339691398599806,
+          "population": 6898,
+          "wealth": 2043
+        },
+        {
+          "round": 17,
+          "fulfillment": 0.25262454309730814,
+          "population": 6761,
+          "wealth": 1407
+        },
+        {
+          "round": 18,
+          "fulfillment": 0.1646394693655642,
+          "population": 6625,
+          "wealth": 1678
+        },
+        {
+          "round": 19,
+          "fulfillment": 0.19268398434206385,
+          "population": 6492,
+          "wealth": 1910
+        },
+        {
+          "round": 20,
+          "fulfillment": 0.21203953632023123,
+          "population": 6380,
+          "wealth": 2106
+        },
+        {
+          "round": 21,
+          "fulfillment": 0.19419388168956792,
+          "population": 6253,
+          "wealth": 2234
+        },
+        {
+          "round": 22,
+          "fulfillment": 0.2554749684903931,
+          "population": 6128,
+          "wealth": 665
+        },
+        {
+          "round": 23,
+          "fulfillment": 0.18788246371112766,
+          "population": 6004,
+          "wealth": 950
+        },
+        {
+          "round": 24,
+          "fulfillment": 0.17330251376814068,
+          "population": 5884,
+          "wealth": 1166
+        },
+        {
+          "round": 25,
+          "fulfillment": 0.169095250131047,
+          "population": 5767,
+          "wealth": 1342
+        },
+        {
+          "round": 26,
+          "fulfillment": 0.18768916022144766,
+          "population": 5651,
+          "wealth": 1486
+        },
+        {
+          "round": 27,
+          "fulfillment": 0.18435085300904208,
+          "population": 5539,
+          "wealth": 1596
+        },
+        {
+          "round": 28,
+          "fulfillment": 0.1871290696279239,
+          "population": 5428,
+          "wealth": 1697
+        },
+        {
+          "round": 29,
+          "fulfillment": 0.2354793968182516,
+          "population": 5319,
+          "wealth": 1796
+        },
+        {
+          "round": 30,
+          "fulfillment": 0.21155201739448162,
+          "population": 5213,
+          "wealth": 1868
+        },
+        {
+          "round": 31,
+          "fulfillment": 0.1954821971883997,
+          "population": 5109,
+          "wealth": 1885
+        },
+        {
+          "round": 32,
+          "fulfillment": 0.22484207538730944,
+          "population": 5006,
+          "wealth": 1880
+        },
+        {
+          "round": 33,
+          "fulfillment": 0.27488707645697397,
+          "population": 4918,
+          "wealth": 1897
+        },
+        {
+          "round": 34,
+          "fulfillment": 0.223817571543584,
+          "population": 4819,
+          "wealth": 1873
+        },
+        {
+          "round": 35,
+          "fulfillment": 0.2419620444547684,
+          "population": 4735,
+          "wealth": 1879
+        },
+        {
+          "round": 36,
+          "fulfillment": 0.2100923304223866,
+          "population": 4641,
+          "wealth": 1854
+        },
+        {
+          "round": 37,
+          "fulfillment": 0.21443624908713782,
+          "population": 4562,
+          "wealth": 1815
+        },
+        {
+          "round": 38,
+          "fulfillment": 0.2536787336651062,
+          "population": 4494,
+          "wealth": 1809
+        },
+        {
+          "round": 39,
+          "fulfillment": 0.20969215461330548,
+          "population": 4404,
+          "wealth": 1762
+        },
+        {
+          "round": 40,
+          "fulfillment": 0.21448472746588118,
+          "population": 4317,
+          "wealth": 1704
+        },
+        {
+          "round": 41,
+          "fulfillment": 0.24139427174833455,
+          "population": 4231,
+          "wealth": 1669
+        },
+        {
+          "round": 42,
+          "fulfillment": 0.2365164537624738,
+          "population": 4169,
+          "wealth": 1628
+        },
+        {
+          "round": 43,
+          "fulfillment": 0.20254460613676462,
+          "population": 4097,
+          "wealth": 1544
+        },
+        {
+          "round": 44,
+          "fulfillment": 0.23886639638194265,
+          "population": 4015,
+          "wealth": 1551
+        },
+        {
+          "round": 45,
+          "fulfillment": 0.2066530334721608,
+          "population": 3935,
+          "wealth": 1471
+        },
+        {
+          "round": 46,
+          "fulfillment": 0.20347344014339447,
+          "population": 3855,
+          "wealth": 1369
+        },
+        {
+          "round": 47,
+          "fulfillment": 0.19452917856058047,
+          "population": 3778,
+          "wealth": 1273
+        },
+        {
+          "round": 48,
+          "fulfillment": 0.2208585427494809,
+          "population": 3703,
+          "wealth": 1192
+        },
+        {
+          "round": 49,
+          "fulfillment": 0.20315428781754502,
+          "population": 3629,
+          "wealth": 1120
+        },
+        {
+          "round": 50,
+          "fulfillment": 0.22158050649637745,
+          "population": 3567,
+          "wealth": 1030
+        },
+        {
+          "round": 51,
+          "fulfillment": 0.1981283309536714,
+          "population": 3495,
+          "wealth": 962
+        },
+        {
+          "round": 52,
+          "fulfillment": 0.15176999487483528,
+          "population": 3425,
+          "wealth": 882
+        },
+        {
+          "round": 53,
+          "fulfillment": 0.178774779228351,
+          "population": 3356,
+          "wealth": 796
+        },
+        {
+          "round": 54,
+          "fulfillment": 0.1696753477338859,
+          "population": 3288,
+          "wealth": 711
+        },
+        {
+          "round": 55,
+          "fulfillment": 0.17349896875556423,
+          "population": 3223,
+          "wealth": 629
+        },
+        {
+          "round": 56,
+          "fulfillment": 0.18434229506707836,
+          "population": 3159,
+          "wealth": 541
+        },
+        {
+          "round": 57,
+          "fulfillment": 0.14571236314195754,
+          "population": 3096,
+          "wealth": 466
+        },
+        {
+          "round": 58,
+          "fulfillment": 0.12180467201460814,
+          "population": 3034,
+          "wealth": 400
+        },
+        {
+          "round": 59,
+          "fulfillment": 0.1499705241615758,
+          "population": 2973,
+          "wealth": 320
+        },
+        {
+          "round": 60,
+          "fulfillment": 0.12588307731632678,
+          "population": 2913,
+          "wealth": 246
+        },
+        {
+          "round": 61,
+          "fulfillment": 0.11291338765290346,
+          "population": 2854,
+          "wealth": 186
+        },
+        {
+          "round": 62,
+          "fulfillment": 0.10992398810212765,
+          "population": 2798,
+          "wealth": 128
+        },
+        {
+          "round": 63,
+          "fulfillment": 0.1048805196599104,
+          "population": 2742,
+          "wealth": 90
+        },
+        {
+          "round": 64,
+          "fulfillment": 0.10856167793204763,
+          "population": 2687,
+          "wealth": 46
+        },
+        {
+          "round": 65,
+          "fulfillment": 0.09760178376906319,
+          "population": 2632,
+          "wealth": 83
+        },
+        {
+          "round": 66,
+          "fulfillment": 0.10541022955096241,
+          "population": 2579,
+          "wealth": 54
+        },
+        {
+          "round": 67,
+          "fulfillment": 0.10659513769773205,
+          "population": 2527,
+          "wealth": 109
+        },
+        {
+          "round": 68,
+          "fulfillment": 0.12687096288343894,
+          "population": 2478,
+          "wealth": 37
+        },
+        {
+          "round": 69,
+          "fulfillment": 0.10749414738566797,
+          "population": 2429,
+          "wealth": 86
+        },
+        {
+          "round": 70,
+          "fulfillment": 0.10122331704788806,
+          "population": 2381,
+          "wealth": 86
+        },
+        {
+          "round": 71,
+          "fulfillment": 0.10543740841358049,
+          "population": 2335,
+          "wealth": 38
+        },
+        {
+          "round": 72,
+          "fulfillment": 0.09537315040032432,
+          "population": 2293,
+          "wealth": 36
+        },
+        {
+          "round": 73,
+          "fulfillment": 0.10690282147449,
+          "population": 2251,
+          "wealth": 14
+        },
+        {
+          "round": 74,
+          "fulfillment": 0.09936138751730955,
+          "population": 2209,
+          "wealth": 44
+        },
+        {
+          "round": 75,
+          "fulfillment": 0.09581427038323591,
+          "population": 2168,
+          "wealth": 16
+        },
+        {
+          "round": 76,
+          "fulfillment": 0.09706672999325365,
+          "population": 2128,
+          "wealth": 35
+        },
+        {
+          "round": 77,
+          "fulfillment": 0.09250597423792038,
+          "population": 2094,
+          "wealth": 24
+        },
+        {
+          "round": 78,
+          "fulfillment": 0.09513888888888888,
+          "population": 2061,
+          "wealth": 43
+        },
+        {
+          "round": 79,
+          "fulfillment": 0.09965254348478032,
+          "population": 2029,
+          "wealth": 24
+        },
+        {
+          "round": 80,
+          "fulfillment": 0.09642989922595185,
+          "population": 1997,
+          "wealth": 69
+        },
+        {
+          "round": 81,
+          "fulfillment": 0.103293080611629,
+          "population": 1965,
+          "wealth": 45
+        },
+        {
+          "round": 82,
+          "fulfillment": 0.09325771381374098,
+          "population": 1935,
+          "wealth": 87
+        },
+        {
+          "round": 83,
+          "fulfillment": 0.10067567567567567,
+          "population": 1907,
+          "wealth": 55
+        },
+        {
+          "round": 84,
+          "fulfillment": 0.1031468968968969,
+          "population": 1880,
+          "wealth": 16
+        },
+        {
+          "round": 85,
+          "fulfillment": 0.0950689914051983,
+          "population": 1854,
+          "wealth": 50
+        },
+        {
+          "round": 86,
+          "fulfillment": 0.09645244461420932,
+          "population": 1829,
+          "wealth": 54
+        },
+        {
+          "round": 87,
+          "fulfillment": 0.10423723709569298,
+          "population": 1806,
+          "wealth": 69
+        },
+        {
+          "round": 88,
+          "fulfillment": 0.10065776815776815,
+          "population": 1783,
+          "wealth": 33
+        },
+        {
+          "round": 89,
+          "fulfillment": 0.08924278846153846,
+          "population": 1760,
+          "wealth": 60
+        },
+        {
+          "round": 90,
+          "fulfillment": 0.09417648883374691,
+          "population": 1737,
+          "wealth": 70
+        },
+        {
+          "round": 91,
+          "fulfillment": 0.0950426345234813,
+          "population": 1716,
+          "wealth": 37
+        },
+        {
+          "round": 92,
+          "fulfillment": 0.09329078051269374,
+          "population": 1700,
+          "wealth": 19
+        },
+        {
+          "round": 93,
+          "fulfillment": 0.09903225806451613,
+          "population": 1685,
+          "wealth": 49
+        },
+        {
+          "round": 94,
+          "fulfillment": 0.0933974358974359,
+          "population": 1671,
+          "wealth": 59
+        },
+        {
+          "round": 95,
+          "fulfillment": 0.09331094831094831,
+          "population": 1658,
+          "wealth": 22
+        },
+        {
+          "round": 96,
+          "fulfillment": 0.0946937321937322,
+          "population": 1645,
+          "wealth": 30
+        },
+        {
+          "round": 97,
+          "fulfillment": 0.09515669515669516,
+          "population": 1633,
+          "wealth": 25
+        },
+        {
+          "round": 98,
+          "fulfillment": 0.08629629629629629,
+          "population": 1621,
+          "wealth": 31
+        },
+        {
+          "round": 99,
+          "fulfillment": 0.09564102564102564,
+          "population": 1612,
+          "wealth": 37
+        },
+        {
+          "round": 100,
+          "fulfillment": 0.08956552706552706,
+          "population": 1606,
+          "wealth": 34
+        },
+        {
+          "round": 101,
+          "fulfillment": 0.08814102564102565,
+          "population": 1602,
+          "wealth": 23
+        },
+        {
+          "round": 102,
+          "fulfillment": 0.09487179487179487,
+          "population": 1600,
+          "wealth": 34
+        },
+        {
+          "round": 103,
+          "fulfillment": 0.09437321937321938,
+          "population": 1600,
+          "wealth": 17
+        },
+        {
+          "round": 104,
+          "fulfillment": 0.0936698717948718,
+          "population": 1600,
+          "wealth": 43
+        },
+        {
+          "round": 105,
+          "fulfillment": 0.09131410256410256,
+          "population": 1600,
+          "wealth": 25
+        },
+        {
+          "round": 106,
+          "fulfillment": 0.0952724358974359,
+          "population": 1600,
+          "wealth": 37
+        },
+        {
+          "round": 107,
+          "fulfillment": 0.09294871794871795,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 108,
+          "fulfillment": 0.08854166666666666,
+          "population": 1600,
+          "wealth": 15
+        },
+        {
+          "round": 109,
+          "fulfillment": 0.08583333333333333,
+          "population": 1600,
+          "wealth": 20
+        },
+        {
+          "round": 110,
+          "fulfillment": 0.08923076923076924,
+          "population": 1600,
+          "wealth": 40
+        },
+        {
+          "round": 111,
+          "fulfillment": 0.08814102564102565,
+          "population": 1600,
+          "wealth": 27
+        },
+        {
+          "round": 112,
+          "fulfillment": 0.09334935897435898,
+          "population": 1600,
+          "wealth": 25
+        },
+        {
+          "round": 113,
+          "fulfillment": 0.08423076923076923,
+          "population": 1600,
+          "wealth": 53
+        },
+        {
+          "round": 114,
+          "fulfillment": 0.08582621082621084,
+          "population": 1600,
+          "wealth": 17
+        },
+        {
+          "round": 115,
+          "fulfillment": 0.09270833333333334,
+          "population": 1600,
+          "wealth": 49
+        },
+        {
+          "round": 116,
+          "fulfillment": 0.091875,
+          "population": 1600,
+          "wealth": 9
+        },
+        {
+          "round": 117,
+          "fulfillment": 0.1,
+          "population": 1600,
+          "wealth": 56
+        },
+        {
+          "round": 118,
+          "fulfillment": 0.09082621082621083,
+          "population": 1600,
+          "wealth": 17
+        },
+        {
+          "round": 119,
+          "fulfillment": 0.095,
+          "population": 1600,
+          "wealth": 21
+        },
+        {
+          "round": 120,
+          "fulfillment": 0.09911858974358975,
+          "population": 1600,
+          "wealth": 12
+        },
+        {
+          "round": 121,
+          "fulfillment": 0.09591346153846154,
+          "population": 1600,
+          "wealth": 17
+        },
+        {
+          "round": 122,
+          "fulfillment": 0.08351851851851852,
+          "population": 1600,
+          "wealth": 33
+        },
+        {
+          "round": 123,
+          "fulfillment": 0.08351851851851852,
+          "population": 1600,
+          "wealth": 16
+        },
+        {
+          "round": 124,
+          "fulfillment": 0.09230769230769231,
+          "population": 1600,
+          "wealth": 14
+        },
+        {
+          "round": 125,
+          "fulfillment": 0.09692307692307692,
+          "population": 1600,
+          "wealth": 29
+        },
+        {
+          "round": 126,
+          "fulfillment": 0.09711538461538462,
+          "population": 1600,
+          "wealth": 37
+        },
+        {
+          "round": 127,
+          "fulfillment": 0.09328525641025641,
+          "population": 1600,
+          "wealth": 34
+        },
+        {
+          "round": 128,
+          "fulfillment": 0.09307692307692308,
+          "population": 1600,
+          "wealth": 22
+        },
+        {
+          "round": 129,
+          "fulfillment": 0.09033653846153847,
+          "population": 1600,
+          "wealth": 35
+        },
+        {
+          "round": 130,
+          "fulfillment": 0.09807692307692309,
+          "population": 1600,
+          "wealth": 30
+        },
+        {
+          "round": 131,
+          "fulfillment": 0.08923076923076922,
+          "population": 1600,
+          "wealth": 47
+        },
+        {
+          "round": 132,
+          "fulfillment": 0.09828525641025641,
+          "population": 1600,
+          "wealth": 23
+        },
+        {
+          "round": 133,
+          "fulfillment": 0.09495192307692307,
+          "population": 1600,
+          "wealth": 49
+        },
+        {
+          "round": 134,
+          "fulfillment": 0.08533653846153846,
+          "population": 1600,
+          "wealth": 19
+        },
+        {
+          "round": 135,
+          "fulfillment": 0.09403846153846154,
+          "population": 1600,
+          "wealth": 31
+        },
+        {
+          "round": 136,
+          "fulfillment": 0.0865954415954416,
+          "population": 1600,
+          "wealth": 18
+        },
+        {
+          "round": 137,
+          "fulfillment": 0.09653846153846155,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 138,
+          "fulfillment": 0.095,
+          "population": 1600,
+          "wealth": 38
+        },
+        {
+          "round": 139,
+          "fulfillment": 0.09326923076923077,
+          "population": 1600,
+          "wealth": 12
+        },
+        {
+          "round": 140,
+          "fulfillment": 0.08653846153846154,
+          "population": 1600,
+          "wealth": 9
+        },
+        {
+          "round": 141,
+          "fulfillment": 0.08687500000000001,
+          "population": 1600,
+          "wealth": 38
+        },
+        {
+          "round": 142,
+          "fulfillment": 0.09211538461538463,
+          "population": 1600,
+          "wealth": 46
+        },
+        {
+          "round": 143,
+          "fulfillment": 0.09692307692307693,
+          "population": 1600,
+          "wealth": 22
+        },
+        {
+          "round": 144,
+          "fulfillment": 0.10347578347578348,
+          "population": 1600,
+          "wealth": 40
+        },
+        {
+          "round": 145,
+          "fulfillment": 0.09884615384615385,
+          "population": 1600,
+          "wealth": 24
+        },
+        {
+          "round": 146,
+          "fulfillment": 0.09480769230769232,
+          "population": 1600,
+          "wealth": 18
+        },
+        {
+          "round": 147,
+          "fulfillment": 0.08730769230769231,
+          "population": 1600,
+          "wealth": 42
+        },
+        {
+          "round": 148,
+          "fulfillment": 0.09403846153846154,
+          "population": 1600,
+          "wealth": 34
+        },
+        {
+          "round": 149,
+          "fulfillment": 0.09,
+          "population": 1600,
+          "wealth": 33
+        },
+        {
+          "round": 150,
+          "fulfillment": 0.09751424501424502,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 151,
+          "fulfillment": 0.09923076923076923,
+          "population": 1600,
+          "wealth": 25
+        },
+        {
+          "round": 152,
+          "fulfillment": 0.09288461538461538,
+          "population": 1600,
+          "wealth": 31
+        },
+        {
+          "round": 153,
+          "fulfillment": 0.10173076923076924,
+          "population": 1600,
+          "wealth": 30
+        },
+        {
+          "round": 154,
+          "fulfillment": 0.08814102564102565,
+          "population": 1600,
+          "wealth": 42
+        },
+        {
+          "round": 155,
+          "fulfillment": 0.09314102564102564,
+          "population": 1600,
+          "wealth": 9
+        },
+        {
+          "round": 156,
+          "fulfillment": 0.09150462962962963,
+          "population": 1600,
+          "wealth": 15
+        },
+        {
+          "round": 157,
+          "fulfillment": 0.09211538461538463,
+          "population": 1600,
+          "wealth": 5
+        },
+        {
+          "round": 158,
+          "fulfillment": 0.08610576923076924,
+          "population": 1600,
+          "wealth": 21
+        },
+        {
+          "round": 159,
+          "fulfillment": 0.09423076923076923,
+          "population": 1600,
+          "wealth": 48
+        },
+        {
+          "round": 160,
+          "fulfillment": 0.08610576923076924,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 161,
+          "fulfillment": 0.09814102564102564,
+          "population": 1600,
+          "wealth": 55
+        },
+        {
+          "round": 162,
+          "fulfillment": 0.08846153846153847,
+          "population": 1600,
+          "wealth": 31
+        },
+        {
+          "round": 163,
+          "fulfillment": 0.09083333333333334,
+          "population": 1600,
+          "wealth": 49
+        },
+        {
+          "round": 164,
+          "fulfillment": 0.09085648148148148,
+          "population": 1600,
+          "wealth": 25
+        },
+        {
+          "round": 165,
+          "fulfillment": 0.09977207977207977,
+          "population": 1600,
+          "wealth": 6
+        },
+        {
+          "round": 166,
+          "fulfillment": 0.08693910256410256,
+          "population": 1600,
+          "wealth": 16
+        },
+        {
+          "round": 167,
+          "fulfillment": 0.09730769230769232,
+          "population": 1600,
+          "wealth": 21
+        },
+        {
+          "round": 168,
+          "fulfillment": 0.09211538461538463,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 169,
+          "fulfillment": 0.09168269230769231,
+          "population": 1600,
+          "wealth": 26
+        },
+        {
+          "round": 170,
+          "fulfillment": 0.08742877492877493,
+          "population": 1600,
+          "wealth": 18
+        },
+        {
+          "round": 171,
+          "fulfillment": 0.08807692307692308,
+          "population": 1600,
+          "wealth": 17
+        },
+        {
+          "round": 172,
+          "fulfillment": 0.08622685185185185,
+          "population": 1600,
+          "wealth": 13
+        },
+        {
+          "round": 173,
+          "fulfillment": 0.08423076923076923,
+          "population": 1600,
+          "wealth": 30
+        },
+        {
+          "round": 174,
+          "fulfillment": 0.09423076923076923,
+          "population": 1600,
+          "wealth": 45
+        },
+        {
+          "round": 175,
+          "fulfillment": 0.09443732193732193,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 176,
+          "fulfillment": 0.08533653846153846,
+          "population": 1600,
+          "wealth": 29
+        },
+        {
+          "round": 177,
+          "fulfillment": 0.0889102564102564,
+          "population": 1600,
+          "wealth": 26
+        },
+        {
+          "round": 178,
+          "fulfillment": 0.09700854700854701,
+          "population": 1600,
+          "wealth": 26
+        },
+        {
+          "round": 179,
+          "fulfillment": 0.09544871794871795,
+          "population": 1600,
+          "wealth": 27
+        },
+        {
+          "round": 180,
+          "fulfillment": 0.09403846153846154,
+          "population": 1600,
+          "wealth": 37
+        },
+        {
+          "round": 181,
+          "fulfillment": 0.09423076923076923,
+          "population": 1600,
+          "wealth": 29
+        },
+        {
+          "round": 182,
+          "fulfillment": 0.09,
+          "population": 1600,
+          "wealth": 24
+        },
+        {
+          "round": 183,
+          "fulfillment": 0.08666666666666667,
+          "population": 1600,
+          "wealth": 15
+        },
+        {
+          "round": 184,
+          "fulfillment": 0.08903846153846154,
+          "population": 1600,
+          "wealth": 44
+        },
+        {
+          "round": 185,
+          "fulfillment": 0.08807692307692308,
+          "population": 1600,
+          "wealth": 37
+        },
+        {
+          "round": 186,
+          "fulfillment": 0.08923076923076924,
+          "population": 1600,
+          "wealth": 22
+        },
+        {
+          "round": 187,
+          "fulfillment": 0.09884615384615385,
+          "population": 1600,
+          "wealth": 39
+        },
+        {
+          "round": 188,
+          "fulfillment": 0.09064102564102564,
+          "population": 1600,
+          "wealth": 54
+        },
+        {
+          "round": 189,
+          "fulfillment": 0.09291666666666666,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 190,
+          "fulfillment": 0.09384615384615384,
+          "population": 1600,
+          "wealth": 24
+        },
+        {
+          "round": 191,
+          "fulfillment": 0.09153846153846154,
+          "population": 1600,
+          "wealth": 42
+        },
+        {
+          "round": 192,
+          "fulfillment": 0.08687500000000001,
+          "population": 1600,
+          "wealth": 35
+        },
+        {
+          "round": 193,
+          "fulfillment": 0.09371794871794872,
+          "population": 1600,
+          "wealth": 49
+        },
+        {
+          "round": 194,
+          "fulfillment": 0.09535256410256411,
+          "population": 1600,
+          "wealth": 45
+        },
+        {
+          "round": 195,
+          "fulfillment": 0.0954861111111111,
+          "population": 1600,
+          "wealth": 19
+        },
+        {
+          "round": 196,
+          "fulfillment": 0.09347756410256411,
+          "population": 1600,
+          "wealth": 31
+        },
+        {
+          "round": 197,
+          "fulfillment": 0.08923076923076924,
+          "population": 1600,
+          "wealth": 21
+        },
+        {
+          "round": 198,
+          "fulfillment": 0.09288461538461538,
+          "population": 1600,
+          "wealth": 35
+        },
+        {
+          "round": 199,
+          "fulfillment": 0.09443198005698006,
+          "population": 1600,
+          "wealth": 28
+        },
+        {
+          "round": 200,
+          "fulfillment": 0.09237891737891737,
+          "population": 1600,
+          "wealth": 21
+        }
+      ]
+    },
+    "seed_metrics": [
+      {
+        "seed": 42,
+        "score": 9.118589325935572,
+        "mean_fulfillment": 0.12304489019664483,
+        "worst_fulfillment": 0.009989271647888768,
+        "min_retention": 0.13333333333333333
+      }
+    ]
+  },
+  "rankings": [
+    {
+      "candidate": 77,
+      "raw_factor": 0.250835409001616,
+      "quota_factor": 1.242325913387217,
+      "pp_factor": 1.635551696344301,
+      "score": 9.118589325935572,
+      "mean_fulfillment": 0.12304489019664483,
+      "worst_fulfillment": 0.009989271647888768,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 894,
+      "total_trades": 13145,
+      "total_trade_units": 21516
+    },
+    {
+      "candidate": 53,
+      "raw_factor": 0.3725099513692616,
+      "quota_factor": 2.98680308365017,
+      "pp_factor": 3.051937489585437,
+      "score": 9.0223900095469,
+      "mean_fulfillment": 0.12075707978886216,
+      "worst_fulfillment": 0.010595645114570819,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 12481,
+      "total_trade_units": 19898
+    },
+    {
+      "candidate": 70,
+      "raw_factor": 0.3871264913048805,
+      "quota_factor": 2.1801598839878364,
+      "pp_factor": 3.2305438674365594,
+      "score": 9.013532460274028,
+      "mean_fulfillment": 0.1206243217919031,
+      "worst_fulfillment": 0.010521656800406901,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 12513,
+      "total_trade_units": 19936
+    },
+    {
+      "candidate": 81,
+      "raw_factor": 0.41912154757788866,
+      "quota_factor": 1.1585094993126335,
+      "pp_factor": 2.4473368466183514,
+      "score": 8.958153421858535,
+      "mean_fulfillment": 0.12051854268194535,
+      "worst_fulfillment": 0.00885198736981998,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 898,
+      "total_trades": 13386,
+      "total_trade_units": 21899
+    },
+    {
+      "candidate": 12,
+      "raw_factor": 0.5555790652382875,
+      "quota_factor": 3.7249101489807996,
+      "pp_factor": 2.6766408218527387,
+      "score": 8.949492970407782,
+      "mean_fulfillment": 0.11976488924433912,
+      "worst_fulfillment": 0.00981939471747199,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 13225,
+      "total_trade_units": 21258
+    },
+    {
+      "candidate": 89,
+      "raw_factor": 0.3197206368209724,
+      "quota_factor": 1.5967802995860942,
+      "pp_factor": 1.1763525381234199,
+      "score": 8.947119019611147,
+      "mean_fulfillment": 0.12033251943548168,
+      "worst_fulfillment": 0.008794212705679904,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 898,
+      "total_trades": 13497,
+      "total_trade_units": 22028
+    },
+    {
+      "candidate": 21,
+      "raw_factor": 0.3925474205557416,
+      "quota_factor": 0.9646725502036263,
+      "pp_factor": 2.175387644992443,
+      "score": 8.84737296373275,
+      "mean_fulfillment": 0.11785543955806693,
+      "worst_fulfillment": 0.009597810638757883,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13211,
+      "total_trade_units": 21082
+    },
+    {
+      "candidate": 92,
+      "raw_factor": 0.4794509304654642,
+      "quota_factor": 1.0939221574884124,
+      "pp_factor": 2.9403622629393227,
+      "score": 8.81686836753875,
+      "mean_fulfillment": 0.11747462502645828,
+      "worst_fulfillment": 0.00921568165163896,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13164,
+      "total_trade_units": 21086
+    },
+    {
+      "candidate": 10,
+      "raw_factor": 0.9721383588838052,
+      "quota_factor": 2.319892622956964,
+      "pp_factor": 1.574316699806071,
+      "score": 8.804379813250515,
+      "mean_fulfillment": 0.11718464448801423,
+      "worst_fulfillment": 0.009282697406104563,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13686,
+      "total_trade_units": 22086
+    },
+    {
+      "candidate": 52,
+      "raw_factor": 0.5847429744557362,
+      "quota_factor": 2.296822953383817,
+      "pp_factor": 2.7627345023798555,
+      "score": 8.79978779780594,
+      "mean_fulfillment": 0.11690770019864702,
+      "worst_fulfillment": 0.009591204040230807,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13249,
+      "total_trade_units": 20995
+    },
+    {
+      "candidate": 83,
+      "raw_factor": 0.5032298436639423,
+      "quota_factor": 1.112943835569267,
+      "pp_factor": 2.897430605118669,
+      "score": 8.778306509721903,
+      "mean_fulfillment": 0.11649684696194744,
+      "worst_fulfillment": 0.009559916498595472,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13203,
+      "total_trade_units": 21156
+    },
+    {
+      "candidate": 25,
+      "raw_factor": 0.44620072734213845,
+      "quota_factor": 0.5629693154782693,
+      "pp_factor": 2.0646666271676435,
+      "score": 8.765695746912137,
+      "mean_fulfillment": 0.11629651531963797,
+      "worst_fulfillment": 0.009473443808785675,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13501,
+      "total_trade_units": 21892
+    },
+    {
+      "candidate": 41,
+      "raw_factor": 1.330814602563688,
+      "quota_factor": 2.0577940311744722,
+      "pp_factor": 3.7804192775927197,
+      "score": 8.761007985817315,
+      "mean_fulfillment": 0.11641533282571809,
+      "worst_fulfillment": 0.009119155928824786,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13482,
+      "total_trade_units": 21838
+    },
+    {
+      "candidate": 5,
+      "raw_factor": 0.3657552143454121,
+      "quota_factor": 3.232498548918628,
+      "pp_factor": 1.318460973871379,
+      "score": 8.760125908338336,
+      "mean_fulfillment": 0.11669946376448981,
+      "worst_fulfillment": 0.008616201781572668,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13289,
+      "total_trade_units": 21125
+    },
+    {
+      "candidate": 55,
+      "raw_factor": 3.772301793695377,
+      "quota_factor": 3.5052605999798403,
+      "pp_factor": 3.3428738295703315,
+      "score": 8.756187424790413,
+      "mean_fulfillment": 0.11615111182066,
+      "worst_fulfillment": 0.009398838903024927,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 13749,
+      "total_trade_units": 22250
+    },
+    {
+      "candidate": 37,
+      "raw_factor": 0.8452870991913539,
+      "quota_factor": 1.8056316105352834,
+      "pp_factor": 3.142884562844874,
+      "score": 8.753820434667242,
+      "mean_fulfillment": 0.11634658286301619,
+      "worst_fulfillment": 0.008994154161658871,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13310,
+      "total_trade_units": 21241
+    },
+    {
+      "candidate": 60,
+      "raw_factor": 1.011739987139427,
+      "quota_factor": 0.7982616136988102,
+      "pp_factor": 1.4099787638425516,
+      "score": 8.752467274423907,
+      "mean_fulfillment": 0.11593116436262607,
+      "worst_fulfillment": 0.009641412987531206,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13781,
+      "total_trade_units": 22240
+    },
+    {
+      "candidate": 28,
+      "raw_factor": 0.268219826077176,
+      "quota_factor": 2.678380454424161,
+      "pp_factor": 0.9504871570425854,
+      "score": 8.748237708139905,
+      "mean_fulfillment": 0.11631591602704533,
+      "worst_fulfillment": 0.008859174670699058,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13309,
+      "total_trade_units": 21163
+    },
+    {
+      "candidate": 9,
+      "raw_factor": 0.5476398126108772,
+      "quota_factor": 0.6499038526983737,
+      "pp_factor": 3.584543193135033,
+      "score": 8.743967352606644,
+      "mean_fulfillment": 0.11603747103005209,
+      "worst_fulfillment": 0.009180904481245762,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13673,
+      "total_trade_units": 22141
+    },
+    {
+      "candidate": 99,
+      "raw_factor": 0.35729632199089395,
+      "quota_factor": 0.6945308467860254,
+      "pp_factor": 1.1912974137087158,
+      "score": 8.742191098442778,
+      "mean_fulfillment": 0.11581315643355483,
+      "worst_fulfillment": 0.009495553669945653,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13359,
+      "total_trade_units": 21442
+    },
+    {
+      "candidate": 30,
+      "raw_factor": 0.2785406163862036,
+      "quota_factor": 0.6282175797103776,
+      "pp_factor": 1.6839889553279308,
+      "score": 8.74093024691475,
+      "mean_fulfillment": 0.11599742984346682,
+      "worst_fulfillment": 0.009146402935824758,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13158,
+      "total_trade_units": 21131
+    },
+    {
+      "candidate": 48,
+      "raw_factor": 3.8712083508258757,
+      "quota_factor": 1.030807714402349,
+      "pp_factor": 1.8588753246801555,
+      "score": 8.739490159933252,
+      "mean_fulfillment": 0.11619740298922399,
+      "worst_fulfillment": 0.008765111460179534,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 13791,
+      "total_trade_units": 22249
+    },
+    {
+      "candidate": 7,
+      "raw_factor": 0.2804398172777782,
+      "quota_factor": 1.6468791983246505,
+      "pp_factor": 0.9990666349321666,
+      "score": 8.732966369526721,
+      "mean_fulfillment": 0.1159987031250161,
+      "worst_fulfillment": 0.008878818220308346,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13374,
+      "total_trade_units": 21303
+    },
+    {
+      "candidate": 3,
+      "raw_factor": 3.632399160795769,
+      "quota_factor": 1.1852949031093625,
+      "pp_factor": 1.8070835231128912,
+      "score": 8.723595611446285,
+      "mean_fulfillment": 0.1158368000249325,
+      "worst_fulfillment": 0.008836298117766424,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13876,
+      "total_trade_units": 22286
+    },
+    {
+      "candidate": 23,
+      "raw_factor": 1.0552423642144948,
+      "quota_factor": 3.080289626517674,
+      "pp_factor": 2.5725209479241595,
+      "score": 8.71114160530539,
+      "mean_fulfillment": 0.11521790390065471,
+      "worst_fulfillment": 0.009452658120199561,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13486,
+      "total_trade_units": 21435
+    },
+    {
+      "candidate": 72,
+      "raw_factor": 0.5167896864995685,
+      "quota_factor": 0.7716923259873817,
+      "pp_factor": 3.607870314522259,
+      "score": 8.707775862609925,
+      "mean_fulfillment": 0.11473905082923935,
+      "worst_fulfillment": 0.010138555149376317,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 12903,
+      "total_trade_units": 20830
+    },
+    {
+      "candidate": 14,
+      "raw_factor": 1.3756121118586428,
+      "quota_factor": 0.6664202192820627,
+      "pp_factor": 2.3736344313298874,
+      "score": 8.707355509712517,
+      "mean_fulfillment": 0.1154525442331361,
+      "worst_fulfillment": 0.008935387712968198,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13874,
+      "total_trade_units": 22299
+    },
+    {
+      "candidate": 34,
+      "raw_factor": 3.4604424349651217,
+      "quota_factor": 0.9551423699785744,
+      "pp_factor": 3.2890771514705412,
+      "score": 8.70623982138734,
+      "mean_fulfillment": 0.11532931222304173,
+      "worst_fulfillment": 0.009103584785619581,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 13791,
+      "total_trade_units": 22255
+    },
+    {
+      "candidate": 8,
+      "raw_factor": 2.748178447003252,
+      "quota_factor": 1.3711336805711878,
+      "pp_factor": 3.423121691632994,
+      "score": 8.705215342664848,
+      "mean_fulfillment": 0.11556599934774668,
+      "worst_fulfillment": 0.008674956953694912,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13782,
+      "total_trade_units": 22107
+    },
+    {
+      "candidate": 1,
+      "raw_factor": 0.4587992400406393,
+      "quota_factor": 0.7473888584466118,
+      "pp_factor": 3.0384133862729503,
+      "score": 8.705114021461881,
+      "mean_fulfillment": 0.1153295513308191,
+      "worst_fulfillment": 0.009065659608475305,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13196,
+      "total_trade_units": 21183
+    },
+    {
+      "candidate": 40,
+      "raw_factor": 1.0214738420136382,
+      "quota_factor": 0.6046564165367522,
+      "pp_factor": 2.0376194267579057,
+      "score": 8.702027257131718,
+      "mean_fulfillment": 0.11522582010658713,
+      "worst_fulfillment": 0.009135652837856438,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13796,
+      "total_trade_units": 22206
+    },
+    {
+      "candidate": 19,
+      "raw_factor": 0.7970144081849979,
+      "quota_factor": 0.9389159882729314,
+      "pp_factor": 1.1363523195962182,
+      "score": 8.700472427350658,
+      "mean_fulfillment": 0.11549472514264726,
+      "worst_fulfillment": 0.008635650118387624,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13773,
+      "total_trade_units": 22179
+    },
+    {
+      "candidate": 90,
+      "raw_factor": 1.3839491781987152,
+      "quota_factor": 0.5871351644032163,
+      "pp_factor": 1.465276207268628,
+      "score": 8.699346606219272,
+      "mean_fulfillment": 0.1154572500009929,
+      "worst_fulfillment": 0.008660581316765345,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13817,
+      "total_trade_units": 22213
+    },
+    {
+      "candidate": 22,
+      "raw_factor": 0.4656709578478088,
+      "quota_factor": 1.8692647507620432,
+      "pp_factor": 1.1226686340374197,
+      "score": 8.688841016875765,
+      "mean_fulfillment": 0.11522121098922275,
+      "worst_fulfillment": 0.008703793358265327,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13451,
+      "total_trade_units": 21409
+    },
+    {
+      "candidate": 29,
+      "raw_factor": 0.7528561570994828,
+      "quota_factor": 2.121255940479694,
+      "pp_factor": 2.3273246365414106,
+      "score": 8.68768140509647,
+      "mean_fulfillment": 0.11515983460309148,
+      "worst_fulfillment": 0.008767433609174296,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13430,
+      "total_trade_units": 21474
+    },
+    {
+      "candidate": 69,
+      "raw_factor": 0.2893809385739027,
+      "quota_factor": 0.5442144056607507,
+      "pp_factor": 2.7250096487813606,
+      "score": 8.670463736514765,
+      "mean_fulfillment": 0.11466130433932328,
+      "worst_fulfillment": 0.00902439509606449,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 12923,
+      "total_trade_units": 20868
+    },
+    {
+      "candidate": 74,
+      "raw_factor": 1.7493811920716265,
+      "quota_factor": 3.2637134064004982,
+      "pp_factor": 3.8966138721421784,
+      "score": 8.666838268619843,
+      "mean_fulfillment": 0.11452283624281955,
+      "worst_fulfillment": 0.00913432632707332,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13554,
+      "total_trade_units": 21589
+    },
+    {
+      "candidate": 73,
+      "raw_factor": 0.33763985877044916,
+      "quota_factor": 0.6712223790140203,
+      "pp_factor": 1.0420967247009734,
+      "score": 8.651061670920573,
+      "mean_fulfillment": 0.11446023860137303,
+      "worst_fulfillment": 0.008712769139508462,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13471,
+      "total_trade_units": 21364
+    },
+    {
+      "candidate": 18,
+      "raw_factor": 1.1178877666182536,
+      "quota_factor": 0.7802455657670037,
+      "pp_factor": 3.7160816634411162,
+      "score": 8.64373632279824,
+      "mean_fulfillment": 0.1139645839282338,
+      "worst_fulfillment": 0.00929468199066277,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13559,
+      "total_trade_units": 21633
+    },
+    {
+      "candidate": 49,
+      "raw_factor": 0.7392197696899379,
+      "quota_factor": 0.6384976047654116,
+      "pp_factor": 1.308117592799455,
+      "score": 8.63933190828833,
+      "mean_fulfillment": 0.11417807453852219,
+      "worst_fulfillment": 0.008792050489851802,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13510,
+      "total_trade_units": 21556
+    },
+    {
+      "candidate": 0,
+      "raw_factor": 1.0,
+      "quota_factor": 1.0,
+      "pp_factor": 1.0,
+      "score": 8.638640460451036,
+      "mean_fulfillment": 0.11438125894713279,
+      "worst_fulfillment": 0.008430361547590986,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13711,
+      "total_trade_units": 22030
+    },
+    {
+      "candidate": 94,
+      "raw_factor": 0.6380830308376929,
+      "quota_factor": 0.9828611079598063,
+      "pp_factor": 3.935499909438872,
+      "score": 8.63036026042334,
+      "mean_fulfillment": 0.1136416877897996,
+      "worst_fulfillment": 0.00938697347555642,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13443,
+      "total_trade_units": 21463
+    },
+    {
+      "candidate": 61,
+      "raw_factor": 0.6963457376412094,
+      "quota_factor": 0.6031693621254255,
+      "pp_factor": 1.0542817598336192,
+      "score": 8.620170875835944,
+      "mean_fulfillment": 0.11375906637975668,
+      "worst_fulfillment": 0.008851696339381456,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13556,
+      "total_trade_units": 21644
+    },
+    {
+      "candidate": 47,
+      "raw_factor": 0.617594665720165,
+      "quota_factor": 0.5131219086999815,
+      "pp_factor": 1.2348112768693429,
+      "score": 8.610594218907703,
+      "mean_fulfillment": 0.11354896627090047,
+      "worst_fulfillment": 0.008882641289867125,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13529,
+      "total_trade_units": 21520
+    },
+    {
+      "candidate": 82,
+      "raw_factor": 1.1007094231993506,
+      "quota_factor": 1.5290361315228198,
+      "pp_factor": 1.514030240037957,
+      "score": 8.609858135785533,
+      "mean_fulfillment": 0.11343358651395916,
+      "worst_fulfillment": 0.009050404780696927,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13591,
+      "total_trade_units": 21566
+    },
+    {
+      "candidate": 36,
+      "raw_factor": 2.5035954369424087,
+      "quota_factor": 0.7279438011486743,
+      "pp_factor": 2.835383894582454,
+      "score": 8.589668163024983,
+      "mean_fulfillment": 0.11314412754883874,
+      "worst_fulfillment": 0.008859837297212701,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13533,
+      "total_trade_units": 21397
+    },
+    {
+      "candidate": 76,
+      "raw_factor": 2.341859541342474,
+      "quota_factor": 0.8521547996776889,
+      "pp_factor": 2.28622848274063,
+      "score": 8.585865207859333,
+      "mean_fulfillment": 0.11302680951931571,
+      "worst_fulfillment": 0.008928602174229364,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13546,
+      "total_trade_units": 21423
+    },
+    {
+      "candidate": 97,
+      "raw_factor": 2.9800448457601947,
+      "quota_factor": 1.347019985976324,
+      "pp_factor": 1.9395610598071769,
+      "score": 8.583131901648,
+      "mean_fulfillment": 0.11245366131314774,
+      "worst_fulfillment": 0.00979273897746487,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13643,
+      "total_trade_units": 21502
+    },
+    {
+      "candidate": 79,
+      "raw_factor": 0.26074431574381945,
+      "quota_factor": 0.5292964782628559,
+      "pp_factor": 0.8819311591296846,
+      "score": 8.57427738401886,
+      "mean_fulfillment": 0.11295178274210116,
+      "worst_fulfillment": 0.008667386008237826,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 13411,
+      "total_trade_units": 21144
+    },
+    {
+      "candidate": 91,
+      "raw_factor": 1.1508876140769984,
+      "quota_factor": 1.3093906605187913,
+      "pp_factor": 1.8849601627888815,
+      "score": 8.57371212814757,
+      "mean_fulfillment": 0.1130011089365253,
+      "worst_fulfillment": 0.008566333821821278,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13605,
+      "total_trade_units": 21492
+    },
+    {
+      "candidate": 68,
+      "raw_factor": 2.815247410581178,
+      "quota_factor": 0.7029414682711117,
+      "pp_factor": 2.474032372022893,
+      "score": 8.57052060901562,
+      "mean_fulfillment": 0.11276117646865147,
+      "worst_fulfillment": 0.008859837297212701,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13633,
+      "total_trade_units": 21496
+    },
+    {
+      "candidate": 86,
+      "raw_factor": 1.4788196037480104,
+      "quota_factor": 1.2196678310549998,
+      "pp_factor": 1.7624058012972532,
+      "score": 8.568795737814998,
+      "mean_fulfillment": 0.11278205537223014,
+      "worst_fulfillment": 0.008767543417894144,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13686,
+      "total_trade_units": 21805
+    },
+    {
+      "candidate": 38,
+      "raw_factor": 1.2705116500268105,
+      "quota_factor": 1.3375458051672193,
+      "pp_factor": 2.5996549447576767,
+      "score": 8.568574286616657,
+      "mean_fulfillment": 0.1125184784563338,
+      "worst_fulfillment": 0.009199456571110032,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13474,
+      "total_trade_units": 21352
+    },
+    {
+      "candidate": 65,
+      "raw_factor": 2.1480421503341627,
+      "quota_factor": 2.802249087406372,
+      "pp_factor": 2.124823721447162,
+      "score": 8.566908780303029,
+      "mean_fulfillment": 0.11259590913275343,
+      "worst_fulfillment": 0.009014888566622995,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13734,
+      "total_trade_units": 21685
+    },
+    {
+      "candidate": 93,
+      "raw_factor": 1.2381982950447095,
+      "quota_factor": 1.4245450248176847,
+      "pp_factor": 3.459060595466578,
+      "score": 8.565326777441475,
+      "mean_fulfillment": 0.11220645133865856,
+      "worst_fulfillment": 0.009611251461396016,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13456,
+      "total_trade_units": 21241
+    },
+    {
+      "candidate": 16,
+      "raw_factor": 1.6272788174011332,
+      "quota_factor": 1.7470662102732983,
+      "pp_factor": 1.7229883493690792,
+      "score": 8.56437123673116,
+      "mean_fulfillment": 0.11273603146197789,
+      "worst_fulfillment": 0.008696766565520011,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13669,
+      "total_trade_units": 21636
+    },
+    {
+      "candidate": 50,
+      "raw_factor": 3.1315418346781008,
+      "quota_factor": 1.7881827213874817,
+      "pp_factor": 1.80048825426099,
+      "score": 8.554219449222431,
+      "mean_fulfillment": 0.11257421024885532,
+      "worst_fulfillment": 0.008628075670433322,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13677,
+      "total_trade_units": 21610
+    },
+    {
+      "candidate": 54,
+      "raw_factor": 1.6613899443409086,
+      "quota_factor": 1.7110044183921225,
+      "pp_factor": 2.1590642969804104,
+      "score": 8.548161602346509,
+      "mean_fulfillment": 0.1121725347014107,
+      "worst_fulfillment": 0.009095606686976891,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13676,
+      "total_trade_units": 21598
+    },
+    {
+      "candidate": 2,
+      "raw_factor": 2.676652791575621,
+      "quota_factor": 0.5692252773745639,
+      "pp_factor": 1.091264884292823,
+      "score": 8.546833362875946,
+      "mean_fulfillment": 0.11251621013690129,
+      "worst_fulfillment": 0.008478539645473812,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13735,
+      "total_trade_units": 21668
+    },
+    {
+      "candidate": 96,
+      "raw_factor": 3.2408823111665703,
+      "quota_factor": 1.9353676640707833,
+      "pp_factor": 2.2390168342555565,
+      "score": 8.53836279634243,
+      "mean_fulfillment": 0.11212527432050887,
+      "worst_fulfillment": 0.008847747121677272,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13632,
+      "total_trade_units": 21584
+    },
+    {
+      "candidate": 57,
+      "raw_factor": 0.8600442204836412,
+      "quota_factor": 1.6811207444845062,
+      "pp_factor": 1.9651845305205837,
+      "score": 8.517123766849783,
+      "mean_fulfillment": 0.11154258214269218,
+      "worst_fulfillment": 0.009110933101616944,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13473,
+      "total_trade_units": 21042
+    },
+    {
+      "candidate": 43,
+      "raw_factor": 1.4441237059906167,
+      "quota_factor": 1.0545177574686422,
+      "pp_factor": 0.9704638265153688,
+      "score": 8.513686431261952,
+      "mean_fulfillment": 0.11178607326706912,
+      "worst_fulfillment": 0.008590536708060977,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13884,
+      "total_trade_units": 22297
+    },
+    {
+      "candidate": 88,
+      "raw_factor": 2.5577461751140658,
+      "quota_factor": 0.5386781955204896,
+      "pp_factor": 0.7999398622248337,
+      "score": 8.501035646165596,
+      "mean_fulfillment": 0.11170882391901016,
+      "worst_fulfillment": 0.00829759278494737,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13815,
+      "total_trade_units": 22095
+    },
+    {
+      "candidate": 98,
+      "raw_factor": 1.20722783414468,
+      "quota_factor": 3.1740072900043215,
+      "pp_factor": 1.6034868116789307,
+      "score": 8.485473972862561,
+      "mean_fulfillment": 0.11227167483414432,
+      "worst_fulfillment": 0.006840785482955953,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 14156,
+      "total_trade_units": 22521
+    },
+    {
+      "candidate": 87,
+      "raw_factor": 0.6639518369295092,
+      "quota_factor": 1.0768438461188836,
+      "pp_factor": 0.858556781632615,
+      "score": 8.484613535762422,
+      "mean_fulfillment": 0.111421632281312,
+      "worst_fulfillment": 0.008228841834338538,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 14021,
+      "total_trade_units": 22500
+    },
+    {
+      "candidate": 17,
+      "raw_factor": 2.436180751711767,
+      "quota_factor": 3.529181585344342,
+      "pp_factor": 1.458645105266036,
+      "score": 8.450037444608046,
+      "mean_fulfillment": 0.11157794923927751,
+      "worst_fulfillment": 0.0068157771992501505,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14136,
+      "total_trade_units": 22336
+    },
+    {
+      "candidate": 42,
+      "raw_factor": 1.9067776988700693,
+      "quota_factor": 2.424383460576587,
+      "pp_factor": 1.5223994381837427,
+      "score": 8.39764599323281,
+      "mean_fulfillment": 0.10999249629306543,
+      "worst_fulfillment": 0.007711817063762431,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13953,
+      "total_trade_units": 21870
+    },
+    {
+      "candidate": 15,
+      "raw_factor": 2.060125768837393,
+      "quota_factor": 0.8196736597841088,
+      "pp_factor": 0.8301554118787421,
+      "score": 8.237250378944905,
+      "mean_fulfillment": 0.10696825912833839,
+      "worst_fulfillment": 0.007405691862043926,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13815,
+      "total_trade_units": 21345
+    },
+    {
+      "candidate": 56,
+      "raw_factor": 0.9258785185684723,
+      "quota_factor": 2.5205763452352965,
+      "pp_factor": 1.0795467039237008,
+      "score": 8.175689304815604,
+      "mean_fulfillment": 0.1061773741215953,
+      "worst_fulfillment": 0.006671797735639097,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14326,
+      "total_trade_units": 22801
+    },
+    {
+      "candidate": 45,
+      "raw_factor": 1.70046718473323,
+      "quota_factor": 3.8028806179360064,
+      "pp_factor": 1.3501489518026888,
+      "score": 8.16812021142579,
+      "mean_fulfillment": 0.10577573939574271,
+      "worst_fulfillment": 0.007088885832399614,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 14021,
+      "total_trade_units": 21981
+    },
+    {
+      "candidate": 80,
+      "raw_factor": 3.335328730955436,
+      "quota_factor": 2.412721088205376,
+      "pp_factor": 1.3860164723543118,
+      "score": 8.14300986866426,
+      "mean_fulfillment": 0.10550878687297184,
+      "worst_fulfillment": 0.006696795278300026,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14076,
+      "total_trade_units": 22223
+    },
+    {
+      "candidate": 67,
+      "raw_factor": 0.8941822156136944,
+      "quota_factor": 2.0025400473950032,
+      "pp_factor": 1.0080259532742766,
+      "score": 8.11911378128314,
+      "mean_fulfillment": 0.1050168600877062,
+      "worst_fulfillment": 0.006720137007705432,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14071,
+      "total_trade_units": 22123
+    },
+    {
+      "candidate": 64,
+      "raw_factor": 0.7755119455164637,
+      "quota_factor": 3.631921566155141,
+      "pp_factor": 0.9359519784928079,
+      "score": 8.090704018232438,
+      "mean_fulfillment": 0.10485093874283735,
+      "worst_fulfillment": 0.00604968048079684,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14034,
+      "total_trade_units": 21690
+    },
+    {
+      "candidate": 13,
+      "raw_factor": 0.30892221288952054,
+      "quota_factor": 0.504841898065492,
+      "pp_factor": 0.6836487597689253,
+      "score": 8.080298037083063,
+      "mean_fulfillment": 0.10307961453691093,
+      "worst_fulfillment": 0.008655021452361657,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13811,
+      "total_trade_units": 21844
+    },
+    {
+      "candidate": 46,
+      "raw_factor": 2.3781189561282883,
+      "quota_factor": 1.5154556228622569,
+      "pp_factor": 0.8815692437702223,
+      "score": 8.068508865788733,
+      "mean_fulfillment": 0.10377878280772893,
+      "worst_fulfillment": 0.007096768624520674,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 14308,
+      "total_trade_units": 22906
+    },
+    {
+      "candidate": 78,
+      "raw_factor": 0.34759504146558035,
+      "quota_factor": 2.159179468333601,
+      "pp_factor": 0.7577845267230602,
+      "score": 8.064043835572223,
+      "mean_fulfillment": 0.10346146965608795,
+      "worst_fulfillment": 0.007476789536705294,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 900,
+      "total_trades": 13977,
+      "total_trade_units": 22154
+    },
+    {
+      "candidate": 84,
+      "raw_factor": 3.924177191377347,
+      "quota_factor": 3.972863901554491,
+      "pp_factor": 1.275704867957313,
+      "score": 8.021010405442166,
+      "mean_fulfillment": 0.10308687760221114,
+      "worst_fulfillment": 0.006666661955498045,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13934,
+      "total_trade_units": 21674
+    },
+    {
+      "candidate": 85,
+      "raw_factor": 0.9481840302683104,
+      "quota_factor": 3.426028616347066,
+      "pp_factor": 0.9044196990563846,
+      "score": 7.96188816719708,
+      "mean_fulfillment": 0.10222386588614649,
+      "worst_fulfillment": 0.006134273540769641,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 14322,
+      "total_trade_units": 22822
+    },
+    {
+      "candidate": 95,
+      "raw_factor": 1.55348920120726,
+      "quota_factor": 3.8699281653997746,
+      "pp_factor": 1.2147419066345226,
+      "score": 7.92716750006339,
+      "mean_fulfillment": 0.10168194396687782,
+      "worst_fulfillment": 0.0058801211684276974,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14135,
+      "total_trade_units": 22059
+    },
+    {
+      "candidate": 66,
+      "raw_factor": 0.4354552804009063,
+      "quota_factor": 3.342881614329578,
+      "pp_factor": 0.7405853090016145,
+      "score": 7.871768821116097,
+      "mean_fulfillment": 0.1002393662229221,
+      "worst_fulfillment": 0.006437794776777503,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14115,
+      "total_trade_units": 22128
+    },
+    {
+      "candidate": 20,
+      "raw_factor": 1.9617116159811137,
+      "quota_factor": 1.4397408399364204,
+      "pp_factor": 0.8230896398243188,
+      "score": 7.74080114597395,
+      "mean_fulfillment": 0.09704351007566579,
+      "worst_fulfillment": 0.007398632517466425,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 13945,
+      "total_trade_units": 21451
+    },
+    {
+      "candidate": 24,
+      "raw_factor": 1.8771901203515562,
+      "quota_factor": 1.9627959148365544,
+      "pp_factor": 0.7713340837101941,
+      "score": 7.630044077679608,
+      "mean_fulfillment": 0.09535903051440131,
+      "worst_fulfillment": 0.006514196176429207,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 14339,
+      "total_trade_units": 22802
+    },
+    {
+      "candidate": 63,
+      "raw_factor": 0.823953635517913,
+      "quota_factor": 0.8848320844930462,
+      "pp_factor": 0.7785790191551825,
+      "score": 7.589419148352617,
+      "mean_fulfillment": 0.09356850019066527,
+      "worst_fulfillment": 0.008144249071756185,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13909,
+      "total_trade_units": 21783
+    },
+    {
+      "candidate": 4,
+      "raw_factor": 0.5644042685472559,
+      "quota_factor": 1.1394306032168053,
+      "pp_factor": 0.6518749623947565,
+      "score": 7.467561452073586,
+      "mean_fulfillment": 0.09228303004172246,
+      "worst_fulfillment": 0.006224776110693194,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 901,
+      "total_trades": 14401,
+      "total_trade_units": 23126
+    },
+    {
+      "candidate": 58,
+      "raw_factor": 1.822396595723198,
+      "quota_factor": 0.8429839976994508,
+      "pp_factor": 0.7272162614030291,
+      "score": 7.462808986483224,
+      "mean_fulfillment": 0.09136287362246134,
+      "worst_fulfillment": 0.007599954623116347,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 13942,
+      "total_trade_units": 21855
+    },
+    {
+      "candidate": 75,
+      "raw_factor": 2.0236499498457396,
+      "quota_factor": 2.236149577370337,
+      "pp_factor": 0.7117821701201025,
+      "score": 7.3335460526301315,
+      "mean_fulfillment": 0.08982904160639865,
+      "worst_fulfillment": 0.0058475768547843745,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 14342,
+      "total_trade_units": 22387
+    },
+    {
+      "candidate": 33,
+      "raw_factor": 2.900453189297728,
+      "quota_factor": 2.7968463379142245,
+      "pp_factor": 0.6324517571345327,
+      "score": 7.306932449925255,
+      "mean_fulfillment": 0.08920166111697127,
+      "worst_fulfillment": 0.006006090913667468,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14370,
+      "total_trade_units": 22213
+    },
+    {
+      "candidate": 39,
+      "raw_factor": 3.5569103616608433,
+      "quota_factor": 1.4806980693428557,
+      "pp_factor": 0.6591137547827592,
+      "score": 7.306249000777748,
+      "mean_fulfillment": 0.08899881920394881,
+      "worst_fulfillment": 0.00632137913045471,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14282,
+      "total_trade_units": 22174
+    },
+    {
+      "candidate": 26,
+      "raw_factor": 2.190696889848636,
+      "quota_factor": 2.6205937895014397,
+      "pp_factor": 0.6244351378839149,
+      "score": 7.2894619309347375,
+      "mean_fulfillment": 0.0887050589058952,
+      "worst_fulfillment": 0.0062514106324436745,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14246,
+      "total_trade_units": 22168
+    },
+    {
+      "candidate": 62,
+      "raw_factor": 0.705124083949089,
+      "quota_factor": 2.938023672984086,
+      "pp_factor": 0.6141338885748724,
+      "score": 7.145287656466732,
+      "mean_fulfillment": 0.08637813170095777,
+      "worst_fulfillment": 0.005323813491739246,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 14501,
+      "total_trade_units": 22668
+    },
+    {
+      "candidate": 71,
+      "raw_factor": 0.6050173862669317,
+      "quota_factor": 2.8724455729291587,
+      "pp_factor": 0.6989914626585434,
+      "score": 6.91038720472217,
+      "mean_fulfillment": 0.0816400816163575,
+      "worst_fulfillment": 0.005390548574587587,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14158,
+      "total_trade_units": 21792
+    },
+    {
+      "candidate": 6,
+      "raw_factor": 0.30076494029350365,
+      "quota_factor": 0.9091201542361688,
+      "pp_factor": 0.5306118708210268,
+      "score": 6.175228634129228,
+      "mean_fulfillment": 0.06672259975172301,
+      "worst_fulfillment": 0.005747732662547014,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14800,
+      "total_trade_units": 22780
+    },
+    {
+      "candidate": 31,
+      "raw_factor": 1.5213350339559313,
+      "quota_factor": 1.0109680665597192,
+      "pp_factor": 0.5974085446273588,
+      "score": 6.133325316477466,
+      "mean_fulfillment": 0.06551911393666679,
+      "worst_fulfillment": 0.006356765099248625,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14724,
+      "total_trade_units": 22573
+    },
+    {
+      "candidate": 11,
+      "raw_factor": 0.4117581599069546,
+      "quota_factor": 1.8816692393159584,
+      "pp_factor": 0.5595726049260987,
+      "score": 6.1232667330057655,
+      "mean_fulfillment": 0.06584781834199994,
+      "worst_fulfillment": 0.005473638307970039,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14742,
+      "total_trade_units": 22557
+    },
+    {
+      "candidate": 35,
+      "raw_factor": 0.3266392714155503,
+      "quota_factor": 1.2744283873593623,
+      "pp_factor": 0.5363787090334212,
+      "score": 6.042190684744822,
+      "mean_fulfillment": 0.06421082024579222,
+      "worst_fulfillment": 0.00549943352628482,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14869,
+      "total_trade_units": 22837
+    },
+    {
+      "candidate": 59,
+      "raw_factor": 1.1673583663191467,
+      "quota_factor": 0.8666680818265863,
+      "pp_factor": 0.5859101627509691,
+      "score": 6.03522088932342,
+      "mean_fulfillment": 0.06371879800263604,
+      "worst_fulfillment": 0.0060871440841650274,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14756,
+      "total_trade_units": 22697
+    },
+    {
+      "candidate": 32,
+      "raw_factor": 0.6795185641089918,
+      "quota_factor": 2.6982641257509576,
+      "pp_factor": 0.5100880398292563,
+      "score": 5.986477738016295,
+      "mean_fulfillment": 0.06352679793950473,
+      "worst_fulfillment": 0.004782372479146364,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 902,
+      "total_trades": 14796,
+      "total_trade_units": 22763
+    },
+    {
+      "candidate": 44,
+      "raw_factor": 0.5296223073725898,
+      "quota_factor": 2.4807762834591607,
+      "pp_factor": 0.5747958526860203,
+      "score": 5.966939510191911,
+      "mean_fulfillment": 0.062717288162624,
+      "worst_fulfillment": 0.00548028117980147,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14797,
+      "total_trade_units": 22715
+    },
+    {
+      "candidate": 27,
+      "raw_factor": 2.2514654827025278,
+      "quota_factor": 0.7435821853920099,
+      "pp_factor": 0.5461247351181587,
+      "score": 5.910863858093768,
+      "mean_fulfillment": 0.06106021226754232,
+      "worst_fulfillment": 0.0063728859349995205,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 904,
+      "total_trades": 14590,
+      "total_trade_units": 21906
+    },
+    {
+      "candidate": 51,
+      "raw_factor": 3.101986294206528,
+      "quota_factor": 1.5748072784946392,
+      "pp_factor": 0.5131131379440332,
+      "score": 5.804810814251617,
+      "mean_fulfillment": 0.0597789812147908,
+      "worst_fulfillment": 0.004973169561513662,
+      "min_retention": 0.13333333333333333,
+      "floor_city_rounds": 903,
+      "total_trades": 14893,
+      "total_trade_units": 22835
+    }
+  ],
+  "source_config": "input/config.vars"
+}

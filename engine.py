@@ -87,12 +87,14 @@ class Simulation:
         seed: int,
         config_path: Path | None = None,
         data_dir: Path = ROOT / "data",
+        essential_demand_target: bool = False,
     ):
         if rounds <= 0:
             raise ValueError("rounds must be greater than zero.")
         self.name = slugify(name)
         self.rounds = rounds
         self.seed = seed
+        self.essential_demand_target = essential_demand_target
         self.rng = random.Random(seed)
         self.config = load_config(config_path)
         multipliers = {}
@@ -119,6 +121,8 @@ class Simulation:
         self.upgrades: list[dict[str, Any]] = []
         self.logs: list[str] = []
         self.city_history: list[dict[str, Any]] = []
+        self.city_item_history: list[dict[str, Any]] = []
+        self.essential_purchase_attempts: list[dict[str, Any]] = []
         self.global_history: list[dict[str, Any]] = []
         self._initialize_cities()
 
@@ -216,7 +220,10 @@ class Simulation:
             candidates.append((price, seller))
         return sorted(candidates)
 
-    def _buy_phase(self, round_number: int, city_name: str, pp: int, quotas: dict[str, int]) -> None:
+    def _buy_phase(
+        self, round_number: int, city_name: str, pp: int, quotas: dict[str, int],
+        demands: dict[str, int],
+    ) -> None:
         city = self.cities[city_name]
         essentials = [item["name"] for item in self.items if item["isEssential"]]
         workshop_inputs: dict[str, int] = defaultdict(int)
@@ -239,6 +246,8 @@ class Simulation:
                 if tier == 2:
                     requested = max(0, workshop_inputs[item_name] - stock)
                     requested = min(requested, max(0, math.ceil(upper - stock)))
+                elif tier == 1 and self.essential_demand_target:
+                    requested = max(0, demands[item_name] - stock)
                 else:
                     requested = max(0, math.ceil(lower - stock))
                 for _, seller in self._seller_order(city_name, item_name):
@@ -249,9 +258,24 @@ class Simulation:
                             - self.bounds[seller][item_name]["upper"]
                         ),
                     )
-                    bought = self._trade(
-                        round_number, seller, city_name, item_name, min(requested, seller_excess)
-                    )
+                    offered = min(requested, seller_excess)
+                    if tier == 1 and offered > 0:
+                        unit_price, _ = self._price(seller, city_name, item_name)
+                        wealth = city["wealth"]
+                        affordable = wealth // unit_price
+                    bought = self._trade(round_number, seller, city_name, item_name, offered)
+                    if tier == 1 and offered > 0:
+                        self.essential_purchase_attempts.append({
+                            "round": round_number,
+                            "buyer": city_name,
+                            "seller": seller,
+                            "item": item_name,
+                            "offered": offered,
+                            "unit_price": unit_price,
+                            "buyer_wealth": wealth,
+                            "affordable": affordable,
+                            "purchased": bought,
+                        })
                     if bought:
                         self._say(f"  BUY T{tier} {city_name}: {bought} {item_name} from {seller}")
                         requested -= bought
@@ -259,7 +283,9 @@ class Simulation:
                         break
 
     def _production_phase(
-        self, round_number: int, city_name: str, pp: int, quotas: dict[str, int]
+        self, round_number: int, city_name: str, pp: int, quotas: dict[str, int],
+        recipe_inputs: dict[str, int] | None = None,
+        recipe_outputs: dict[str, int] | None = None,
     ) -> int:
         city = self.cities[city_name]
         used = 0
@@ -298,13 +324,19 @@ class Simulation:
             used += cost
             quotas[workshop_name] -= cost
             self.round_produced[output_name] += qty
+            if recipe_inputs is not None:
+                recipe_inputs[input_name] = recipe_inputs.get(input_name, 0) + qty
+            if recipe_outputs is not None:
+                recipe_outputs[output_name] = recipe_outputs.get(output_name, 0) + qty
             self._say(
                 f"  PRODUCE {city_name}: {workshop_name} crafted {qty} {output_name} "
                 f"from {input_name} (priority={score:.4f}, PP={cost})"
             )
         return used
 
-    def _sell_phase(self, round_number: int, seller_name: str) -> None:
+    def _sell_phase(
+        self, round_number: int, seller_name: str, demands: dict[str, dict[str, int]]
+    ) -> None:
         seller = self.cities[seller_name]
         for item in self.items:
             item_name = item["name"]
@@ -319,18 +351,25 @@ class Simulation:
                 continue
             buyers: list[tuple[int, str]] = []
             for buyer, city in self.cities.items():
-                if buyer == seller_name or city["stocks"][item_name] >= self.bounds[buyer][item_name]["lower"]:
+                target = (
+                    demands[buyer][item_name]
+                    if self.essential_demand_target and item["isEssential"]
+                    else self.bounds[buyer][item_name]["lower"]
+                )
+                if buyer == seller_name or city["stocks"][item_name] >= target:
                     continue
                 price, _ = self._price(seller_name, buyer, item_name)
                 if city["wealth"] >= price:
                     buyers.append((price, buyer))
             for _, buyer in sorted(buyers, reverse=True):
+                target = (
+                    demands[buyer][item_name]
+                    if self.essential_demand_target and item["isEssential"]
+                    else self.bounds[buyer][item_name]["lower"]
+                )
                 need = max(
                     0,
-                    math.ceil(
-                        self.bounds[buyer][item_name]["lower"]
-                        - self.cities[buyer]["stocks"][item_name]
-                    ),
+                    math.ceil(target - self.cities[buyer]["stocks"][item_name]),
                 )
                 sold = self._trade(
                     round_number, seller_name, buyer, item_name, min(excess, need)
@@ -522,17 +561,23 @@ class Simulation:
                     workshop: self.levels[level]["quota"]
                     for workshop, level in city["levels"].items()
                 }
-                self._buy_phase(round_number, city_name, pp_available, quotas)
-                pp_used = self._production_phase(round_number, city_name, pp_available, quotas)
-                self._sell_phase(round_number, city_name)
+                self._buy_phase(round_number, city_name, pp_available, quotas, demands[city_name])
+                recipe_inputs: dict[str, int] = defaultdict(int)
+                recipe_outputs: dict[str, int] = defaultdict(int)
+                pp_used = self._production_phase(
+                    round_number, city_name, pp_available, quotas, recipe_inputs, recipe_outputs
+                )
+                self._sell_phase(round_number, city_name, demands)
                 essential_demand = 0
                 essential_consumed = 0
                 consumed_total = 0
+                household_consumption = {}
                 for item in self.items:
                     item_name = item["name"]
                     consumed = min(city["stocks"][item_name], demands[city_name][item_name])
                     city["stocks"][item_name] -= consumed
                     self.round_consumed[item_name] += consumed
+                    household_consumption[item_name] = consumed
                     consumed_total += consumed
                     if item["isEssential"]:
                         essential_demand += demands[city_name][item_name]
@@ -589,6 +634,9 @@ class Simulation:
                     "stocks": dict(city["stocks"]),
                     "events": self.logs[event_start:],
                     "population_at_turn_start": population_at_turn_start,
+                    "household_consumption": household_consumption,
+                    "recipe_inputs": recipe_inputs,
+                    "recipe_outputs": recipe_outputs,
                 }
             global_items = {}
             for item in self.items:
@@ -649,6 +697,25 @@ class Simulation:
             )
             for name in self.cities:
                 stat = round_city_stats[name]
+                for item in self.items:
+                    item_name = item["name"]
+                    demand = demands[name][item_name]
+                    consumed = stat["household_consumption"][item_name]
+                    self.city_item_history.append({
+                        "round": round_number,
+                        "city": name,
+                        "item": item_name,
+                        "demand": demand,
+                        "household_consumed": consumed,
+                        "unmet_demand": demand - consumed,
+                        "recipe_input_consumed": stat["recipe_inputs"].get(item_name, 0),
+                        "recipe_output": stat["recipe_outputs"].get(item_name, 0),
+                        "raw_generated": (
+                            self.cities[name]["rawGeneration"].get(item_name, 0)
+                            * self.raw_generation_mult
+                        ),
+                        "end_of_round_stock": round_cities[name]["stocks"][item_name],
+                    })
                 self.city_history.append(
                     {
                         "round": round_number,
@@ -670,9 +737,12 @@ class Simulation:
             "trades": self.trades,
             "upgrades": self.upgrades,
             "city_history": self.city_history,
+            "city_item_history": self.city_item_history,
+            "essential_purchase_attempts": self.essential_purchase_attempts,
             "global_history": self.global_history,
             "logs": self.logs,
             "config": self.config,
+            "essential_demand_target": self.essential_demand_target,
         }
 
 

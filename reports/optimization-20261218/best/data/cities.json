@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Venice",
+    "population": 1400,
+    "wealth": 800,
+    "workshops": [
+      "Carpenter / Shipyard",
+      "Mint"
+    ],
+    "rawGeneration": {
+      "Silver Ore": 1,
+      "Olives": 5
+    },
+    "x": 770,
+    "y": 250
+  },
+  {
+    "name": "Genoa",
+    "population": 1200,
+    "wealth": 700,
+    "workshops": [
+      "Smelter",
+      "Cannon Foundry"
+    ],
+    "rawGeneration": {
+      "Tin & Copper": 2,
+      "Grain": 11
+    },
+    "x": 360,
+    "y": 205
+  },
+  {
+    "name": "Constantinople",
+    "population": 1500,
+    "wealth": 850,
+    "workshops": [
+      "Silk Weaver",
+      "Apothecary"
+    ],
+    "rawGeneration": {
+      "Raw Silk": 2,
+      "Barley": 8
+    },
+    "x": 1050,
+    "y": 275
+  },
+  {
+    "name": "Alexandria",
+    "population": 1300,
+    "wealth": 600,
+    "workshops": [
+      "Mill",
+      "Bakery"
+    ],
+    "rawGeneration": {
+      "Grain": 11,
+      "Copper Ore": 3
+    },
+    "x": 940,
+    "y": 550
+  },
+  {
+    "name": "Barcelona",
+    "population": 1000,
+    "wealth": 550,
+    "workshops": [
+      "Spinner",
+      "Weaver"
+    ],
+    "rawGeneration": {
+      "Wool": 5,
+      "Raw Hide": 4
+    },
+    "x": 180,
+    "y": 350
+  },
+  {
+    "name": "Naples",
+    "population": 1100,
+    "wealth": 550,
+    "workshops": [
+      "Presshouse",
+      "Winery / Brewery"
+    ],
+    "rawGeneration": {
+      "Grapes": 7,
+      "Iron Ore": 5
+    },
+    "x": 660,
+    "y": 410
+  },
+  {
+    "name": "Tunis",
+    "population": 900,
+    "wealth": 500,
+    "workshops": [
+      "Tannery",
+      "Kiln"
+    ],
+    "rawGeneration": {
+      "Clay": 15,
+      "Flax": 3,
+      "Linen Rags": 5
+    },
+    "x": 480,
+    "y": 510
+  },
+  {
+    "name": "Ragusa",
+    "population": 800,
+    "wealth": 450,
+    "workshops": [
+      "Sawmill",
+      "Smithy"
+    ],
+    "rawGeneration": {
+      "Timber": 6,
+      "Herbs": 3,
+      "Limestone": 4
+    },
+    "x": 820,
+    "y": 350
+  }
+]

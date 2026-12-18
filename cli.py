@@ -189,6 +189,7 @@ def _summary_report(result: dict[str, Any], path: Path) -> None:
         "",
         f"- Rounds: {result['rounds']}",
         f"- Seed: {result['seed']}",
+        f"- Essential purchase target: {'round demand' if result['essential_demand_target'] else 'lower stock bound'}",
         f"- Trades: {len(result['trades'])}",
         f"- Workshop upgrades: {len(result['upgrades'])}",
         "",
@@ -233,6 +234,22 @@ def export_run(result: dict[str, Any], output_root: Path = ROOT / "runs") -> Pat
         [
             "round", "city", "wealth", "population", "fulfillment", "pp_available",
             "pp_used", "population_delta", "consumed", "workshop_levels",
+        ],
+    )
+    _write_csv(
+        run_dir / f"{result['name']}_city_items.csv",
+        result["city_item_history"],
+        [
+            "round", "city", "item", "demand", "household_consumed", "unmet_demand",
+            "recipe_input_consumed", "recipe_output", "raw_generated", "end_of_round_stock",
+        ],
+    )
+    _write_csv(
+        run_dir / f"{result['name']}_essential_purchase_attempts.csv",
+        result["essential_purchase_attempts"],
+        [
+            "round", "buyer", "seller", "item", "offered", "unit_price",
+            "buyer_wealth", "affordable", "purchased",
         ],
     )
     item_tiers = {item["name"]: item["tier"] for item in result["items"]}
@@ -292,9 +309,14 @@ def main() -> None:
     parser.add_argument("--rounds", required=True, type=int, help="Number of rounds (> 0)")
     parser.add_argument("--seed", required=True, type=int, help="Deterministic RNG seed")
     parser.add_argument("--config", type=Path, help="Optional KEY=VALUE config file")
+    parser.add_argument(
+        "--essential-demand-target", action="store_true",
+        help="Experiment: target current-round demand rather than the lower bound for essential trades",
+    )
     args = parser.parse_args()
     result = Simulation(
-        args.name, args.rounds, args.seed, config_path=args.config
+        args.name, args.rounds, args.seed, config_path=args.config,
+        essential_demand_target=args.essential_demand_target,
     ).run()
     output = export_run(result)
     print(f"Completed {result['rounds']} rounds; exported {len(result['trades'])} trades to {output}")

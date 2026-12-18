@@ -1,0 +1,2049 @@
+round,buyer,seller,item,offered,unit_price,buyer_wealth,affordable,purchased
+2,Barcelona,Alexandria,Bread / Hardtack,45,53,252,4,4
+2,Barcelona,Naples,Wine,21,78,40,0,0
+2,Constantinople,Alexandria,Bread / Hardtack,70,38,262,6,6
+2,Constantinople,Naples,Wine,30,88,34,0,0
+2,Constantinople,Barcelona,Wool Cloth,14,120,34,0,0
+2,Venice,Alexandria,Bread / Hardtack,68,47,313,6,6
+2,Venice,Naples,Wine,27,75,31,0,0
+2,Venice,Barcelona,Wool Cloth,18,103,31,0,0
+2,Naples,Alexandria,Bread / Hardtack,53,43,171,3,3
+2,Naples,Barcelona,Wool Cloth,14,82,42,0,0
+2,Genoa,Alexandria,Bread / Hardtack,46,50,192,3,3
+2,Genoa,Naples,Wine,25,65,42,0,0
+2,Genoa,Barcelona,Wool Cloth,17,74,42,0,0
+2,Alexandria,Naples,Wine,18,98,200,2,2
+2,Alexandria,Barcelona,Wool Cloth,18,128,4,0,0
+2,Tunis,Alexandria,Bread / Hardtack,41,42,137,3,3
+2,Tunis,Naples,Wine,19,65,11,0,0
+2,Ragusa,Alexandria,Bread / Hardtack,34,41,128,3,3
+2,Ragusa,Naples,Wine,14,69,5,0,0
+2,Ragusa,Barcelona,Wool Cloth,10,107,5,0,0
+3,Venice,Alexandria,Bread / Hardtack,67,47,215,4,4
+3,Venice,Naples,Wine,25,75,27,0,0
+3,Venice,Barcelona,Wool Cloth,17,103,27,0,0
+3,Genoa,Alexandria,Bread / Hardtack,48,50,182,3,3
+3,Genoa,Naples,Wine,25,65,32,0,0
+3,Genoa,Barcelona,Wool Cloth,15,74,32,0,0
+3,Naples,Alexandria,Bread / Hardtack,43,43,184,4,4
+3,Naples,Barcelona,Wool Cloth,14,82,12,0,0
+3,Ragusa,Alexandria,Bread / Hardtack,35,41,127,3,3
+3,Ragusa,Naples,Wine,16,69,4,0,0
+3,Ragusa,Barcelona,Wool Cloth,11,107,4,0,0
+3,Alexandria,Naples,Wine,26,98,216,2,2
+3,Alexandria,Barcelona,Wool Cloth,17,128,20,0,0
+3,Barcelona,Alexandria,Bread / Hardtack,44,53,154,2,2
+3,Barcelona,Naples,Wine,2,44,48,1,1
+3,Constantinople,Alexandria,Bread / Hardtack,65,38,231,6,6
+3,Constantinople,Naples,Wine,28,88,3,0,0
+3,Constantinople,Barcelona,Wool Cloth,20,120,3,0,0
+3,Tunis,Alexandria,Bread / Hardtack,39,42,138,3,3
+3,Tunis,Naples,Wine,17,65,12,0,0
+3,Tunis,Barcelona,Wool Cloth,12,77,12,0,0
+4,Genoa,Alexandria,Bread / Hardtack,48,50,181,3,3
+4,Genoa,Naples,Wine,16,65,31,0,0
+4,Genoa,Barcelona,Wool Cloth,16,74,31,0,0
+4,Venice,Alexandria,Bread / Hardtack,61,47,210,4,4
+4,Venice,Naples,Wine,28,75,22,0,0
+4,Venice,Barcelona,Wool Cloth,18,103,22,0,0
+4,Constantinople,Alexandria,Bread / Hardtack,61,38,224,5,5
+4,Constantinople,Naples,Wine,30,88,34,0,0
+4,Constantinople,Barcelona,Wool Cloth,20,120,34,0,0
+4,Tunis,Alexandria,Bread / Hardtack,41,42,309,7,7
+4,Tunis,Naples,Wine,17,65,15,0,0
+4,Tunis,Barcelona,Wool Cloth,12,77,15,0,0
+4,Ragusa,Alexandria,Bread / Hardtack,27,41,119,2,2
+4,Ragusa,Naples,Wine,15,69,37,0,0
+4,Ragusa,Barcelona,Wool Cloth,10,107,37,0,0
+4,Alexandria,Naples,Wine,23,98,209,2,2
+4,Alexandria,Barcelona,Wool Cloth,18,128,13,0,0
+4,Naples,Alexandria,Bread / Hardtack,47,43,166,3,3
+4,Naples,Barcelona,Wool Cloth,14,82,37,0,0
+4,Barcelona,Alexandria,Bread / Hardtack,40,53,152,2,2
+4,Barcelona,Naples,Wine,18,78,46,0,0
+5,Constantinople,Alexandria,Bread / Hardtack,60,38,218,5,5
+5,Constantinople,Naples,Wine,28,88,28,0,0
+5,Constantinople,Barcelona,Wool Cloth,17,120,28,0,0
+5,Naples,Alexandria,Bread / Hardtack,43,43,174,4,4
+5,Naples,Barcelona,Wool Cloth,11,82,2,0,0
+5,Alexandria,Naples,Wine,17,98,273,2,2
+5,Alexandria,Barcelona,Wool Cloth,17,128,77,0,0
+5,Genoa,Alexandria,Bread / Hardtack,49,50,180,3,3
+5,Genoa,Naples,Wine,21,65,30,0,0
+5,Genoa,Barcelona,Wool Cloth,14,74,30,0,0
+5,Venice,Alexandria,Bread / Hardtack,61,47,202,4,4
+5,Venice,Naples,Wine,27,75,14,0,0
+5,Venice,Barcelona,Wool Cloth,19,103,14,0,0
+5,Barcelona,Alexandria,Bread / Hardtack,44,53,146,2,2
+5,Barcelona,Naples,Wine,14,78,40,0,0
+5,Ragusa,Alexandria,Bread / Hardtack,27,41,131,3,3
+5,Ragusa,Naples,Wine,15,69,8,0,0
+5,Ragusa,Barcelona,Wool Cloth,9,107,8,0,0
+5,Tunis,Alexandria,Bread / Hardtack,39,42,138,3,3
+5,Tunis,Naples,Wine,17,65,12,0,0
+5,Tunis,Barcelona,Wool Cloth,12,77,12,0,0
+6,Genoa,Alexandria,Bread / Hardtack,50,50,171,3,3
+6,Genoa,Naples,Wine,22,65,21,0,0
+6,Genoa,Barcelona,Wool Cloth,11,74,21,0,0
+6,Venice,Alexandria,Bread / Hardtack,54,47,201,4,4
+6,Venice,Naples,Wine,27,75,13,0,0
+6,Venice,Barcelona,Wool Cloth,17,103,13,0,0
+6,Naples,Alexandria,Bread / Hardtack,25,43,175,4,4
+6,Naples,Barcelona,Wool Cloth,14,82,3,0,0
+6,Constantinople,Alexandria,Bread / Hardtack,64,38,211,5,5
+6,Constantinople,Naples,Wine,25,88,21,0,0
+6,Constantinople,Barcelona,Wool Cloth,18,120,21,0,0
+6,Alexandria,Naples,Wine,24,98,314,3,3
+6,Alexandria,Barcelona,Wool Cloth,15,128,20,0,0
+6,Barcelona,Alexandria,Bread / Hardtack,42,53,144,2,2
+6,Barcelona,Naples,Wine,18,78,38,0,0
+6,Tunis,Alexandria,Bread / Hardtack,35,42,134,3,3
+6,Tunis,Naples,Wine,16,65,8,0,0
+6,Tunis,Barcelona,Wool Cloth,12,77,8,0,0
+6,Ragusa,Alexandria,Bread / Hardtack,31,41,114,2,2
+6,Ragusa,Naples,Wine,16,69,32,0,0
+6,Ragusa,Barcelona,Wool Cloth,9,107,32,0,0
+7,Tunis,Alexandria,Bread / Hardtack,40,42,558,13,13
+7,Tunis,Naples,Wine,17,65,12,0,0
+7,Tunis,Barcelona,Wool Cloth,11,77,12,0,0
+7,Naples,Alexandria,Bread / Hardtack,30,43,153,3,3
+7,Naples,Barcelona,Wool Cloth,12,82,24,0,0
+7,Barcelona,Alexandria,Bread / Hardtack,39,53,138,2,2
+7,Barcelona,Naples,Wine,17,78,32,0,0
+7,Constantinople,Alexandria,Bread / Hardtack,59,38,209,5,5
+7,Constantinople,Naples,Wine,28,88,19,0,0
+7,Constantinople,Barcelona,Wool Cloth,18,120,19,0,0
+7,Alexandria,Naples,Wine,24,98,374,3,3
+7,Alexandria,Barcelona,Wool Cloth,11,128,80,0,0
+7,Ragusa,Alexandria,Bread / Hardtack,34,41,111,2,2
+7,Ragusa,Naples,Wine,15,69,29,0,0
+7,Ragusa,Barcelona,Wool Cloth,9,107,29,0,0
+7,Genoa,Alexandria,Bread / Hardtack,46,50,169,3,3
+7,Genoa,Naples,Wine,20,65,19,0,0
+7,Genoa,Barcelona,Wool Cloth,14,74,19,0,0
+7,Venice,Alexandria,Bread / Hardtack,61,47,194,4,4
+7,Venice,Naples,Wine,26,75,6,0,0
+7,Venice,Barcelona,Wool Cloth,18,103,6,0,0
+8,Alexandria,Naples,Wine,23,98,225,2,2
+8,Alexandria,Barcelona,Wool Cloth,15,128,29,0,0
+8,Venice,Alexandria,Bread / Hardtack,52,47,195,4,4
+8,Venice,Naples,Wine,25,75,7,0,0
+8,Venice,Barcelona,Wool Cloth,15,103,7,0,0
+8,Genoa,Alexandria,Bread / Hardtack,51,50,167,3,3
+8,Genoa,Naples,Wine,20,65,17,0,0
+8,Genoa,Barcelona,Wool Cloth,14,74,17,0,0
+8,Ragusa,Alexandria,Bread / Hardtack,32,41,123,3,3
+8,Ragusa,Naples,Wine,15,69,0,0,0
+8,Ragusa,Barcelona,Wool Cloth,10,107,0,0,0
+8,Constantinople,Alexandria,Bread / Hardtack,56,38,207,5,5
+8,Constantinople,Naples,Wine,26,88,17,0,0
+8,Constantinople,Barcelona,Wool Cloth,19,120,17,0,0
+8,Naples,Alexandria,Bread / Hardtack,42,43,153,3,3
+8,Naples,Barcelona,Wool Cloth,6,70,24,0,0
+8,Barcelona,Alexandria,Bread / Hardtack,32,53,144,2,2
+8,Barcelona,Naples,Wine,16,78,38,0,0
+8,Tunis,Alexandria,Bread / Hardtack,37,42,131,3,3
+8,Tunis,Naples,Wine,6,46,5,0,0
+8,Tunis,Barcelona,Wool Cloth,10,77,5,0,0
+9,Genoa,Alexandria,Bread / Hardtack,46,50,159,3,3
+9,Genoa,Naples,Wine,21,65,9,0,0
+9,Genoa,Barcelona,Wool Cloth,14,74,9,0,0
+9,Naples,Alexandria,Bread / Hardtack,44,43,149,3,3
+9,Naples,Barcelona,Wool Cloth,4,59,20,0,0
+9,Alexandria,Naples,Wine,21,98,250,2,2
+9,Alexandria,Barcelona,Wool Cloth,15,128,54,0,0
+9,Barcelona,Alexandria,Bread / Hardtack,37,53,149,2,2
+9,Barcelona,Naples,Wine,18,78,43,0,0
+9,Ragusa,Alexandria,Bread / Hardtack,32,41,127,3,3
+9,Ragusa,Naples,Wine,4,47,4,0,0
+9,Ragusa,Barcelona,Wool Cloth,10,107,4,0,0
+9,Tunis,Alexandria,Bread / Hardtack,38,42,122,2,2
+9,Tunis,Naples,Wine,15,65,38,0,0
+9,Tunis,Barcelona,Wool Cloth,10,77,38,0,0
+9,Constantinople,Alexandria,Bread / Hardtack,60,38,198,5,5
+9,Constantinople,Naples,Wine,25,88,8,0,0
+9,Constantinople,Barcelona,Wool Cloth,16,120,8,0,0
+9,Venice,Alexandria,Bread / Hardtack,56,47,187,3,3
+9,Venice,Naples,Wine,26,75,46,0,0
+9,Venice,Barcelona,Wool Cloth,16,103,46,0,0
+10,Venice,Alexandria,Bread / Hardtack,56,47,563,11,11
+10,Venice,Naples,Wine,24,75,46,0,0
+10,Venice,Barcelona,Wool Cloth,15,103,46,0,0
+10,Alexandria,Naples,Wine,21,98,795,8,8
+10,Alexandria,Barcelona,Wool Cloth,14,128,11,0,0
+10,Ragusa,Alexandria,Bread / Hardtack,30,41,114,2,2
+10,Ragusa,Naples,Wine,13,69,32,0,0
+10,Ragusa,Barcelona,Wool Cloth,9,107,32,0,0
+10,Genoa,Alexandria,Bread / Hardtack,48,50,156,3,3
+10,Genoa,Naples,Wine,11,61,6,0,0
+10,Genoa,Barcelona,Wool Cloth,14,74,6,0,0
+10,Naples,Alexandria,Bread / Hardtack,21,38,149,3,3
+10,Naples,Barcelona,Wool Cloth,13,82,35,0,0
+10,Constantinople,Alexandria,Bread / Hardtack,62,38,200,5,5
+10,Constantinople,Naples,Wine,27,88,10,0,0
+10,Constantinople,Barcelona,Wool Cloth,17,120,10,0,0
+10,Tunis,Alexandria,Bread / Hardtack,27,42,130,3,3
+10,Tunis,Naples,Wine,14,65,4,0,0
+10,Tunis,Barcelona,Wool Cloth,10,77,4,0,0
+10,Barcelona,Alexandria,Bread / Hardtack,37,53,131,2,2
+10,Barcelona,Naples,Wine,18,78,25,0,0
+11,Naples,Alexandria,Bread / Hardtack,42,43,206,4,4
+11,Naples,Barcelona,Wool Cloth,10,82,34,0,0
+11,Alexandria,Naples,Wine,19,98,249,2,2
+11,Alexandria,Barcelona,Wool Cloth,14,128,53,0,0
+11,Genoa,Alexandria,Bread / Hardtack,43,50,160,3,3
+11,Genoa,Naples,Wine,13,65,10,0,0
+11,Genoa,Barcelona,Wool Cloth,13,74,10,0,0
+11,Venice,Alexandria,Bread / Hardtack,54,47,185,3,3
+11,Venice,Naples,Wine,24,75,44,0,0
+11,Venice,Barcelona,Wool Cloth,16,103,44,0,0
+11,Constantinople,Alexandria,Bread / Hardtack,52,38,195,5,5
+11,Constantinople,Naples,Wine,26,88,5,0,0
+11,Constantinople,Barcelona,Wool Cloth,17,120,5,0,0
+11,Barcelona,Alexandria,Bread / Hardtack,37,53,130,2,2
+11,Barcelona,Naples,Wine,14,78,24,0,0
+11,Ragusa,Alexandria,Bread / Hardtack,30,41,105,2,2
+11,Ragusa,Naples,Wine,14,69,23,0,0
+11,Ragusa,Barcelona,Wool Cloth,9,107,23,0,0
+11,Tunis,Alexandria,Bread / Hardtack,34,42,121,2,2
+11,Tunis,Naples,Wine,15,65,37,0,0
+11,Tunis,Barcelona,Wool Cloth,1,44,37,0,0
+12,Constantinople,Alexandria,Bread / Hardtack,55,38,187,4,4
+12,Constantinople,Naples,Wine,24,88,35,0,0
+12,Constantinople,Barcelona,Wool Cloth,16,120,35,0,0
+12,Tunis,Alexandria,Bread / Hardtack,32,42,1036,24,24
+12,Tunis,Naples,Wine,15,65,28,0,0
+12,Tunis,Barcelona,Wool Cloth,10,77,28,0,0
+12,Genoa,Alexandria,Bread / Hardtack,47,50,153,3,3
+12,Genoa,Naples,Wine,18,65,3,0,0
+12,Genoa,Barcelona,Wool Cloth,13,74,3,0,0
+12,Venice,Alexandria,Bread / Hardtack,53,47,176,3,3
+12,Venice,Naples,Wine,23,75,35,0,0
+12,Venice,Barcelona,Wool Cloth,15,103,35,0,0
+12,Barcelona,Alexandria,Bread / Hardtack,35,53,128,2,2
+12,Barcelona,Naples,Wine,17,78,22,0,0
+12,Naples,Alexandria,Bread / Hardtack,30,43,137,3,3
+12,Naples,Barcelona,Wool Cloth,12,82,8,0,0
+12,Ragusa,Alexandria,Bread / Hardtack,28,41,105,2,2
+12,Ragusa,Naples,Wine,13,69,23,0,0
+12,Ragusa,Barcelona,Wool Cloth,9,107,23,0,0
+12,Alexandria,Naples,Wine,19,98,169,1,1
+12,Alexandria,Barcelona,Wool Cloth,14,128,71,0,0
+13,Alexandria,Naples,Wine,20,98,793,8,8
+13,Alexandria,Barcelona,Wool Cloth,15,128,9,0,0
+13,Ragusa,Alexandria,Bread / Hardtack,23,41,107,2,2
+13,Ragusa,Naples,Wine,12,69,25,0,0
+13,Ragusa,Barcelona,Wool Cloth,9,107,25,0,0
+13,Naples,Barcelona,Wool Cloth,12,82,152,1,1
+13,Barcelona,Alexandria,Bread / Hardtack,38,53,138,2,2
+13,Tunis,Alexandria,Bread / Hardtack,31,42,123,2,2
+13,Tunis,Naples,Wine,13,65,39,0,0
+13,Tunis,Barcelona,Wool Cloth,10,77,39,0,0
+13,Genoa,Alexandria,Bread / Hardtack,42,50,149,2,2
+13,Genoa,Naples,Wine,18,65,49,0,0
+13,Genoa,Barcelona,Wool Cloth,5,57,49,0,0
+13,Constantinople,Alexandria,Bread / Hardtack,58,38,185,4,4
+13,Constantinople,Naples,Wine,23,88,33,0,0
+13,Constantinople,Barcelona,Wool Cloth,16,120,33,0,0
+13,Venice,Alexandria,Bread / Hardtack,53,47,176,3,3
+13,Venice,Naples,Wine,21,75,35,0,0
+13,Venice,Barcelona,Wool Cloth,15,103,35,0,0
+14,Barcelona,Alexandria,Bread / Hardtack,34,53,132,2,2
+14,Barcelona,Naples,Wine,15,78,26,0,0
+14,Ragusa,Alexandria,Bread / Hardtack,29,41,113,2,2
+14,Ragusa,Naples,Wine,7,69,31,0,0
+14,Ragusa,Barcelona,Wool Cloth,9,107,31,0,0
+14,Constantinople,Alexandria,Bread / Hardtack,53,38,179,4,4
+14,Constantinople,Naples,Wine,23,88,27,0,0
+14,Constantinople,Barcelona,Wool Cloth,16,120,27,0,0
+14,Venice,Alexandria,Bread / Hardtack,50,47,171,3,3
+14,Venice,Naples,Wine,21,75,30,0,0
+14,Venice,Barcelona,Wool Cloth,14,103,30,0,0
+14,Tunis,Alexandria,Bread / Hardtack,30,42,163,3,3
+14,Tunis,Naples,Wine,13,65,37,0,0
+14,Tunis,Barcelona,Wool Cloth,9,77,37,0,0
+14,Alexandria,Naples,Wine,20,98,197,2,2
+14,Alexandria,Barcelona,Wool Cloth,14,128,1,0,0
+14,Genoa,Alexandria,Bread / Hardtack,42,50,148,2,2
+14,Genoa,Naples,Wine,18,65,48,0,0
+14,Genoa,Barcelona,Wool Cloth,13,74,48,0,0
+14,Naples,Alexandria,Bread / Hardtack,41,43,161,3,3
+14,Naples,Barcelona,Wool Cloth,7,82,32,0,0
+15,Naples,Alexandria,Bread / Hardtack,39,43,677,15,15
+15,Naples,Barcelona,Wool Cloth,11,82,32,0,0
+15,Tunis,Alexandria,Bread / Hardtack,29,42,105,2,2
+15,Tunis,Naples,Wine,14,65,21,0,0
+15,Tunis,Barcelona,Wool Cloth,9,77,21,0,0
+15,Venice,Alexandria,Bread / Hardtack,51,47,167,3,3
+15,Venice,Naples,Wine,21,75,26,0,0
+15,Venice,Barcelona,Wool Cloth,14,103,26,0,0
+15,Barcelona,Alexandria,Bread / Hardtack,36,53,140,2,2
+15,Barcelona,Naples,Wine,14,78,34,0,0
+15,Genoa,Alexandria,Bread / Hardtack,43,50,157,3,3
+15,Genoa,Naples,Wine,15,65,7,0,0
+15,Genoa,Barcelona,Wool Cloth,11,74,7,0,0
+15,Ragusa,Alexandria,Bread / Hardtack,27,41,98,2,2
+15,Ragusa,Naples,Wine,12,69,16,0,0
+15,Ragusa,Barcelona,Wool Cloth,9,107,16,0,0
+15,Constantinople,Alexandria,Bread / Hardtack,51,38,179,4,4
+15,Constantinople,Naples,Wine,22,88,27,0,0
+15,Constantinople,Barcelona,Wool Cloth,15,120,27,0,0
+15,Alexandria,Naples,Wine,15,98,235,2,2
+15,Alexandria,Barcelona,Wool Cloth,14,128,39,0,0
+16,Venice,Alexandria,Bread / Hardtack,49,47,161,3,3
+16,Venice,Naples,Wine,21,75,20,0,0
+16,Venice,Barcelona,Wool Cloth,13,103,20,0,0
+16,Barcelona,Alexandria,Bread / Hardtack,37,53,128,2,2
+16,Barcelona,Naples,Wine,15,78,22,0,0
+16,Naples,Alexandria,Bread / Hardtack,39,43,137,3,3
+16,Naples,Barcelona,Wool Cloth,11,82,8,0,0
+16,Constantinople,Alexandria,Bread / Hardtack,47,38,176,4,4
+16,Constantinople,Naples,Wine,23,88,24,0,0
+16,Constantinople,Barcelona,Wool Cloth,15,120,24,0,0
+16,Tunis,Alexandria,Bread / Hardtack,33,42,108,2,2
+16,Tunis,Naples,Wine,14,65,24,0,0
+16,Tunis,Barcelona,Wool Cloth,5,71,24,0,0
+16,Ragusa,Alexandria,Bread / Hardtack,17,41,94,2,2
+16,Ragusa,Naples,Wine,13,69,12,0,0
+16,Ragusa,Barcelona,Wool Cloth,8,107,12,0,0
+16,Alexandria,Naples,Wine,18,98,158,1,1
+16,Alexandria,Barcelona,Wool Cloth,11,128,60,0,0
+16,Genoa,Alexandria,Bread / Hardtack,39,50,143,2,2
+16,Genoa,Naples,Wine,19,65,43,0,0
+16,Genoa,Barcelona,Wool Cloth,12,74,43,0,0
+17,Naples,Alexandria,Bread / Hardtack,39,43,149,3,3
+17,Naples,Barcelona,Wool Cloth,11,82,20,0,0
+17,Barcelona,Alexandria,Bread / Hardtack,31,53,117,2,2
+17,Barcelona,Naples,Wine,5,55,11,0,0
+17,Genoa,Alexandria,Bread / Hardtack,43,50,140,2,2
+17,Genoa,Naples,Wine,4,41,40,0,0
+17,Genoa,Barcelona,Wool Cloth,12,74,40,0,0
+17,Ragusa,Alexandria,Bread / Hardtack,15,40,96,2,2
+17,Ragusa,Naples,Wine,12,69,16,0,0
+17,Ragusa,Barcelona,Wool Cloth,9,107,16,0,0
+17,Venice,Alexandria,Bread / Hardtack,44,47,162,3,3
+17,Venice,Naples,Wine,21,75,21,0,0
+17,Venice,Barcelona,Wool Cloth,14,103,21,0,0
+17,Tunis,Alexandria,Bread / Hardtack,26,42,122,2,2
+17,Tunis,Naples,Wine,13,65,38,0,0
+17,Tunis,Barcelona,Wool Cloth,9,77,38,0,0
+17,Alexandria,Naples,Wine,19,98,156,1,1
+17,Alexandria,Barcelona,Wool Cloth,13,128,58,0,0
+17,Constantinople,Alexandria,Bread / Hardtack,54,38,184,4,4
+17,Constantinople,Naples,Wine,22,88,32,0,0
+17,Constantinople,Barcelona,Wool Cloth,15,120,32,0,0
+18,Ragusa,Alexandria,Bread / Hardtack,22,41,95,2,2
+18,Ragusa,Naples,Wine,11,69,13,0,0
+18,Ragusa,Barcelona,Wool Cloth,8,107,13,0,0
+18,Constantinople,Alexandria,Bread / Hardtack,51,38,183,4,4
+18,Constantinople,Naples,Wine,20,88,31,0,0
+18,Constantinople,Barcelona,Wool Cloth,14,120,31,0,0
+18,Barcelona,Alexandria,Bread / Hardtack,31,53,115,2,2
+18,Barcelona,Naples,Wine,14,78,9,0,0
+18,Alexandria,Naples,Wine,18,98,219,2,2
+18,Alexandria,Barcelona,Wool Cloth,7,120,23,0,0
+18,Tunis,Alexandria,Bread / Hardtack,8,28,104,3,3
+18,Tunis,Naples,Wine,13,65,20,0,0
+18,Tunis,Barcelona,Wool Cloth,9,77,20,0,0
+18,Genoa,Alexandria,Bread / Hardtack,42,50,133,2,2
+18,Genoa,Naples,Wine,18,65,33,0,0
+18,Genoa,Barcelona,Wool Cloth,12,74,33,0,0
+18,Venice,Alexandria,Bread / Hardtack,49,47,155,3,3
+18,Venice,Naples,Wine,20,75,14,0,0
+18,Venice,Barcelona,Wool Cloth,14,103,14,0,0
+18,Naples,Alexandria,Bread / Hardtack,38,43,140,3,3
+19,Tunis,Alexandria,Bread / Hardtack,29,42,131,3,3
+19,Tunis,Naples,Wine,11,65,5,0,0
+19,Tunis,Barcelona,Wool Cloth,9,77,5,0,0
+19,Naples,Alexandria,Bread / Hardtack,35,43,476,11,11
+19,Naples,Barcelona,Wool Cloth,10,82,3,0,0
+19,Ragusa,Alexandria,Bread / Hardtack,28,41,86,2,2
+19,Ragusa,Naples,Wine,12,69,4,0,0
+19,Ragusa,Barcelona,Wool Cloth,6,107,4,0,0
+19,Barcelona,Alexandria,Bread / Hardtack,7,34,113,3,3
+19,Barcelona,Naples,Wine,15,78,11,0,0
+19,Constantinople,Alexandria,Bread / Hardtack,51,38,168,4,4
+19,Constantinople,Naples,Wine,22,88,16,0,0
+19,Constantinople,Barcelona,Wool Cloth,13,120,16,0,0
+19,Venice,Alexandria,Bread / Hardtack,47,47,157,3,3
+19,Venice,Naples,Wine,18,75,16,0,0
+19,Venice,Barcelona,Wool Cloth,14,103,16,0,0
+19,Genoa,Alexandria,Bread / Hardtack,37,50,143,2,2
+19,Genoa,Naples,Wine,11,65,43,0,0
+19,Genoa,Barcelona,Wool Cloth,11,74,43,0,0
+19,Alexandria,Naples,Wine,15,98,497,5,5
+19,Alexandria,Barcelona,Wool Cloth,12,128,7,0,0
+20,Naples,Alexandria,Bread / Hardtack,29,43,156,3,3
+20,Naples,Barcelona,Wool Cloth,8,82,27,0,0
+20,Ragusa,Alexandria,Bread / Hardtack,25,41,93,2,2
+20,Ragusa,Naples,Wine,11,69,11,0,0
+20,Ragusa,Barcelona,Wool Cloth,6,107,11,0,0
+20,Barcelona,Alexandria,Bread / Hardtack,30,53,106,2,2
+20,Barcelona,Naples,Wine,14,78,0,0,0
+20,Venice,Alexandria,Bread / Hardtack,42,47,153,3,3
+20,Venice,Naples,Wine,19,75,12,0,0
+20,Venice,Barcelona,Wool Cloth,12,103,12,0,0
+20,Alexandria,Naples,Wine,6,67,186,2,2
+20,Alexandria,Barcelona,Wool Cloth,12,128,52,0,0
+20,Tunis,Alexandria,Bread / Hardtack,30,42,102,2,2
+20,Tunis,Naples,Wine,7,60,18,0,0
+20,Tunis,Barcelona,Wool Cloth,8,77,18,0,0
+20,Constantinople,Alexandria,Bread / Hardtack,50,38,160,4,4
+20,Constantinople,Naples,Wine,21,88,8,0,0
+20,Constantinople,Barcelona,Wool Cloth,13,120,8,0,0
+20,Genoa,Alexandria,Bread / Hardtack,33,50,131,2,2
+20,Genoa,Naples,Wine,15,65,31,0,0
+20,Genoa,Barcelona,Wool Cloth,11,74,31,0,0
+21,Alexandria,Naples,Wine,18,98,393,4,4
+21,Alexandria,Barcelona,Wool Cloth,12,128,1,0,0
+21,Constantinople,Alexandria,Bread / Hardtack,49,38,175,4,4
+21,Constantinople,Naples,Wine,21,88,23,0,0
+21,Constantinople,Barcelona,Wool Cloth,14,120,23,0,0
+21,Naples,Alexandria,Bread / Hardtack,28,43,123,2,2
+21,Naples,Barcelona,Wool Cloth,1,47,37,0,0
+21,Tunis,Alexandria,Bread / Hardtack,26,42,106,2,2
+21,Tunis,Naples,Wine,12,65,22,0,0
+21,Tunis,Barcelona,Wool Cloth,9,77,22,0,0
+21,Genoa,Alexandria,Bread / Hardtack,22,50,126,2,2
+21,Genoa,Naples,Wine,17,65,26,0,0
+21,Genoa,Barcelona,Wool Cloth,11,74,26,0,0
+21,Barcelona,Alexandria,Bread / Hardtack,15,46,105,2,2
+21,Barcelona,Naples,Wine,14,78,13,0,0
+21,Venice,Alexandria,Bread / Hardtack,42,47,147,3,3
+21,Venice,Naples,Wine,20,75,6,0,0
+21,Venice,Barcelona,Wool Cloth,14,103,6,0,0
+21,Ragusa,Alexandria,Bread / Hardtack,24,41,83,2,2
+21,Ragusa,Naples,Wine,12,69,1,0,0
+21,Ragusa,Barcelona,Wool Cloth,6,107,1,0,0
+22,Naples,Alexandria,Bread / Hardtack,32,43,114,2,2
+22,Naples,Barcelona,Wool Cloth,6,82,28,0,0
+22,Venice,Alexandria,Bread / Hardtack,42,47,153,3,3
+22,Venice,Naples,Wine,20,75,12,0,0
+22,Venice,Barcelona,Wool Cloth,13,103,12,0,0
+22,Tunis,Alexandria,Bread / Hardtack,26,42,99,2,2
+22,Tunis,Naples,Wine,12,65,15,0,0
+22,Tunis,Barcelona,Wool Cloth,9,77,15,0,0
+22,Alexandria,Naples,Wine,3,61,148,2,2
+22,Alexandria,Barcelona,Wool Cloth,12,128,26,0,0
+22,Genoa,Alexandria,Bread / Hardtack,35,50,124,2,2
+22,Genoa,Naples,Wine,16,65,24,0,0
+22,Genoa,Barcelona,Wool Cloth,5,60,24,0,0
+22,Constantinople,Alexandria,Bread / Hardtack,47,38,155,4,4
+22,Constantinople,Naples,Wine,19,88,3,0,0
+22,Constantinople,Barcelona,Wool Cloth,14,120,3,0,0
+22,Ragusa,Alexandria,Bread / Hardtack,24,41,86,2,2
+22,Ragusa,Naples,Wine,3,43,4,0,0
+22,Ragusa,Barcelona,Wool Cloth,7,107,4,0,0
+22,Barcelona,Alexandria,Bread / Hardtack,31,53,108,2,2
+22,Barcelona,Naples,Wine,2,44,2,0,0
+23,Naples,Alexandria,Bread / Hardtack,14,34,115,3,3
+23,Naples,Barcelona,Wool Cloth,9,82,13,0,0
+23,Constantinople,Alexandria,Bread / Hardtack,46,38,163,4,4
+23,Constantinople,Naples,Wine,21,88,11,0,0
+23,Constantinople,Barcelona,Wool Cloth,12,120,11,0,0
+23,Genoa,Alexandria,Bread / Hardtack,38,50,129,2,2
+23,Genoa,Naples,Wine,16,65,29,0,0
+23,Genoa,Barcelona,Wool Cloth,9,74,29,0,0
+23,Barcelona,Alexandria,Bread / Hardtack,30,53,238,4,4
+23,Venice,Alexandria,Bread / Hardtack,39,47,141,3,3
+23,Venice,Naples,Wine,18,75,0,0,0
+23,Venice,Barcelona,Wool Cloth,13,103,0,0,0
+23,Alexandria,Naples,Wine,17,98,215,2,2
+23,Alexandria,Barcelona,Wool Cloth,8,128,19,0,0
+23,Tunis,Alexandria,Bread / Hardtack,14,40,99,2,2
+23,Tunis,Naples,Wine,12,65,19,0,0
+23,Tunis,Barcelona,Wool Cloth,8,77,19,0,0
+23,Ragusa,Alexandria,Bread / Hardtack,25,41,80,1,1
+23,Ragusa,Naples,Wine,11,69,39,0,0
+23,Ragusa,Barcelona,Wool Cloth,2,64,39,0,0
+24,Alexandria,Naples,Wine,16,98,902,9,9
+24,Alexandria,Barcelona,Wool Cloth,12,128,20,0,0
+24,Constantinople,Alexandria,Bread / Hardtack,46,38,166,4,4
+24,Constantinople,Naples,Wine,18,88,14,0,0
+24,Constantinople,Barcelona,Wool Cloth,13,120,14,0,0
+24,Genoa,Alexandria,Bread / Hardtack,38,50,118,2,2
+24,Genoa,Naples,Wine,16,65,18,0,0
+24,Genoa,Barcelona,Wool Cloth,3,47,18,0,0
+24,Ragusa,Alexandria,Bread / Hardtack,11,34,79,2,2
+24,Ragusa,Naples,Wine,11,69,11,0,0
+24,Ragusa,Barcelona,Wool Cloth,7,107,11,0,0
+24,Tunis,Alexandria,Bread / Hardtack,19,42,106,2,2
+24,Tunis,Naples,Wine,11,65,22,0,0
+24,Tunis,Barcelona,Wool Cloth,8,77,22,0,0
+24,Venice,Alexandria,Bread / Hardtack,38,47,137,2,2
+24,Venice,Naples,Wine,18,75,43,0,0
+24,Venice,Barcelona,Wool Cloth,12,103,43,0,0
+24,Naples,Alexandria,Bread / Hardtack,11,32,107,3,3
+24,Naples,Barcelona,Wool Cloth,6,82,11,0,0
+24,Barcelona,Alexandria,Bread / Hardtack,2,30,101,3,2
+24,Barcelona,Naples,Wine,13,78,41,0,0
+25,Ragusa,Alexandria,Bread / Hardtack,24,41,89,2,2
+25,Ragusa,Naples,Wine,8,69,7,0,0
+25,Ragusa,Barcelona,Wool Cloth,7,107,7,0,0
+25,Genoa,Alexandria,Bread / Hardtack,37,50,123,2,2
+25,Genoa,Naples,Wine,14,65,23,0,0
+25,Genoa,Barcelona,Wool Cloth,10,74,23,0,0
+25,Naples,Alexandria,Bread / Hardtack,30,43,107,2,2
+25,Barcelona,Alexandria,Bread / Hardtack,31,53,160,3,3
+25,Barcelona,Naples,Wine,3,49,1,0,0
+25,Constantinople,Alexandria,Bread / Hardtack,44,38,144,3,3
+25,Constantinople,Naples,Wine,20,88,30,0,0
+25,Constantinople,Barcelona,Wool Cloth,13,120,30,0,0
+25,Venice,Alexandria,Bread / Hardtack,40,47,135,2,2
+25,Venice,Naples,Wine,18,75,41,0,0
+25,Venice,Barcelona,Wool Cloth,13,103,41,0,0
+25,Tunis,Alexandria,Bread / Hardtack,25,42,88,2,2
+25,Tunis,Naples,Wine,1,36,4,0,0
+25,Alexandria,Naples,Wine,14,98,426,4,4
+25,Alexandria,Barcelona,Wool Cloth,12,128,34,0,0
+26,Ragusa,Alexandria,Bread / Hardtack,23,41,91,2,2
+26,Ragusa,Naples,Wine,10,69,9,0,0
+26,Ragusa,Barcelona,Wool Cloth,6,107,9,0,0
+26,Genoa,Alexandria,Bread / Hardtack,34,50,116,2,2
+26,Genoa,Barcelona,Wool Cloth,10,74,16,0,0
+26,Naples,Alexandria,Bread / Hardtack,12,32,114,3,3
+26,Constantinople,Alexandria,Bread / Hardtack,42,38,141,3,3
+26,Constantinople,Naples,Wine,17,88,27,0,0
+26,Constantinople,Barcelona,Wool Cloth,13,120,27,0,0
+26,Alexandria,Naples,Wine,17,98,244,2,2
+26,Alexandria,Barcelona,Wool Cloth,10,128,48,0,0
+26,Barcelona,Alexandria,Bread / Hardtack,24,53,105,1,1
+26,Barcelona,Naples,Wine,13,78,52,0,0
+26,Tunis,Alexandria,Bread / Hardtack,18,42,84,2,2
+26,Tunis,Naples,Wine,10,65,0,0,0
+26,Tunis,Barcelona,Wool Cloth,8,77,0,0,0
+26,Venice,Alexandria,Bread / Hardtack,36,47,131,2,2
+26,Venice,Naples,Wine,17,75,37,0,0
+26,Venice,Barcelona,Wool Cloth,11,103,37,0,0
+27,Constantinople,Alexandria,Bread / Hardtack,43,38,140,3,3
+27,Constantinople,Naples,Wine,18,88,26,0,0
+27,Constantinople,Barcelona,Wool Cloth,11,120,26,0,0
+27,Naples,Alexandria,Bread / Hardtack,26,43,105,2,2
+27,Naples,Barcelona,Wool Cloth,9,82,19,0,0
+27,Ragusa,Alexandria,Bread / Hardtack,21,41,78,1,1
+27,Ragusa,Naples,Wine,7,69,37,0,0
+27,Ragusa,Barcelona,Wool Cloth,7,107,37,0,0
+27,Venice,Alexandria,Bread / Hardtack,35,47,136,2,2
+27,Venice,Naples,Wine,16,75,42,0,0
+27,Venice,Barcelona,Wool Cloth,11,103,42,0,0
+27,Barcelona,Alexandria,Bread / Hardtack,27,53,94,1,1
+27,Barcelona,Naples,Wine,13,78,41,0,0
+27,Alexandria,Naples,Wine,15,98,217,2,2
+27,Alexandria,Barcelona,Wool Cloth,10,128,21,0,0
+27,Genoa,Alexandria,Bread / Hardtack,34,50,125,2,2
+27,Genoa,Naples,Wine,15,65,25,0,0
+27,Genoa,Barcelona,Wool Cloth,9,74,25,0,0
+27,Tunis,Alexandria,Bread / Hardtack,26,42,91,2,2
+27,Tunis,Naples,Wine,7,65,7,0,0
+27,Tunis,Barcelona,Wool Cloth,8,77,7,0,0
+28,Naples,Alexandria,Bread / Hardtack,30,43,107,2,2
+28,Naples,Barcelona,Wool Cloth,9,82,21,0,0
+28,Tunis,Alexandria,Bread / Hardtack,25,42,201,4,4
+28,Tunis,Barcelona,Wool Cloth,7,77,33,0,0
+28,Barcelona,Alexandria,Bread / Hardtack,23,53,90,1,1
+28,Barcelona,Naples,Wine,12,78,37,0,0
+28,Constantinople,Alexandria,Bread / Hardtack,42,38,136,3,3
+28,Constantinople,Naples,Wine,19,88,22,0,0
+28,Constantinople,Barcelona,Wool Cloth,11,120,22,0,0
+28,Genoa,Alexandria,Bread / Hardtack,34,50,114,2,2
+28,Genoa,Naples,Wine,15,65,14,0,0
+28,Genoa,Barcelona,Wool Cloth,10,74,14,0,0
+28,Alexandria,Naples,Wine,16,98,284,2,2
+28,Alexandria,Barcelona,Wool Cloth,11,128,88,0,0
+28,Venice,Alexandria,Bread / Hardtack,39,47,127,2,2
+28,Venice,Naples,Wine,17,75,33,0,0
+28,Venice,Barcelona,Wool Cloth,11,103,33,0,0
+28,Ragusa,Alexandria,Bread / Hardtack,21,41,77,1,1
+28,Ragusa,Naples,Wine,10,69,36,0,0
+28,Ragusa,Barcelona,Wool Cloth,7,107,36,0,0
+29,Alexandria,Naples,Wine,14,98,576,5,5
+29,Alexandria,Barcelona,Wool Cloth,11,128,86,0,0
+29,Genoa,Alexandria,Bread / Hardtack,25,50,109,2,2
+29,Genoa,Naples,Wine,14,65,9,0,0
+29,Genoa,Barcelona,Wool Cloth,9,74,9,0,0
+29,Tunis,Alexandria,Bread / Hardtack,26,42,89,2,2
+29,Tunis,Naples,Wine,10,65,5,0,0
+29,Tunis,Barcelona,Wool Cloth,3,57,5,0,0
+29,Naples,Alexandria,Bread / Hardtack,17,43,103,2,2
+29,Naples,Barcelona,Wool Cloth,9,82,17,0,0
+29,Constantinople,Alexandria,Bread / Hardtack,42,38,133,3,3
+29,Constantinople,Naples,Wine,18,88,19,0,0
+29,Constantinople,Barcelona,Wool Cloth,11,120,19,0,0
+29,Barcelona,Alexandria,Bread / Hardtack,27,53,90,1,1
+29,Barcelona,Naples,Wine,12,78,37,0,0
+29,Venice,Alexandria,Bread / Hardtack,40,47,127,2,2
+29,Venice,Naples,Wine,16,75,33,0,0
+29,Venice,Barcelona,Wool Cloth,11,103,33,0,0
+29,Ragusa,Alexandria,Bread / Hardtack,14,41,70,1,1
+29,Ragusa,Naples,Wine,9,69,29,0,0
+29,Ragusa,Barcelona,Wool Cloth,7,107,29,0,0
+30,Tunis,Alexandria,Bread / Hardtack,24,42,85,2,2
+30,Tunis,Naples,Wine,2,38,1,0,0
+30,Tunis,Barcelona,Wool Cloth,7,77,1,0,0
+30,Genoa,Alexandria,Bread / Hardtack,32,50,110,2,2
+30,Genoa,Naples,Wine,12,65,10,0,0
+30,Genoa,Barcelona,Wool Cloth,10,74,10,0,0
+30,Alexandria,Naples,Wine,14,98,255,2,2
+30,Alexandria,Barcelona,Wool Cloth,10,128,59,0,0
+30,Constantinople,Alexandria,Bread / Hardtack,38,38,131,3,3
+30,Constantinople,Naples,Wine,16,88,17,0,0
+30,Constantinople,Barcelona,Wool Cloth,11,120,17,0,0
+30,Naples,Alexandria,Bread / Hardtack,28,43,117,2,2
+30,Naples,Barcelona,Wool Cloth,2,50,31,0,0
+30,Barcelona,Alexandria,Bread / Hardtack,27,53,88,1,1
+30,Barcelona,Naples,Wine,11,78,35,0,0
+30,Ragusa,Alexandria,Bread / Hardtack,22,41,69,1,1
+30,Ragusa,Naples,Wine,9,69,28,0,0
+30,Ragusa,Barcelona,Wool Cloth,6,107,28,0,0
+30,Venice,Alexandria,Bread / Hardtack,35,47,130,2,2
+30,Venice,Naples,Wine,16,75,36,0,0
+30,Venice,Barcelona,Wool Cloth,11,103,36,0,0
+31,Venice,Alexandria,Bread / Hardtack,35,47,276,5,5
+31,Venice,Naples,Wine,17,75,41,0,0
+31,Venice,Barcelona,Wool Cloth,11,103,41,0,0
+31,Constantinople,Alexandria,Bread / Hardtack,38,38,131,3,3
+31,Constantinople,Naples,Wine,17,88,17,0,0
+31,Constantinople,Barcelona,Wool Cloth,11,120,17,0,0
+31,Genoa,Alexandria,Bread / Hardtack,25,50,102,2,2
+31,Genoa,Naples,Wine,14,65,2,0,0
+31,Genoa,Barcelona,Wool Cloth,8,74,2,0,0
+31,Alexandria,Naples,Wine,6,77,227,2,2
+31,Alexandria,Barcelona,Wool Cloth,10,128,73,0,0
+31,Ragusa,Alexandria,Bread / Hardtack,17,41,74,1,1
+31,Ragusa,Naples,Wine,9,69,33,0,0
+31,Ragusa,Barcelona,Wool Cloth,6,107,33,0,0
+31,Naples,Alexandria,Bread / Hardtack,27,43,119,2,2
+31,Tunis,Alexandria,Bread / Hardtack,18,42,95,2,2
+31,Tunis,Naples,Wine,11,65,11,0,0
+31,Tunis,Barcelona,Wool Cloth,7,77,11,0,0
+31,Barcelona,Alexandria,Bread / Hardtack,23,53,85,1,1
+31,Barcelona,Naples,Wine,12,78,32,0,0
+32,Ragusa,Alexandria,Bread / Hardtack,19,41,77,1,1
+32,Ragusa,Naples,Wine,5,66,36,0,0
+32,Ragusa,Barcelona,Wool Cloth,7,107,36,0,0
+32,Venice,Alexandria,Bread / Hardtack,34,47,116,2,2
+32,Venice,Naples,Wine,16,75,22,0,0
+32,Venice,Barcelona,Wool Cloth,10,103,22,0,0
+32,Alexandria,Naples,Wine,5,69,160,2,2
+32,Alexandria,Barcelona,Wool Cloth,9,128,22,0,0
+32,Barcelona,Alexandria,Bread / Hardtack,13,50,125,2,2
+32,Barcelona,Naples,Wine,11,78,25,0,0
+32,Naples,Alexandria,Bread / Hardtack,26,43,92,2,2
+32,Naples,Barcelona,Wool Cloth,1,48,6,0,0
+32,Genoa,Alexandria,Bread / Hardtack,21,50,110,2,2
+32,Genoa,Naples,Wine,13,65,10,0,0
+32,Genoa,Barcelona,Wool Cloth,9,74,10,0,0
+32,Constantinople,Alexandria,Bread / Hardtack,38,38,141,3,3
+32,Constantinople,Naples,Wine,15,88,27,0,0
+32,Constantinople,Barcelona,Wool Cloth,10,120,27,0,0
+32,Tunis,Alexandria,Bread / Hardtack,24,42,76,1,1
+32,Tunis,Naples,Wine,10,65,34,0,0
+32,Tunis,Barcelona,Wool Cloth,3,57,34,0,0
+33,Venice,Alexandria,Bread / Hardtack,33,47,114,2,2
+33,Venice,Naples,Wine,15,75,20,0,0
+33,Venice,Barcelona,Wool Cloth,9,103,20,0,0
+33,Naples,Alexandria,Bread / Hardtack,28,43,96,2,2
+33,Naples,Barcelona,Wool Cloth,8,82,10,0,0
+33,Genoa,Alexandria,Bread / Hardtack,28,50,98,1,1
+33,Genoa,Naples,Wine,13,65,48,0,0
+33,Genoa,Barcelona,Wool Cloth,8,74,48,0,0
+33,Barcelona,Alexandria,Bread / Hardtack,26,53,89,1,1
+33,Alexandria,Naples,Wine,13,98,135,1,1
+33,Alexandria,Barcelona,Wool Cloth,1,73,37,0,0
+33,Tunis,Alexandria,Bread / Hardtack,23,42,77,1,1
+33,Tunis,Barcelona,Wool Cloth,7,77,35,0,0
+33,Constantinople,Alexandria,Bread / Hardtack,36,38,134,3,3
+33,Constantinople,Naples,Wine,16,88,20,0,0
+33,Constantinople,Barcelona,Wool Cloth,11,120,20,0,0
+33,Ragusa,Alexandria,Bread / Hardtack,17,41,72,1,1
+33,Ragusa,Naples,Wine,9,69,31,0,0
+33,Ragusa,Barcelona,Wool Cloth,6,107,31,0,0
+34,Alexandria,Naples,Wine,13,98,420,4,4
+34,Alexandria,Barcelona,Wool Cloth,9,128,28,0,0
+34,Naples,Alexandria,Bread / Hardtack,18,43,125,2,2
+34,Naples,Barcelona,Wool Cloth,4,68,39,0,0
+34,Constantinople,Alexandria,Bread / Hardtack,35,38,123,3,3
+34,Constantinople,Naples,Wine,14,88,9,0,0
+34,Constantinople,Barcelona,Wool Cloth,11,120,9,0,0
+34,Tunis,Alexandria,Bread / Hardtack,14,42,87,2,2
+34,Tunis,Naples,Wine,10,65,3,0,0
+34,Tunis,Barcelona,Wool Cloth,6,77,3,0,0
+34,Venice,Alexandria,Bread / Hardtack,34,47,117,2,2
+34,Venice,Naples,Wine,13,75,23,0,0
+34,Venice,Barcelona,Wool Cloth,9,103,23,0,0
+34,Ragusa,Alexandria,Bread / Hardtack,8,31,65,2,2
+34,Ragusa,Naples,Wine,9,69,3,0,0
+34,Ragusa,Barcelona,Wool Cloth,6,107,3,0,0
+34,Genoa,Alexandria,Bread / Hardtack,27,50,96,1,1
+34,Genoa,Naples,Wine,12,65,46,0,0
+34,Genoa,Barcelona,Wool Cloth,6,74,46,0,0
+34,Barcelona,Alexandria,Bread / Hardtack,9,38,80,2,2
+34,Barcelona,Naples,Wine,10,78,4,0,0
+35,Naples,Alexandria,Bread / Hardtack,24,43,110,2,2
+35,Naples,Barcelona,Wool Cloth,7,82,24,0,0
+35,Barcelona,Alexandria,Bread / Hardtack,25,53,486,9,9
+35,Genoa,Alexandria,Bread / Hardtack,26,50,105,2,2
+35,Genoa,Naples,Wine,13,65,5,0,0
+35,Genoa,Barcelona,Wool Cloth,1,43,5,0,0
+35,Alexandria,Barcelona,Wool Cloth,7,128,112,0,0
+35,Ragusa,Alexandria,Bread / Hardtack,18,41,83,2,2
+35,Ragusa,Naples,Wine,9,69,1,0,0
+35,Ragusa,Barcelona,Wool Cloth,5,107,1,0,0
+35,Venice,Alexandria,Bread / Hardtack,31,47,113,2,2
+35,Venice,Naples,Wine,14,75,19,0,0
+35,Venice,Barcelona,Wool Cloth,10,103,19,0,0
+35,Tunis,Alexandria,Bread / Hardtack,21,42,98,2,2
+35,Tunis,Naples,Wine,9,65,14,0,0
+35,Tunis,Barcelona,Wool Cloth,7,77,14,0,0
+35,Constantinople,Alexandria,Bread / Hardtack,33,38,120,3,3
+35,Constantinople,Naples,Wine,15,88,6,0,0
+35,Constantinople,Barcelona,Wool Cloth,10,120,6,0,0
+36,Genoa,Alexandria,Bread / Hardtack,25,50,92,1,1
+36,Genoa,Naples,Wine,12,65,42,0,0
+36,Genoa,Barcelona,Wool Cloth,8,74,42,0,0
+36,Alexandria,Naples,Wine,14,98,347,3,3
+36,Alexandria,Barcelona,Wool Cloth,9,128,53,0,0
+36,Ragusa,Alexandria,Bread / Hardtack,20,41,63,1,1
+36,Ragusa,Naples,Wine,8,69,22,0,0
+36,Ragusa,Barcelona,Wool Cloth,6,107,22,0,0
+36,Venice,Alexandria,Bread / Hardtack,31,47,111,2,2
+36,Venice,Naples,Wine,14,75,17,0,0
+36,Venice,Barcelona,Wool Cloth,9,103,17,0,0
+36,Tunis,Alexandria,Bread / Hardtack,4,26,69,2,2
+36,Tunis,Naples,Wine,10,65,17,0,0
+36,Tunis,Barcelona,Wool Cloth,7,77,17,0,0
+36,Barcelona,Alexandria,Bread / Hardtack,10,44,86,1,1
+36,Barcelona,Naples,Wine,11,78,42,0,0
+36,Constantinople,Alexandria,Bread / Hardtack,36,38,119,3,3
+36,Constantinople,Naples,Wine,15,88,5,0,0
+36,Constantinople,Barcelona,Wool Cloth,10,120,5,0,0
+36,Naples,Alexandria,Bread / Hardtack,20,43,86,2,2
+36,Naples,Barcelona,Wool Cloth,1,47,0,0,0
+37,Constantinople,Alexandria,Bread / Hardtack,32,38,120,3,3
+37,Constantinople,Naples,Wine,15,88,6,0,0
+37,Constantinople,Barcelona,Wool Cloth,10,120,6,0,0
+37,Ragusa,Alexandria,Bread / Hardtack,17,41,62,1,1
+37,Ragusa,Naples,Wine,8,69,21,0,0
+37,Ragusa,Barcelona,Wool Cloth,6,107,21,0,0
+37,Tunis,Alexandria,Bread / Hardtack,21,42,69,1,1
+37,Tunis,Naples,Wine,8,65,27,0,0
+37,Naples,Alexandria,Bread / Hardtack,24,43,868,20,20
+37,Naples,Barcelona,Wool Cloth,8,82,8,0,0
+37,Genoa,Alexandria,Bread / Hardtack,23,50,92,1,1
+37,Genoa,Naples,Wine,12,65,42,0,0
+37,Genoa,Barcelona,Wool Cloth,8,74,42,0,0
+37,Venice,Alexandria,Bread / Hardtack,33,47,107,2,2
+37,Venice,Naples,Wine,13,75,13,0,0
+37,Venice,Barcelona,Wool Cloth,10,103,13,0,0
+37,Alexandria,Naples,Wine,3,60,195,3,3
+37,Alexandria,Barcelona,Wool Cloth,9,128,15,0,0
+37,Barcelona,Alexandria,Bread / Hardtack,22,53,75,1,1
+38,Constantinople,Alexandria,Bread / Hardtack,35,38,116,3,3
+38,Constantinople,Naples,Wine,14,88,2,0,0
+38,Constantinople,Barcelona,Wool Cloth,10,120,2,0,0
+38,Venice,Alexandria,Bread / Hardtack,31,47,106,2,2
+38,Venice,Naples,Wine,14,75,12,0,0
+38,Venice,Barcelona,Wool Cloth,10,103,12,0,0
+38,Tunis,Alexandria,Bread / Hardtack,21,42,74,1,1
+38,Tunis,Naples,Wine,2,39,32,0,0
+38,Tunis,Barcelona,Wool Cloth,6,77,32,0,0
+38,Ragusa,Alexandria,Bread / Hardtack,18,41,71,1,1
+38,Ragusa,Naples,Wine,8,69,30,0,0
+38,Ragusa,Barcelona,Wool Cloth,6,107,30,0,0
+38,Naples,Alexandria,Bread / Hardtack,2,24,81,3,2
+38,Naples,Barcelona,Wool Cloth,8,82,33,0,0
+38,Genoa,Alexandria,Bread / Hardtack,22,50,95,1,1
+38,Genoa,Naples,Wine,11,65,45,0,0
+38,Genoa,Barcelona,Wool Cloth,8,74,45,0,0
+38,Barcelona,Alexandria,Bread / Hardtack,22,53,99,1,1
+38,Barcelona,Naples,Wine,5,71,46,0,0
+38,Alexandria,Naples,Wine,12,98,203,2,2
+39,Ragusa,Alexandria,Bread / Hardtack,17,41,60,1,1
+39,Ragusa,Naples,Wine,3,49,19,0,0
+39,Ragusa,Barcelona,Wool Cloth,5,107,19,0,0
+39,Constantinople,Alexandria,Bread / Hardtack,32,38,108,2,2
+39,Constantinople,Naples,Wine,14,88,32,0,0
+39,Constantinople,Barcelona,Wool Cloth,9,120,32,0,0
+39,Alexandria,Naples,Wine,13,98,1165,11,11
+39,Alexandria,Barcelona,Wool Cloth,9,128,87,0,0
+39,Genoa,Alexandria,Bread / Hardtack,27,50,89,1,1
+39,Genoa,Naples,Wine,11,65,39,0,0
+39,Genoa,Barcelona,Wool Cloth,7,74,39,0,0
+39,Tunis,Alexandria,Bread / Hardtack,19,42,82,1,1
+39,Tunis,Naples,Wine,4,59,40,0,0
+39,Tunis,Barcelona,Wool Cloth,6,77,40,0,0
+39,Barcelona,Alexandria,Bread / Hardtack,7,36,75,2,2
+39,Barcelona,Naples,Wine,9,78,3,0,0
+39,Venice,Alexandria,Bread / Hardtack,32,47,115,2,2
+39,Venice,Naples,Wine,14,75,21,0,0
+39,Venice,Barcelona,Wool Cloth,9,103,21,0,0
+40,Genoa,Alexandria,Bread / Hardtack,27,50,95,1,1
+40,Genoa,Naples,Wine,11,65,45,0,0
+40,Genoa,Barcelona,Wool Cloth,7,74,45,0,0
+40,Constantinople,Alexandria,Bread / Hardtack,33,38,110,2,2
+40,Constantinople,Naples,Wine,13,88,34,0,0
+40,Constantinople,Barcelona,Wool Cloth,10,120,34,0,0
+40,Barcelona,Alexandria,Bread / Hardtack,20,53,73,1,1
+40,Barcelona,Naples,Wine,3,52,20,0,0
+40,Venice,Alexandria,Bread / Hardtack,29,47,99,2,2
+40,Venice,Naples,Wine,14,75,5,0,0
+40,Venice,Barcelona,Wool Cloth,9,103,5,0,0
+40,Ragusa,Alexandria,Bread / Hardtack,14,41,61,1,1
+40,Ragusa,Naples,Wine,8,69,20,0,0
+40,Ragusa,Barcelona,Wool Cloth,5,107,20,0,0
+40,Tunis,Alexandria,Bread / Hardtack,20,42,67,1,1
+40,Tunis,Naples,Wine,4,50,25,0,0
+40,Alexandria,Naples,Wine,11,98,128,1,1
+40,Alexandria,Barcelona,Wool Cloth,8,128,30,0,0
+40,Naples,Alexandria,Bread / Hardtack,23,43,83,1,1
+41,Ragusa,Alexandria,Bread / Hardtack,14,41,67,1,1
+41,Ragusa,Naples,Wine,7,69,26,0,0
+41,Ragusa,Barcelona,Wool Cloth,5,107,26,0,0
+41,Barcelona,Alexandria,Bread / Hardtack,19,53,86,1,1
+41,Barcelona,Naples,Wine,9,78,33,0,0
+41,Constantinople,Alexandria,Bread / Hardtack,31,38,123,3,3
+41,Constantinople,Naples,Wine,14,88,9,0,0
+41,Constantinople,Barcelona,Wool Cloth,9,120,9,0,0
+41,Genoa,Alexandria,Bread / Hardtack,26,50,83,1,1
+41,Genoa,Naples,Wine,10,65,33,0,0
+41,Genoa,Barcelona,Wool Cloth,7,74,33,0,0
+41,Venice,Alexandria,Bread / Hardtack,31,47,100,2,2
+41,Venice,Naples,Wine,12,75,6,0,0
+41,Venice,Barcelona,Wool Cloth,8,103,6,0,0
+41,Alexandria,Naples,Wine,1,56,219,3,1
+41,Alexandria,Barcelona,Wool Cloth,8,128,163,1,1
+41,Naples,Alexandria,Bread / Hardtack,24,43,98,2,2
+41,Tunis,Alexandria,Bread / Hardtack,8,32,89,2,2
+41,Tunis,Naples,Wine,8,65,25,0,0
+41,Tunis,Barcelona,Wool Cloth,5,77,25,0,0
+42,Barcelona,Alexandria,Bread / Hardtack,12,53,73,1,1
+42,Barcelona,Naples,Wine,9,78,20,0,0
+42,Tunis,Alexandria,Bread / Hardtack,20,42,118,2,2
+42,Tunis,Naples,Wine,9,65,34,0,0
+42,Tunis,Barcelona,Wool Cloth,2,58,34,0,0
+42,Venice,Alexandria,Bread / Hardtack,28,47,95,2,2
+42,Venice,Naples,Wine,12,75,1,0,0
+42,Venice,Barcelona,Wool Cloth,9,103,1,0,0
+42,Genoa,Alexandria,Bread / Hardtack,19,50,83,1,1
+42,Genoa,Naples,Wine,10,65,33,0,0
+42,Genoa,Barcelona,Wool Cloth,7,74,33,0,0
+42,Alexandria,Naples,Wine,1,54,136,2,1
+42,Alexandria,Barcelona,Wool Cloth,8,128,82,0,0
+42,Naples,Alexandria,Bread / Hardtack,22,43,87,2,2
+42,Constantinople,Alexandria,Bread / Hardtack,28,38,118,3,3
+42,Constantinople,Naples,Wine,14,88,4,0,0
+42,Constantinople,Barcelona,Wool Cloth,9,120,4,0,0
+42,Ragusa,Alexandria,Bread / Hardtack,17,41,59,1,1
+42,Ragusa,Naples,Wine,7,69,18,0,0
+42,Ragusa,Barcelona,Wool Cloth,4,107,18,0,0
+43,Naples,Alexandria,Bread / Hardtack,24,43,915,21,21
+43,Naples,Barcelona,Wool Cloth,7,82,12,0,0
+43,Alexandria,Barcelona,Wool Cloth,7,128,816,6,6
+43,Tunis,Alexandria,Bread / Hardtack,18,42,65,1,1
+43,Tunis,Naples,Wine,8,65,23,0,0
+43,Tunis,Barcelona,Wool Cloth,6,77,23,0,0
+43,Constantinople,Alexandria,Bread / Hardtack,29,38,103,2,2
+43,Constantinople,Naples,Wine,14,88,27,0,0
+43,Constantinople,Barcelona,Wool Cloth,8,120,27,0,0
+43,Barcelona,Naples,Wine,9,78,93,1,1
+43,Venice,Alexandria,Bread / Hardtack,29,47,96,2,2
+43,Venice,Naples,Wine,12,75,2,0,0
+43,Venice,Barcelona,Wool Cloth,9,103,2,0,0
+43,Ragusa,Alexandria,Bread / Hardtack,17,41,61,1,1
+43,Ragusa,Naples,Wine,4,69,20,0,0
+43,Ragusa,Barcelona,Wool Cloth,5,107,20,0,0
+43,Genoa,Alexandria,Bread / Hardtack,20,50,80,1,1
+43,Genoa,Naples,Wine,11,65,30,0,0
+43,Genoa,Barcelona,Wool Cloth,8,74,30,0,0
+44,Constantinople,Alexandria,Bread / Hardtack,28,38,104,2,2
+44,Constantinople,Naples,Wine,13,88,28,0,0
+44,Constantinople,Barcelona,Wool Cloth,8,120,28,0,0
+44,Naples,Alexandria,Bread / Hardtack,17,43,73,1,1
+44,Naples,Barcelona,Wool Cloth,7,82,30,0,0
+44,Genoa,Alexandria,Bread / Hardtack,23,50,116,2,2
+44,Genoa,Naples,Wine,8,65,16,0,0
+44,Genoa,Barcelona,Wool Cloth,7,74,16,0,0
+44,Tunis,Alexandria,Bread / Hardtack,19,42,83,1,1
+44,Tunis,Naples,Wine,8,65,41,0,0
+44,Tunis,Barcelona,Wool Cloth,1,46,41,0,0
+44,Venice,Alexandria,Bread / Hardtack,26,47,96,2,2
+44,Venice,Naples,Wine,11,75,2,0,0
+44,Venice,Barcelona,Wool Cloth,8,103,2,0,0
+44,Ragusa,Alexandria,Bread / Hardtack,16,41,62,1,1
+44,Ragusa,Naples,Wine,3,51,21,0,0
+44,Ragusa,Barcelona,Wool Cloth,5,107,21,0,0
+44,Alexandria,Naples,Wine,11,98,130,1,1
+44,Alexandria,Barcelona,Wool Cloth,6,128,32,0,0
+44,Barcelona,Alexandria,Bread / Hardtack,19,53,88,1,1
+44,Barcelona,Naples,Wine,4,69,35,0,0
+45,Ragusa,Alexandria,Bread / Hardtack,6,31,56,1,1
+45,Ragusa,Naples,Wine,7,69,25,0,0
+45,Ragusa,Barcelona,Wool Cloth,5,107,25,0,0
+45,Naples,Alexandria,Bread / Hardtack,16,43,88,2,2
+45,Naples,Barcelona,Wool Cloth,6,82,2,0,0
+45,Genoa,Alexandria,Bread / Hardtack,22,50,80,1,1
+45,Genoa,Naples,Wine,11,65,30,0,0
+45,Genoa,Barcelona,Wool Cloth,7,74,30,0,0
+45,Tunis,Alexandria,Bread / Hardtack,15,42,60,1,1
+45,Tunis,Naples,Wine,7,65,18,0,0
+45,Tunis,Barcelona,Wool Cloth,6,77,18,0,0
+45,Barcelona,Alexandria,Bread / Hardtack,20,53,74,1,1
+45,Venice,Alexandria,Bread / Hardtack,26,47,90,1,1
+45,Venice,Naples,Wine,11,75,43,0,0
+45,Venice,Barcelona,Wool Cloth,8,103,43,0,0
+45,Constantinople,Alexandria,Bread / Hardtack,28,38,99,2,2
+45,Constantinople,Naples,Wine,13,88,23,0,0
+45,Constantinople,Barcelona,Wool Cloth,9,120,23,0,0
+45,Alexandria,Naples,Wine,11,98,217,2,2
+45,Alexandria,Barcelona,Wool Cloth,3,92,21,0,0
+46,Naples,Alexandria,Bread / Hardtack,21,43,96,2,2
+46,Naples,Barcelona,Wool Cloth,4,82,10,0,0
+46,Genoa,Alexandria,Bread / Hardtack,21,50,78,1,1
+46,Genoa,Naples,Wine,10,65,28,0,0
+46,Genoa,Barcelona,Wool Cloth,7,74,28,0,0
+46,Ragusa,Alexandria,Bread / Hardtack,16,41,57,1,1
+46,Ragusa,Naples,Wine,3,61,16,0,0
+46,Ragusa,Barcelona,Wool Cloth,5,107,16,0,0
+46,Venice,Alexandria,Bread / Hardtack,26,47,90,1,1
+46,Venice,Naples,Wine,12,75,43,0,0
+46,Venice,Barcelona,Wool Cloth,8,103,43,0,0
+46,Barcelona,Alexandria,Bread / Hardtack,10,49,70,1,1
+46,Barcelona,Naples,Wine,8,78,21,0,0
+46,Constantinople,Alexandria,Bread / Hardtack,30,38,100,2,2
+46,Constantinople,Naples,Wine,12,88,24,0,0
+46,Constantinople,Barcelona,Wool Cloth,8,120,24,0,0
+46,Alexandria,Naples,Wine,1,53,149,2,1
+46,Alexandria,Barcelona,Wool Cloth,7,128,96,0,0
+46,Tunis,Alexandria,Bread / Hardtack,18,42,76,1,1
+46,Tunis,Naples,Wine,7,65,34,0,0
+47,Naples,Alexandria,Bread / Hardtack,20,43,78,1,1
+47,Naples,Barcelona,Wool Cloth,1,47,35,0,0
+47,Barcelona,Alexandria,Bread / Hardtack,9,44,64,1,1
+47,Barcelona,Naples,Wine,8,78,20,0,0
+47,Constantinople,Alexandria,Bread / Hardtack,26,38,95,2,2
+47,Constantinople,Naples,Wine,11,88,19,0,0
+47,Constantinople,Barcelona,Wool Cloth,8,120,19,0,0
+47,Venice,Alexandria,Bread / Hardtack,26,47,86,1,1
+47,Venice,Naples,Wine,12,75,39,0,0
+47,Venice,Barcelona,Wool Cloth,8,103,39,0,0
+47,Alexandria,Naples,Wine,5,86,118,1,1
+47,Alexandria,Barcelona,Wool Cloth,7,128,32,0,0
+47,Tunis,Alexandria,Bread / Hardtack,16,42,63,1,1
+47,Tunis,Naples,Wine,1,37,21,0,0
+47,Tunis,Barcelona,Wool Cloth,5,77,21,0,0
+47,Genoa,Alexandria,Bread / Hardtack,23,50,77,1,1
+47,Genoa,Naples,Wine,10,65,27,0,0
+47,Genoa,Barcelona,Wool Cloth,7,74,27,0,0
+47,Ragusa,Alexandria,Bread / Hardtack,14,41,54,1,1
+47,Ragusa,Naples,Wine,6,69,13,0,0
+47,Ragusa,Barcelona,Wool Cloth,4,107,13,0,0
+48,Barcelona,Alexandria,Bread / Hardtack,11,53,64,1,1
+48,Barcelona,Naples,Wine,8,78,11,0,0
+48,Constantinople,Alexandria,Bread / Hardtack,26,38,91,2,2
+48,Constantinople,Naples,Wine,12,88,15,0,0
+48,Constantinople,Barcelona,Wool Cloth,8,120,15,0,0
+48,Alexandria,Naples,Wine,10,98,142,1,1
+48,Alexandria,Barcelona,Wool Cloth,7,128,44,0,0
+48,Ragusa,Alexandria,Bread / Hardtack,14,41,51,1,1
+48,Ragusa,Naples,Wine,6,69,10,0,0
+48,Ragusa,Barcelona,Wool Cloth,1,70,10,0,0
+48,Genoa,Alexandria,Bread / Hardtack,23,50,95,1,1
+48,Genoa,Naples,Wine,9,65,45,0,0
+48,Genoa,Barcelona,Wool Cloth,6,74,45,0,0
+48,Tunis,Alexandria,Bread / Hardtack,17,42,64,1,1
+48,Tunis,Naples,Wine,8,65,22,0,0
+48,Tunis,Barcelona,Wool Cloth,5,77,22,0,0
+48,Naples,Alexandria,Bread / Hardtack,16,43,77,1,1
+48,Venice,Alexandria,Bread / Hardtack,24,47,94,2,2
+48,Venice,Naples,Wine,11,75,0,0,0
+48,Venice,Barcelona,Wool Cloth,8,103,0,0,0
+49,Genoa,Alexandria,Bread / Hardtack,20,50,85,1,1
+49,Genoa,Naples,Wine,9,65,35,0,0
+49,Genoa,Barcelona,Wool Cloth,6,74,35,0,0
+49,Alexandria,Naples,Wine,10,98,203,2,2
+49,Alexandria,Barcelona,Wool Cloth,7,128,7,0,0
+49,Ragusa,Alexandria,Bread / Hardtack,15,41,48,1,1
+49,Ragusa,Naples,Wine,6,69,7,0,0
+49,Ragusa,Barcelona,Wool Cloth,4,107,7,0,0
+49,Naples,Alexandria,Bread / Hardtack,11,42,71,1,1
+49,Naples,Barcelona,Wool Cloth,6,82,29,0,0
+49,Barcelona,Alexandria,Bread / Hardtack,7,42,61,1,1
+49,Barcelona,Naples,Wine,7,78,19,0,0
+49,Venice,Alexandria,Bread / Hardtack,24,47,82,1,1
+49,Venice,Naples,Wine,12,75,35,0,0
+49,Venice,Barcelona,Wool Cloth,7,103,35,0,0
+49,Constantinople,Alexandria,Bread / Hardtack,26,38,95,2,2
+49,Constantinople,Naples,Wine,11,88,19,0,0
+49,Constantinople,Barcelona,Wool Cloth,8,120,19,0,0
+49,Tunis,Alexandria,Bread / Hardtack,16,42,60,1,1
+49,Tunis,Barcelona,Wool Cloth,5,77,18,0,0
+50,Venice,Alexandria,Bread / Hardtack,23,47,85,1,1
+50,Venice,Naples,Wine,11,75,38,0,0
+50,Venice,Barcelona,Wool Cloth,7,103,38,0,0
+50,Constantinople,Alexandria,Bread / Hardtack,27,38,108,2,2
+50,Constantinople,Naples,Wine,11,88,32,0,0
+50,Constantinople,Barcelona,Wool Cloth,8,120,32,0,0
+50,Genoa,Alexandria,Bread / Hardtack,21,50,70,1,1
+50,Genoa,Naples,Wine,9,65,20,0,0
+50,Genoa,Barcelona,Wool Cloth,7,74,20,0,0
+50,Tunis,Alexandria,Bread / Hardtack,16,42,385,9,9
+50,Tunis,Naples,Wine,7,65,7,0,0
+50,Tunis,Barcelona,Wool Cloth,5,77,7,0,0
+50,Alexandria,Naples,Wine,5,98,162,1,1
+50,Alexandria,Barcelona,Wool Cloth,7,128,64,0,0
+50,Naples,Alexandria,Bread / Hardtack,19,43,68,1,1
+50,Naples,Barcelona,Wool Cloth,2,52,25,0,0
+50,Ragusa,Alexandria,Bread / Hardtack,14,41,48,1,1
+50,Ragusa,Naples,Wine,4,62,7,0,0
+50,Ragusa,Barcelona,Wool Cloth,5,107,7,0,0
+50,Barcelona,Alexandria,Bread / Hardtack,16,53,58,1,1
+50,Barcelona,Naples,Wine,8,78,5,0,0
+51,Barcelona,Alexandria,Bread / Hardtack,18,53,627,11,11
+51,Barcelona,Naples,Wine,8,78,44,0,0
+51,Tunis,Alexandria,Bread / Hardtack,3,26,66,2,2
+51,Tunis,Naples,Wine,7,65,14,0,0
+51,Tunis,Barcelona,Wool Cloth,5,77,14,0,0
+51,Naples,Alexandria,Bread / Hardtack,19,43,64,1,1
+51,Naples,Barcelona,Wool Cloth,1,51,21,0,0
+51,Constantinople,Alexandria,Bread / Hardtack,26,38,85,2,2
+51,Constantinople,Naples,Wine,11,88,9,0,0
+51,Constantinople,Barcelona,Wool Cloth,8,120,9,0,0
+51,Alexandria,Naples,Wine,3,70,182,2,2
+51,Alexandria,Barcelona,Wool Cloth,5,128,42,0,0
+51,Venice,Alexandria,Bread / Hardtack,23,47,86,1,1
+51,Venice,Naples,Wine,10,75,39,0,0
+51,Venice,Barcelona,Wool Cloth,8,103,39,0,0
+51,Ragusa,Alexandria,Bread / Hardtack,15,41,75,1,1
+51,Ragusa,Naples,Wine,7,69,34,0,0
+51,Ragusa,Barcelona,Wool Cloth,4,107,34,0,0
+51,Genoa,Alexandria,Bread / Hardtack,19,50,68,1,1
+51,Genoa,Naples,Wine,9,65,18,0,0
+51,Genoa,Barcelona,Wool Cloth,6,74,18,0,0
+52,Ragusa,Alexandria,Bread / Hardtack,13,41,142,3,3
+52,Ragusa,Naples,Wine,6,69,19,0,0
+52,Ragusa,Barcelona,Wool Cloth,4,107,19,0,0
+52,Tunis,Alexandria,Bread / Hardtack,15,42,56,1,1
+52,Tunis,Naples,Wine,2,41,14,0,0
+52,Tunis,Barcelona,Wool Cloth,5,77,14,0,0
+52,Barcelona,Alexandria,Bread / Hardtack,18,53,68,1,1
+52,Barcelona,Naples,Wine,8,78,15,0,0
+52,Naples,Alexandria,Bread / Hardtack,10,39,62,1,1
+52,Naples,Barcelona,Wool Cloth,5,82,23,0,0
+52,Alexandria,Naples,Wine,9,98,104,1,1
+52,Alexandria,Barcelona,Wool Cloth,7,128,6,0,0
+52,Constantinople,Alexandria,Bread / Hardtack,24,38,83,2,2
+52,Constantinople,Naples,Wine,11,88,7,0,0
+52,Constantinople,Barcelona,Wool Cloth,8,120,7,0,0
+52,Genoa,Alexandria,Bread / Hardtack,21,50,74,1,1
+52,Genoa,Naples,Wine,9,65,24,0,0
+52,Genoa,Barcelona,Wool Cloth,6,74,24,0,0
+52,Venice,Alexandria,Bread / Hardtack,24,47,83,1,1
+52,Venice,Naples,Wine,11,75,36,0,0
+52,Venice,Barcelona,Wool Cloth,7,103,36,0,0
+53,Tunis,Alexandria,Bread / Hardtack,16,42,52,1,1
+53,Tunis,Naples,Wine,6,65,10,0,0
+53,Alexandria,Naples,Wine,9,98,80,0,0
+53,Alexandria,Barcelona,Wool Cloth,6,128,80,0,0
+53,Barcelona,Alexandria,Bread / Hardtack,17,53,56,1,1
+53,Barcelona,Naples,Wine,2,52,3,0,0
+53,Genoa,Alexandria,Bread / Hardtack,20,50,67,1,1
+53,Genoa,Naples,Wine,9,65,17,0,0
+53,Genoa,Barcelona,Wool Cloth,6,74,17,0,0
+53,Constantinople,Alexandria,Bread / Hardtack,24,38,83,2,2
+53,Constantinople,Naples,Wine,11,88,7,0,0
+53,Constantinople,Barcelona,Wool Cloth,7,120,7,0,0
+53,Ragusa,Alexandria,Bread / Hardtack,14,41,44,1,1
+53,Ragusa,Naples,Wine,6,69,3,0,0
+53,Ragusa,Barcelona,Wool Cloth,4,107,3,0,0
+53,Naples,Alexandria,Bread / Hardtack,11,43,63,1,1
+53,Naples,Barcelona,Wool Cloth,6,82,20,0,0
+53,Venice,Alexandria,Bread / Hardtack,23,47,81,1,1
+53,Venice,Naples,Wine,10,75,34,0,0
+53,Venice,Barcelona,Wool Cloth,6,103,34,0,0
+54,Alexandria,Naples,Wine,9,98,86,0,0
+54,Alexandria,Barcelona,Wool Cloth,5,128,86,0,0
+54,Ragusa,Alexandria,Bread / Hardtack,13,41,48,1,1
+54,Ragusa,Naples,Wine,2,47,7,0,0
+54,Ragusa,Barcelona,Wool Cloth,4,107,7,0,0
+54,Naples,Alexandria,Bread / Hardtack,15,43,65,1,1
+54,Naples,Barcelona,Wool Cloth,6,82,22,0,0
+54,Genoa,Alexandria,Bread / Hardtack,21,50,69,1,1
+54,Genoa,Naples,Wine,9,65,19,0,0
+54,Genoa,Barcelona,Wool Cloth,6,74,19,0,0
+54,Venice,Alexandria,Bread / Hardtack,22,47,77,1,1
+54,Venice,Naples,Wine,10,75,30,0,0
+54,Venice,Barcelona,Wool Cloth,7,103,30,0,0
+54,Constantinople,Alexandria,Bread / Hardtack,24,38,100,2,2
+54,Constantinople,Naples,Wine,11,88,24,0,0
+54,Constantinople,Barcelona,Wool Cloth,8,120,24,0,0
+54,Tunis,Alexandria,Bread / Hardtack,3,26,81,3,3
+54,Tunis,Naples,Wine,7,65,3,0,0
+54,Tunis,Barcelona,Wool Cloth,5,77,3,0,0
+54,Barcelona,Alexandria,Bread / Hardtack,16,53,58,1,1
+54,Barcelona,Naples,Wine,7,78,5,0,0
+55,Genoa,Alexandria,Bread / Hardtack,18,50,72,1,1
+55,Genoa,Naples,Wine,8,65,22,0,0
+55,Genoa,Barcelona,Wool Cloth,6,74,22,0,0
+55,Ragusa,Alexandria,Bread / Hardtack,12,41,42,1,1
+55,Ragusa,Naples,Wine,3,59,1,0,0
+55,Ragusa,Barcelona,Wool Cloth,4,107,1,0,0
+55,Tunis,Alexandria,Bread / Hardtack,15,42,48,1,1
+55,Tunis,Naples,Wine,7,65,6,0,0
+55,Tunis,Barcelona,Wool Cloth,1,48,6,0,0
+55,Constantinople,Alexandria,Bread / Hardtack,22,38,83,2,2
+55,Constantinople,Naples,Wine,11,88,7,0,0
+55,Constantinople,Barcelona,Wool Cloth,7,120,7,0,0
+55,Alexandria,Naples,Wine,8,98,146,1,1
+55,Alexandria,Barcelona,Wool Cloth,7,128,48,0,0
+55,Venice,Alexandria,Bread / Hardtack,23,47,74,1,1
+55,Venice,Naples,Wine,9,75,27,0,0
+55,Venice,Barcelona,Wool Cloth,7,103,27,0,0
+55,Naples,Alexandria,Bread / Hardtack,17,43,78,1,1
+55,Naples,Barcelona,Wool Cloth,6,82,35,0,0
+55,Barcelona,Alexandria,Bread / Hardtack,15,53,57,1,1
+55,Barcelona,Naples,Wine,7,78,4,0,0
+56,Genoa,Alexandria,Bread / Hardtack,18,50,62,1,1
+56,Genoa,Naples,Wine,8,65,12,0,0
+56,Genoa,Barcelona,Wool Cloth,5,74,12,0,0
+56,Naples,Alexandria,Bread / Hardtack,17,43,60,1,1
+56,Naples,Barcelona,Wool Cloth,5,82,17,0,0
+56,Alexandria,Naples,Wine,7,98,85,0,0
+56,Alexandria,Barcelona,Wool Cloth,6,128,85,0,0
+56,Ragusa,Alexandria,Bread / Hardtack,12,41,51,1,1
+56,Ragusa,Naples,Wine,6,69,10,0,0
+56,Ragusa,Barcelona,Wool Cloth,4,107,10,0,0
+56,Constantinople,Alexandria,Bread / Hardtack,24,38,83,2,2
+56,Constantinople,Naples,Wine,10,88,7,0,0
+56,Constantinople,Barcelona,Wool Cloth,7,120,7,0,0
+56,Barcelona,Alexandria,Bread / Hardtack,15,53,53,1,1
+56,Barcelona,Naples,Wine,7,78,0,0,0
+56,Venice,Alexandria,Bread / Hardtack,22,47,72,1,1
+56,Venice,Naples,Wine,10,75,25,0,0
+56,Venice,Barcelona,Wool Cloth,7,103,25,0,0
+56,Tunis,Alexandria,Bread / Hardtack,11,42,50,1,1
+56,Tunis,Naples,Wine,7,65,8,0,0
+56,Tunis,Barcelona,Wool Cloth,4,77,8,0,0
+57,Venice,Alexandria,Bread / Hardtack,20,47,87,1,1
+57,Venice,Naples,Wine,9,75,40,0,0
+57,Venice,Barcelona,Wool Cloth,6,103,40,0,0
+57,Constantinople,Alexandria,Bread / Hardtack,24,38,75,1,1
+57,Constantinople,Naples,Wine,10,88,37,0,0
+57,Constantinople,Barcelona,Wool Cloth,7,120,37,0,0
+57,Tunis,Alexandria,Bread / Hardtack,14,42,310,7,7
+57,Tunis,Naples,Wine,6,65,16,0,0
+57,Tunis,Barcelona,Wool Cloth,5,77,16,0,0
+57,Alexandria,Naples,Wine,9,98,101,1,1
+57,Alexandria,Barcelona,Wool Cloth,6,128,3,0,0
+57,Barcelona,Alexandria,Bread / Hardtack,16,53,53,1,1
+57,Barcelona,Naples,Wine,7,78,0,0,0
+57,Ragusa,Alexandria,Bread / Hardtack,13,41,44,1,1
+57,Ragusa,Naples,Wine,6,69,3,0,0
+57,Ragusa,Barcelona,Wool Cloth,3,107,3,0,0
+57,Naples,Alexandria,Bread / Hardtack,14,43,62,1,1
+57,Naples,Barcelona,Wool Cloth,5,82,19,0,0
+57,Genoa,Alexandria,Bread / Hardtack,17,50,61,1,1
+57,Genoa,Naples,Wine,8,65,11,0,0
+57,Genoa,Barcelona,Wool Cloth,5,74,11,0,0
+58,Alexandria,Naples,Wine,9,98,116,1,1
+58,Alexandria,Barcelona,Wool Cloth,6,128,18,0,0
+58,Tunis,Alexandria,Bread / Hardtack,8,42,47,1,1
+58,Tunis,Naples,Wine,6,65,5,0,0
+58,Tunis,Barcelona,Wool Cloth,4,77,5,0,0
+58,Barcelona,Alexandria,Bread / Hardtack,14,53,49,0,0
+58,Barcelona,Naples,Wine,7,78,49,0,0
+58,Venice,Alexandria,Bread / Hardtack,22,47,72,1,1
+58,Venice,Naples,Wine,9,75,25,0,0
+58,Venice,Barcelona,Wool Cloth,6,103,25,0,0
+58,Constantinople,Alexandria,Bread / Hardtack,21,38,85,2,2
+58,Constantinople,Naples,Wine,10,88,9,0,0
+58,Constantinople,Barcelona,Wool Cloth,7,120,9,0,0
+58,Genoa,Alexandria,Bread / Hardtack,18,50,63,1,1
+58,Genoa,Naples,Wine,8,65,13,0,0
+58,Genoa,Barcelona,Wool Cloth,6,74,13,0,0
+58,Ragusa,Alexandria,Bread / Hardtack,12,41,44,1,1
+58,Ragusa,Naples,Wine,2,53,3,0,0
+58,Ragusa,Barcelona,Wool Cloth,4,107,3,0,0
+58,Naples,Alexandria,Bread / Hardtack,15,43,62,1,1
+58,Naples,Barcelona,Wool Cloth,5,82,19,0,0
+59,Alexandria,Naples,Wine,9,98,83,0,0
+59,Alexandria,Barcelona,Wool Cloth,6,128,83,0,0
+59,Venice,Alexandria,Bread / Hardtack,20,47,74,1,1
+59,Venice,Naples,Wine,8,75,27,0,0
+59,Venice,Barcelona,Wool Cloth,6,103,27,0,0
+59,Genoa,Alexandria,Bread / Hardtack,19,50,65,1,1
+59,Genoa,Naples,Wine,8,65,15,0,0
+59,Genoa,Barcelona,Wool Cloth,5,74,15,0,0
+59,Constantinople,Alexandria,Bread / Hardtack,22,38,80,2,2
+59,Constantinople,Naples,Wine,9,88,4,0,0
+59,Constantinople,Barcelona,Wool Cloth,7,120,4,0,0
+59,Ragusa,Alexandria,Bread / Hardtack,11,41,44,1,1
+59,Ragusa,Naples,Wine,5,69,3,0,0
+59,Ragusa,Barcelona,Wool Cloth,4,107,3,0,0
+59,Naples,Alexandria,Bread / Hardtack,16,43,58,1,1
+59,Naples,Barcelona,Wool Cloth,5,82,15,0,0
+59,Barcelona,Alexandria,Bread / Hardtack,16,53,52,0,0
+59,Barcelona,Naples,Wine,6,78,52,0,0
+59,Tunis,Alexandria,Bread / Hardtack,12,42,74,1,1
+59,Tunis,Naples,Wine,6,65,32,0,0
+59,Tunis,Barcelona,Wool Cloth,3,77,32,0,0
+60,Tunis,Alexandria,Bread / Hardtack,13,42,109,2,2
+60,Tunis,Naples,Wine,6,65,25,0,0
+60,Tunis,Barcelona,Wool Cloth,4,77,25,0,0
+60,Alexandria,Naples,Wine,9,98,101,1,1
+60,Alexandria,Barcelona,Wool Cloth,5,128,3,0,0
+60,Constantinople,Alexandria,Bread / Hardtack,23,38,72,1,1
+60,Constantinople,Naples,Wine,10,88,34,0,0
+60,Constantinople,Barcelona,Wool Cloth,7,120,34,0,0
+60,Genoa,Alexandria,Bread / Hardtack,17,50,59,1,1
+60,Genoa,Naples,Wine,8,65,9,0,0
+60,Genoa,Barcelona,Wool Cloth,5,74,9,0,0
+60,Barcelona,Alexandria,Bread / Hardtack,15,53,49,0,0
+60,Barcelona,Naples,Wine,7,78,49,0,0
+60,Ragusa,Alexandria,Bread / Hardtack,12,41,40,0,0
+60,Ragusa,Naples,Wine,4,69,40,0,0
+60,Ragusa,Barcelona,Wool Cloth,4,107,40,0,0
+60,Venice,Alexandria,Bread / Hardtack,19,47,74,1,1
+60,Venice,Naples,Wine,8,75,27,0,0
+60,Venice,Barcelona,Wool Cloth,6,103,27,0,0
+60,Naples,Alexandria,Bread / Hardtack,17,43,53,1,1
+60,Naples,Barcelona,Wool Cloth,5,82,10,0,0
+61,Alexandria,Naples,Wine,8,98,92,0,0
+61,Alexandria,Barcelona,Wool Cloth,6,128,92,0,0
+61,Constantinople,Alexandria,Bread / Hardtack,21,38,75,1,1
+61,Constantinople,Naples,Wine,9,88,37,0,0
+61,Constantinople,Barcelona,Wool Cloth,6,120,37,0,0
+61,Genoa,Alexandria,Bread / Hardtack,17,50,60,1,1
+61,Genoa,Naples,Wine,8,65,10,0,0
+61,Genoa,Barcelona,Wool Cloth,5,74,10,0,0
+61,Barcelona,Alexandria,Bread / Hardtack,14,53,48,0,0
+61,Barcelona,Naples,Wine,7,78,48,0,0
+61,Ragusa,Alexandria,Bread / Hardtack,12,41,40,0,0
+61,Ragusa,Naples,Wine,5,69,40,0,0
+61,Ragusa,Barcelona,Wool Cloth,4,107,40,0,0
+61,Tunis,Alexandria,Bread / Hardtack,13,42,53,1,1
+61,Tunis,Naples,Wine,6,65,11,0,0
+61,Tunis,Barcelona,Wool Cloth,4,77,11,0,0
+61,Venice,Alexandria,Bread / Hardtack,20,47,65,1,1
+61,Venice,Naples,Wine,8,75,18,0,0
+61,Venice,Barcelona,Wool Cloth,6,103,18,0,0
+61,Naples,Alexandria,Bread / Hardtack,17,43,52,1,1
+61,Naples,Barcelona,Wool Cloth,5,82,9,0,0
+62,Venice,Alexandria,Bread / Hardtack,20,47,71,1,1
+62,Venice,Naples,Wine,8,75,24,0,0
+62,Venice,Barcelona,Wool Cloth,6,103,24,0,0
+62,Genoa,Alexandria,Bread / Hardtack,16,50,65,1,1
+62,Genoa,Naples,Wine,8,65,15,0,0
+62,Genoa,Barcelona,Wool Cloth,5,74,15,0,0
+62,Naples,Alexandria,Bread / Hardtack,14,43,53,1,1
+62,Naples,Barcelona,Wool Cloth,5,82,10,0,0
+62,Barcelona,Alexandria,Bread / Hardtack,13,53,49,0,0
+62,Barcelona,Naples,Wine,6,78,49,0,0
+62,Tunis,Alexandria,Bread / Hardtack,13,42,43,1,1
+62,Tunis,Naples,Wine,5,65,1,0,0
+62,Tunis,Barcelona,Wool Cloth,4,77,1,0,0
+62,Constantinople,Alexandria,Bread / Hardtack,21,38,70,1,1
+62,Constantinople,Naples,Wine,9,88,32,0,0
+62,Constantinople,Barcelona,Wool Cloth,6,120,32,0,0
+62,Alexandria,Naples,Wine,8,98,116,1,1
+62,Alexandria,Barcelona,Wool Cloth,5,128,18,0,0
+62,Ragusa,Alexandria,Bread / Hardtack,10,41,40,0,0
+62,Ragusa,Naples,Wine,5,69,40,0,0
+62,Ragusa,Barcelona,Wool Cloth,4,107,40,0,0
+63,Tunis,Alexandria,Bread / Hardtack,13,42,44,1,1
+63,Tunis,Naples,Wine,5,65,2,0,0
+63,Tunis,Barcelona,Wool Cloth,4,77,2,0,0
+63,Barcelona,Alexandria,Bread / Hardtack,13,53,49,0,0
+63,Barcelona,Naples,Wine,6,78,49,0,0
+63,Constantinople,Alexandria,Bread / Hardtack,21,38,70,1,1
+63,Constantinople,Naples,Wine,9,88,32,0,0
+63,Constantinople,Barcelona,Wool Cloth,6,120,32,0,0
+63,Naples,Alexandria,Bread / Hardtack,16,43,56,1,1
+63,Naples,Barcelona,Wool Cloth,4,82,13,0,0
+63,Venice,Alexandria,Bread / Hardtack,18,47,64,1,1
+63,Venice,Naples,Wine,9,75,17,0,0
+63,Venice,Barcelona,Wool Cloth,6,103,17,0,0
+63,Ragusa,Alexandria,Bread / Hardtack,11,41,40,0,0
+63,Ragusa,Naples,Wine,5,69,40,0,0
+63,Ragusa,Barcelona,Wool Cloth,3,107,40,0,0
+63,Alexandria,Naples,Wine,9,98,60,0,0
+63,Alexandria,Barcelona,Wool Cloth,5,128,60,0,0
+63,Genoa,Alexandria,Bread / Hardtack,16,50,59,1,1
+63,Genoa,Naples,Wine,7,65,9,0,0
+63,Genoa,Barcelona,Wool Cloth,5,74,9,0,0
+64,Naples,Alexandria,Bread / Hardtack,16,43,52,1,1
+64,Naples,Barcelona,Wool Cloth,5,82,9,0,0
+64,Genoa,Alexandria,Bread / Hardtack,16,50,52,1,1
+64,Genoa,Naples,Wine,7,65,2,0,0
+64,Genoa,Barcelona,Wool Cloth,5,74,2,0,0
+64,Venice,Alexandria,Bread / Hardtack,19,47,62,1,1
+64,Venice,Naples,Wine,8,75,15,0,0
+64,Venice,Barcelona,Wool Cloth,5,103,15,0,0
+64,Barcelona,Alexandria,Bread / Hardtack,13,53,45,0,0
+64,Barcelona,Naples,Wine,6,78,45,0,0
+64,Alexandria,Naples,Wine,7,98,73,0,0
+64,Alexandria,Barcelona,Wool Cloth,6,128,73,0,0
+64,Tunis,Alexandria,Bread / Hardtack,13,42,54,1,1
+64,Tunis,Naples,Wine,5,65,12,0,0
+64,Tunis,Barcelona,Wool Cloth,4,77,12,0,0
+64,Ragusa,Alexandria,Bread / Hardtack,11,41,39,0,0
+64,Ragusa,Naples,Wine,5,69,39,0,0
+64,Ragusa,Barcelona,Wool Cloth,3,107,39,0,0
+64,Constantinople,Alexandria,Bread / Hardtack,19,38,65,1,1
+64,Constantinople,Naples,Wine,9,88,27,0,0
+64,Constantinople,Barcelona,Wool Cloth,6,120,27,0,0
+65,Genoa,Alexandria,Bread / Hardtack,14,50,51,1,1
+65,Genoa,Naples,Wine,7,65,1,0,0
+65,Genoa,Barcelona,Wool Cloth,5,74,1,0,0
+65,Ragusa,Alexandria,Bread / Hardtack,11,41,35,0,0
+65,Ragusa,Naples,Wine,5,69,35,0,0
+65,Ragusa,Barcelona,Wool Cloth,3,107,35,0,0
+65,Tunis,Alexandria,Bread / Hardtack,11,42,40,0,0
+65,Tunis,Naples,Wine,6,65,40,0,0
+65,Tunis,Barcelona,Wool Cloth,4,77,40,0,0
+65,Venice,Alexandria,Bread / Hardtack,17,47,60,1,1
+65,Venice,Naples,Wine,8,75,13,0,0
+65,Venice,Barcelona,Wool Cloth,6,103,13,0,0
+65,Barcelona,Alexandria,Bread / Hardtack,13,53,49,0,0
+65,Barcelona,Naples,Wine,6,78,49,0,0
+65,Constantinople,Alexandria,Bread / Hardtack,20,38,73,1,1
+65,Constantinople,Naples,Wine,8,88,35,0,0
+65,Constantinople,Barcelona,Wool Cloth,6,120,35,0,0
+65,Alexandria,Naples,Wine,8,98,113,1,1
+65,Alexandria,Barcelona,Wool Cloth,5,128,15,0,0
+65,Naples,Alexandria,Bread / Hardtack,15,43,52,1,1
+65,Naples,Barcelona,Wool Cloth,4,82,9,0,0
+66,Alexandria,Naples,Wine,7,98,86,0,0
+66,Alexandria,Barcelona,Wool Cloth,5,128,86,0,0
+66,Ragusa,Alexandria,Bread / Hardtack,11,41,37,0,0
+66,Ragusa,Naples,Wine,4,69,37,0,0
+66,Ragusa,Barcelona,Wool Cloth,3,107,37,0,0
+66,Tunis,Alexandria,Bread / Hardtack,12,42,39,0,0
+66,Tunis,Naples,Wine,6,65,39,0,0
+66,Tunis,Barcelona,Wool Cloth,3,77,39,0,0
+66,Genoa,Alexandria,Bread / Hardtack,15,50,52,1,1
+66,Genoa,Naples,Wine,7,65,2,0,0
+66,Genoa,Barcelona,Wool Cloth,5,74,2,0,0
+66,Barcelona,Alexandria,Bread / Hardtack,12,53,44,0,0
+66,Barcelona,Naples,Wine,6,78,44,0,0
+66,Naples,Alexandria,Bread / Hardtack,13,43,54,1,1
+66,Naples,Barcelona,Wool Cloth,4,82,11,0,0
+66,Constantinople,Alexandria,Bread / Hardtack,18,38,74,1,1
+66,Constantinople,Naples,Wine,9,88,36,0,0
+66,Constantinople,Barcelona,Wool Cloth,6,120,36,0,0
+66,Venice,Alexandria,Bread / Hardtack,17,47,62,1,1
+66,Venice,Naples,Wine,8,75,15,0,0
+66,Venice,Barcelona,Wool Cloth,5,103,15,0,0
+67,Constantinople,Alexandria,Bread / Hardtack,19,38,61,1,1
+67,Constantinople,Naples,Wine,8,88,23,0,0
+67,Constantinople,Barcelona,Wool Cloth,6,120,23,0,0
+67,Genoa,Alexandria,Bread / Hardtack,16,50,51,1,1
+67,Genoa,Naples,Wine,7,65,1,0,0
+67,Genoa,Barcelona,Wool Cloth,5,74,1,0,0
+67,Barcelona,Alexandria,Bread / Hardtack,13,53,41,0,0
+67,Barcelona,Naples,Wine,6,78,41,0,0
+67,Ragusa,Alexandria,Bread / Hardtack,11,41,34,0,0
+67,Ragusa,Naples,Wine,5,69,34,0,0
+67,Ragusa,Barcelona,Wool Cloth,3,107,34,0,0
+67,Tunis,Alexandria,Bread / Hardtack,12,42,40,0,0
+67,Tunis,Naples,Wine,5,65,40,0,0
+67,Tunis,Barcelona,Wool Cloth,4,77,40,0,0
+67,Alexandria,Naples,Wine,7,98,61,0,0
+67,Alexandria,Barcelona,Wool Cloth,5,128,61,0,0
+67,Naples,Alexandria,Bread / Hardtack,15,43,47,1,1
+67,Naples,Barcelona,Wool Cloth,4,82,4,0,0
+67,Venice,Alexandria,Bread / Hardtack,17,47,58,1,1
+67,Venice,Naples,Wine,7,75,11,0,0
+67,Venice,Barcelona,Wool Cloth,5,103,11,0,0
+68,Naples,Alexandria,Bread / Hardtack,13,43,45,1,1
+68,Naples,Barcelona,Wool Cloth,4,82,2,0,0
+68,Venice,Alexandria,Bread / Hardtack,18,47,56,1,1
+68,Venice,Naples,Wine,7,75,9,0,0
+68,Venice,Barcelona,Wool Cloth,5,103,9,0,0
+68,Constantinople,Alexandria,Bread / Hardtack,19,38,60,1,1
+68,Constantinople,Naples,Wine,8,88,22,0,0
+68,Constantinople,Barcelona,Wool Cloth,5,120,22,0,0
+68,Ragusa,Alexandria,Bread / Hardtack,10,41,32,0,0
+68,Ragusa,Naples,Wine,5,69,32,0,0
+68,Ragusa,Barcelona,Wool Cloth,3,107,32,0,0
+68,Alexandria,Naples,Wine,7,98,68,0,0
+68,Alexandria,Barcelona,Wool Cloth,5,128,68,0,0
+68,Barcelona,Alexandria,Bread / Hardtack,13,53,50,0,0
+68,Barcelona,Naples,Wine,6,78,50,0,0
+68,Tunis,Alexandria,Bread / Hardtack,10,42,59,1,1
+68,Tunis,Naples,Wine,5,65,17,0,0
+68,Tunis,Barcelona,Wool Cloth,4,77,17,0,0
+68,Genoa,Alexandria,Bread / Hardtack,13,50,48,0,0
+68,Genoa,Naples,Wine,6,65,48,0,0
+68,Genoa,Barcelona,Wool Cloth,5,74,48,0,0
+69,Alexandria,Naples,Wine,8,98,70,0,0
+69,Alexandria,Barcelona,Wool Cloth,5,128,70,0,0
+69,Venice,Alexandria,Bread / Hardtack,18,47,58,1,1
+69,Venice,Naples,Wine,7,75,11,0,0
+69,Venice,Barcelona,Wool Cloth,5,103,11,0,0
+69,Barcelona,Alexandria,Bread / Hardtack,12,53,39,0,0
+69,Barcelona,Naples,Wine,6,78,39,0,0
+69,Ragusa,Alexandria,Bread / Hardtack,10,41,38,0,0
+69,Ragusa,Naples,Wine,4,69,38,0,0
+69,Ragusa,Barcelona,Wool Cloth,3,107,38,0,0
+69,Constantinople,Alexandria,Bread / Hardtack,19,38,59,1,1
+69,Constantinople,Naples,Wine,8,88,21,0,0
+69,Constantinople,Barcelona,Wool Cloth,5,120,21,0,0
+69,Genoa,Alexandria,Bread / Hardtack,15,50,50,1,1
+69,Genoa,Naples,Wine,7,65,0,0,0
+69,Genoa,Barcelona,Wool Cloth,4,74,0,0,0
+69,Tunis,Alexandria,Bread / Hardtack,11,42,52,1,1
+69,Tunis,Naples,Wine,5,65,10,0,0
+69,Tunis,Barcelona,Wool Cloth,4,77,10,0,0
+69,Naples,Alexandria,Bread / Hardtack,14,43,47,1,1
+69,Naples,Barcelona,Wool Cloth,4,82,4,0,0
+70,Tunis,Alexandria,Bread / Hardtack,11,42,38,0,0
+70,Tunis,Naples,Wine,5,65,38,0,0
+70,Tunis,Barcelona,Wool Cloth,3,77,38,0,0
+70,Naples,Alexandria,Bread / Hardtack,13,43,43,1,1
+70,Naples,Barcelona,Wool Cloth,4,82,0,0,0
+70,Ragusa,Alexandria,Bread / Hardtack,10,41,34,0,0
+70,Ragusa,Naples,Wine,4,69,34,0,0
+70,Ragusa,Barcelona,Wool Cloth,3,107,34,0,0
+70,Constantinople,Alexandria,Bread / Hardtack,17,38,58,1,1
+70,Constantinople,Naples,Wine,8,88,20,0,0
+70,Constantinople,Barcelona,Wool Cloth,5,120,20,0,0
+70,Venice,Alexandria,Bread / Hardtack,17,47,54,1,1
+70,Venice,Naples,Wine,8,75,7,0,0
+70,Venice,Barcelona,Wool Cloth,5,103,7,0,0
+70,Alexandria,Naples,Wine,7,98,169,1,1
+70,Alexandria,Barcelona,Wool Cloth,5,128,71,0,0
+70,Barcelona,Alexandria,Bread / Hardtack,12,53,54,1,1
+70,Barcelona,Naples,Wine,5,78,1,0,0
+70,Genoa,Alexandria,Bread / Hardtack,13,50,47,0,0
+70,Genoa,Naples,Wine,6,65,47,0,0
+70,Genoa,Barcelona,Wool Cloth,4,74,47,0,0
+71,Venice,Alexandria,Bread / Hardtack,15,47,53,1,1
+71,Venice,Naples,Wine,7,75,6,0,0
+71,Venice,Barcelona,Wool Cloth,5,103,6,0,0
+71,Tunis,Alexandria,Bread / Hardtack,11,42,43,1,1
+71,Tunis,Naples,Wine,5,65,1,0,0
+71,Tunis,Barcelona,Wool Cloth,3,77,1,0,0
+71,Naples,Alexandria,Bread / Hardtack,13,43,42,0,0
+71,Naples,Barcelona,Wool Cloth,4,82,42,0,0
+71,Barcelona,Alexandria,Bread / Hardtack,12,53,40,0,0
+71,Barcelona,Naples,Wine,6,78,40,0,0
+71,Constantinople,Alexandria,Bread / Hardtack,16,38,72,1,1
+71,Constantinople,Naples,Wine,7,88,34,0,0
+71,Constantinople,Barcelona,Wool Cloth,5,120,34,0,0
+71,Alexandria,Naples,Wine,6,98,102,1,1
+71,Alexandria,Barcelona,Wool Cloth,5,128,4,0,0
+71,Genoa,Alexandria,Bread / Hardtack,14,50,45,0,0
+71,Genoa,Naples,Wine,6,65,45,0,0
+71,Genoa,Barcelona,Wool Cloth,4,74,45,0,0
+71,Ragusa,Alexandria,Bread / Hardtack,9,41,36,0,0
+71,Ragusa,Naples,Wine,4,69,36,0,0
+71,Ragusa,Barcelona,Wool Cloth,3,107,36,0,0
+72,Constantinople,Alexandria,Bread / Hardtack,16,38,55,1,1
+72,Constantinople,Naples,Wine,8,88,17,0,0
+72,Constantinople,Barcelona,Wool Cloth,5,120,17,0,0
+72,Venice,Alexandria,Bread / Hardtack,16,47,54,1,1
+72,Venice,Naples,Wine,7,75,7,0,0
+72,Venice,Barcelona,Wool Cloth,5,103,7,0,0
+72,Genoa,Alexandria,Bread / Hardtack,14,50,44,0,0
+72,Genoa,Naples,Wine,6,65,44,0,0
+72,Genoa,Barcelona,Wool Cloth,4,74,44,0,0
+72,Naples,Alexandria,Bread / Hardtack,13,43,64,1,1
+72,Naples,Barcelona,Wool Cloth,4,82,21,0,0
+72,Alexandria,Naples,Wine,7,98,81,0,0
+72,Alexandria,Barcelona,Wool Cloth,4,128,81,0,0
+72,Tunis,Alexandria,Bread / Hardtack,10,42,39,0,0
+72,Tunis,Naples,Wine,5,65,39,0,0
+72,Tunis,Barcelona,Wool Cloth,3,77,39,0,0
+72,Ragusa,Alexandria,Bread / Hardtack,9,41,34,0,0
+72,Ragusa,Naples,Wine,4,69,34,0,0
+72,Ragusa,Barcelona,Wool Cloth,3,107,34,0,0
+72,Barcelona,Alexandria,Bread / Hardtack,11,53,48,0,0
+72,Barcelona,Naples,Wine,5,78,48,0,0
+73,Alexandria,Naples,Wine,6,98,53,0,0
+73,Alexandria,Barcelona,Wool Cloth,4,128,53,0,0
+73,Naples,Alexandria,Bread / Hardtack,12,43,44,1,1
+73,Naples,Barcelona,Wool Cloth,4,82,1,0,0
+73,Venice,Alexandria,Bread / Hardtack,16,47,55,1,1
+73,Venice,Naples,Wine,7,75,8,0,0
+73,Venice,Barcelona,Wool Cloth,5,103,8,0,0
+73,Ragusa,Alexandria,Bread / Hardtack,9,41,31,0,0
+73,Ragusa,Naples,Wine,4,69,31,0,0
+73,Ragusa,Barcelona,Wool Cloth,3,107,31,0,0
+73,Genoa,Alexandria,Bread / Hardtack,13,50,44,0,0
+73,Genoa,Naples,Wine,6,65,44,0,0
+73,Genoa,Barcelona,Wool Cloth,4,74,44,0,0
+73,Tunis,Alexandria,Bread / Hardtack,9,42,42,1,1
+73,Tunis,Naples,Wine,5,65,0,0,0
+73,Tunis,Barcelona,Wool Cloth,3,77,0,0,0
+73,Constantinople,Alexandria,Bread / Hardtack,17,38,55,1,1
+73,Constantinople,Naples,Wine,8,88,17,0,0
+73,Constantinople,Barcelona,Wool Cloth,5,120,17,0,0
+73,Barcelona,Alexandria,Bread / Hardtack,12,53,36,0,0
+73,Barcelona,Naples,Wine,5,78,36,0,0
+74,Alexandria,Naples,Wine,7,98,52,0,0
+74,Alexandria,Barcelona,Wool Cloth,4,128,52,0,0
+74,Genoa,Alexandria,Bread / Hardtack,13,50,48,0,0
+74,Genoa,Naples,Wine,6,65,48,0,0
+74,Genoa,Barcelona,Wool Cloth,4,74,48,0,0
+74,Venice,Alexandria,Bread / Hardtack,15,47,50,1,1
+74,Venice,Naples,Wine,7,75,3,0,0
+74,Venice,Barcelona,Wool Cloth,4,103,3,0,0
+74,Constantinople,Alexandria,Bread / Hardtack,17,38,62,1,1
+74,Constantinople,Naples,Wine,8,88,24,0,0
+74,Constantinople,Barcelona,Wool Cloth,5,120,24,0,0
+74,Naples,Alexandria,Bread / Hardtack,13,43,41,0,0
+74,Naples,Barcelona,Wool Cloth,4,82,41,0,0
+74,Ragusa,Alexandria,Bread / Hardtack,9,41,34,0,0
+74,Ragusa,Naples,Wine,4,69,34,0,0
+74,Ragusa,Barcelona,Wool Cloth,3,107,34,0,0
+74,Tunis,Alexandria,Bread / Hardtack,9,42,37,0,0
+74,Tunis,Naples,Wine,5,65,37,0,0
+74,Tunis,Barcelona,Wool Cloth,3,77,37,0,0
+74,Barcelona,Alexandria,Bread / Hardtack,11,53,37,0,0
+74,Barcelona,Naples,Wine,5,78,37,0,0
+75,Barcelona,Alexandria,Bread / Hardtack,11,53,35,0,0
+75,Barcelona,Naples,Wine,5,78,35,0,0
+75,Venice,Alexandria,Bread / Hardtack,14,47,52,1,1
+75,Venice,Naples,Wine,7,75,5,0,0
+75,Venice,Barcelona,Wool Cloth,5,103,5,0,0
+75,Constantinople,Alexandria,Bread / Hardtack,15,38,52,1,1
+75,Constantinople,Naples,Wine,7,88,14,0,0
+75,Constantinople,Barcelona,Wool Cloth,5,120,14,0,0
+75,Naples,Alexandria,Bread / Hardtack,12,43,40,0,0
+75,Naples,Barcelona,Wool Cloth,4,82,40,0,0
+75,Alexandria,Naples,Wine,6,98,98,1,1
+75,Alexandria,Barcelona,Wool Cloth,5,128,0,0,0
+75,Tunis,Alexandria,Bread / Hardtack,10,42,35,0,0
+75,Tunis,Naples,Wine,4,65,35,0,0
+75,Tunis,Barcelona,Wool Cloth,3,77,35,0,0
+75,Genoa,Alexandria,Bread / Hardtack,12,50,45,0,0
+75,Genoa,Naples,Wine,6,65,45,0,0
+75,Genoa,Barcelona,Wool Cloth,4,74,45,0,0
+75,Ragusa,Alexandria,Bread / Hardtack,9,41,41,1,1
+75,Ragusa,Naples,Wine,4,69,0,0,0
+75,Ragusa,Barcelona,Wool Cloth,3,107,0,0,0
+76,Ragusa,Alexandria,Bread / Hardtack,9,41,30,0,0
+76,Ragusa,Naples,Wine,5,69,30,0,0
+76,Ragusa,Barcelona,Wool Cloth,3,107,30,0,0
+76,Naples,Alexandria,Bread / Hardtack,12,43,40,0,0
+76,Naples,Barcelona,Wool Cloth,4,82,40,0,0
+76,Venice,Alexandria,Bread / Hardtack,14,47,64,1,1
+76,Venice,Naples,Wine,6,75,17,0,0
+76,Venice,Barcelona,Wool Cloth,4,103,17,0,0
+76,Genoa,Alexandria,Bread / Hardtack,12,50,48,0,0
+76,Genoa,Naples,Wine,6,65,48,0,0
+76,Genoa,Barcelona,Wool Cloth,4,74,48,0,0
+76,Barcelona,Alexandria,Bread / Hardtack,10,53,38,0,0
+76,Barcelona,Naples,Wine,5,78,38,0,0
+76,Tunis,Alexandria,Bread / Hardtack,10,42,35,0,0
+76,Tunis,Naples,Wine,4,65,35,0,0
+76,Tunis,Barcelona,Wool Cloth,3,77,35,0,0
+76,Alexandria,Naples,Wine,7,98,50,0,0
+76,Alexandria,Barcelona,Wool Cloth,4,128,50,0,0
+76,Constantinople,Alexandria,Bread / Hardtack,15,38,58,1,1
+76,Constantinople,Naples,Wine,7,88,20,0,0
+76,Constantinople,Barcelona,Wool Cloth,5,120,20,0,0
+77,Ragusa,Alexandria,Bread / Hardtack,10,41,31,0,0
+77,Ragusa,Naples,Wine,4,69,31,0,0
+77,Ragusa,Barcelona,Wool Cloth,3,107,31,0,0
+77,Naples,Alexandria,Bread / Hardtack,11,43,41,0,0
+77,Naples,Barcelona,Wool Cloth,4,82,41,0,0
+77,Genoa,Alexandria,Bread / Hardtack,13,50,40,0,0
+77,Genoa,Naples,Wine,5,65,40,0,0
+77,Genoa,Barcelona,Wool Cloth,4,74,40,0,0
+77,Barcelona,Alexandria,Bread / Hardtack,11,53,34,0,0
+77,Barcelona,Naples,Wine,5,78,34,0,0
+77,Alexandria,Naples,Wine,6,98,54,0,0
+77,Alexandria,Barcelona,Wool Cloth,4,128,54,0,0
+77,Constantinople,Alexandria,Bread / Hardtack,15,38,54,1,1
+77,Constantinople,Naples,Wine,7,88,16,0,0
+77,Constantinople,Barcelona,Wool Cloth,5,120,16,0,0
+77,Venice,Alexandria,Bread / Hardtack,14,47,49,1,1
+77,Venice,Naples,Wine,6,75,2,0,0
+77,Venice,Barcelona,Wool Cloth,5,103,2,0,0
+77,Tunis,Alexandria,Bread / Hardtack,10,42,32,0,0
+77,Tunis,Naples,Wine,4,65,32,0,0
+77,Tunis,Barcelona,Wool Cloth,3,77,32,0,0
+78,Ragusa,Alexandria,Bread / Hardtack,9,41,34,0,0
+78,Ragusa,Naples,Wine,4,69,34,0,0
+78,Ragusa,Barcelona,Wool Cloth,3,107,34,0,0
+78,Naples,Alexandria,Bread / Hardtack,11,43,37,0,0
+78,Naples,Barcelona,Wool Cloth,4,82,37,0,0
+78,Barcelona,Alexandria,Bread / Hardtack,11,53,34,0,0
+78,Barcelona,Naples,Wine,4,78,34,0,0
+78,Constantinople,Alexandria,Bread / Hardtack,15,38,57,1,1
+78,Constantinople,Naples,Wine,6,88,19,0,0
+78,Constantinople,Barcelona,Wool Cloth,4,120,19,0,0
+78,Genoa,Alexandria,Bread / Hardtack,12,50,44,0,0
+78,Genoa,Naples,Wine,6,65,44,0,0
+78,Genoa,Barcelona,Wool Cloth,4,74,44,0,0
+78,Alexandria,Naples,Wine,6,98,50,0,0
+78,Alexandria,Barcelona,Wool Cloth,4,128,50,0,0
+78,Venice,Alexandria,Bread / Hardtack,15,47,49,1,1
+78,Venice,Naples,Wine,6,75,2,0,0
+78,Venice,Barcelona,Wool Cloth,5,103,2,0,0
+78,Tunis,Alexandria,Bread / Hardtack,9,42,39,0,0
+78,Tunis,Naples,Wine,4,65,39,0,0
+78,Tunis,Barcelona,Wool Cloth,3,77,39,0,0
+79,Naples,Alexandria,Bread / Hardtack,11,43,42,0,0
+79,Naples,Barcelona,Wool Cloth,4,82,42,0,0
+79,Constantinople,Alexandria,Bread / Hardtack,16,38,57,1,1
+79,Constantinople,Naples,Wine,7,88,19,0,0
+79,Constantinople,Barcelona,Wool Cloth,5,120,19,0,0
+79,Ragusa,Alexandria,Bread / Hardtack,10,41,35,0,0
+79,Ragusa,Naples,Wine,4,69,35,0,0
+79,Ragusa,Barcelona,Wool Cloth,3,107,35,0,0
+79,Venice,Alexandria,Bread / Hardtack,14,47,46,0,0
+79,Venice,Naples,Wine,6,75,46,0,0
+79,Venice,Barcelona,Wool Cloth,4,103,46,0,0
+79,Genoa,Alexandria,Bread / Hardtack,12,50,53,1,1
+79,Genoa,Naples,Wine,5,65,3,0,0
+79,Genoa,Barcelona,Wool Cloth,4,74,3,0,0
+79,Alexandria,Naples,Wine,6,98,72,0,0
+79,Alexandria,Barcelona,Wool Cloth,4,128,72,0,0
+79,Barcelona,Alexandria,Bread / Hardtack,10,53,38,0,0
+79,Barcelona,Naples,Wine,4,78,38,0,0
+79,Tunis,Alexandria,Bread / Hardtack,9,42,34,0,0
+79,Tunis,Naples,Wine,4,65,34,0,0
+79,Tunis,Barcelona,Wool Cloth,3,77,34,0,0
+80,Constantinople,Alexandria,Bread / Hardtack,14,38,57,1,1
+80,Constantinople,Naples,Wine,6,88,19,0,0
+80,Constantinople,Barcelona,Wool Cloth,4,120,19,0,0
+80,Venice,Alexandria,Bread / Hardtack,13,47,44,0,0
+80,Venice,Naples,Wine,6,75,44,0,0
+80,Venice,Barcelona,Wool Cloth,4,103,44,0,0
+80,Barcelona,Alexandria,Bread / Hardtack,10,53,35,0,0
+80,Barcelona,Naples,Wine,5,78,35,0,0
+80,Naples,Alexandria,Bread / Hardtack,11,43,46,1,1
+80,Naples,Barcelona,Wool Cloth,4,82,3,0,0
+80,Alexandria,Naples,Wine,6,98,52,0,0
+80,Alexandria,Barcelona,Wool Cloth,4,128,52,0,0
+80,Ragusa,Alexandria,Bread / Hardtack,9,41,35,0,0
+80,Ragusa,Naples,Wine,5,69,35,0,0
+80,Ragusa,Barcelona,Wool Cloth,3,107,35,0,0
+80,Genoa,Alexandria,Bread / Hardtack,12,50,38,0,0
+80,Genoa,Naples,Wine,6,65,38,0,0
+80,Genoa,Barcelona,Wool Cloth,4,74,38,0,0
+80,Tunis,Alexandria,Bread / Hardtack,9,42,50,1,1
+80,Tunis,Naples,Wine,4,65,8,0,0
+80,Tunis,Barcelona,Wool Cloth,3,77,8,0,0
+81,Genoa,Alexandria,Bread / Hardtack,11,50,37,0,0
+81,Genoa,Naples,Wine,5,65,37,0,0
+81,Genoa,Barcelona,Wool Cloth,3,74,37,0,0
+81,Alexandria,Naples,Wine,5,98,62,0,0
+81,Alexandria,Barcelona,Wool Cloth,4,128,62,0,0
+81,Ragusa,Alexandria,Bread / Hardtack,10,41,44,1,1
+81,Ragusa,Naples,Wine,4,69,3,0,0
+81,Ragusa,Barcelona,Wool Cloth,3,107,3,0,0
+81,Venice,Alexandria,Bread / Hardtack,14,47,43,0,0
+81,Venice,Naples,Wine,6,75,43,0,0
+81,Venice,Barcelona,Wool Cloth,4,103,43,0,0
+81,Tunis,Alexandria,Bread / Hardtack,10,42,30,0,0
+81,Tunis,Naples,Wine,4,65,30,0,0
+81,Tunis,Barcelona,Wool Cloth,3,77,30,0,0
+81,Naples,Alexandria,Bread / Hardtack,10,43,38,0,0
+81,Naples,Barcelona,Wool Cloth,3,82,38,0,0
+81,Constantinople,Alexandria,Bread / Hardtack,14,38,54,1,1
+81,Constantinople,Naples,Wine,6,88,16,0,0
+81,Constantinople,Barcelona,Wool Cloth,4,120,16,0,0
+81,Barcelona,Alexandria,Bread / Hardtack,10,53,34,0,0
+81,Barcelona,Naples,Wine,4,78,34,0,0
+82,Tunis,Alexandria,Bread / Hardtack,9,42,34,0,0
+82,Tunis,Naples,Wine,4,65,34,0,0
+82,Tunis,Barcelona,Wool Cloth,3,77,34,0,0
+82,Ragusa,Alexandria,Bread / Hardtack,9,41,31,0,0
+82,Ragusa,Naples,Wine,4,69,31,0,0
+82,Ragusa,Barcelona,Wool Cloth,3,107,31,0,0
+82,Constantinople,Alexandria,Bread / Hardtack,14,38,49,1,1
+82,Constantinople,Naples,Wine,6,88,11,0,0
+82,Constantinople,Barcelona,Wool Cloth,4,120,11,0,0
+82,Genoa,Alexandria,Bread / Hardtack,12,50,36,0,0
+82,Genoa,Naples,Wine,5,65,36,0,0
+82,Genoa,Barcelona,Wool Cloth,4,74,36,0,0
+82,Naples,Alexandria,Bread / Hardtack,11,43,38,0,0
+82,Naples,Barcelona,Wool Cloth,3,82,38,0,0
+82,Barcelona,Alexandria,Bread / Hardtack,9,53,32,0,0
+82,Barcelona,Naples,Wine,4,78,32,0,0
+82,Venice,Alexandria,Bread / Hardtack,13,47,51,1,1
+82,Venice,Naples,Wine,6,75,4,0,0
+82,Venice,Barcelona,Wool Cloth,4,103,4,0,0
+82,Alexandria,Naples,Wine,5,98,75,0,0
+82,Alexandria,Barcelona,Wool Cloth,4,128,75,0,0
+83,Alexandria,Naples,Wine,5,98,40,0,0
+83,Alexandria,Barcelona,Wool Cloth,4,128,40,0,0
+83,Venice,Alexandria,Bread / Hardtack,13,47,42,0,0
+83,Venice,Naples,Wine,6,75,42,0,0
+83,Venice,Barcelona,Wool Cloth,4,103,42,0,0
+83,Barcelona,Alexandria,Bread / Hardtack,9,53,30,0,0
+83,Barcelona,Naples,Wine,5,78,30,0,0
+83,Tunis,Alexandria,Bread / Hardtack,9,42,45,1,1
+83,Tunis,Naples,Wine,4,65,3,0,0
+83,Tunis,Barcelona,Wool Cloth,3,77,3,0,0
+83,Constantinople,Alexandria,Bread / Hardtack,13,38,48,1,1
+83,Constantinople,Naples,Wine,7,88,10,0,0
+83,Constantinople,Barcelona,Wool Cloth,4,120,10,0,0
+83,Ragusa,Alexandria,Bread / Hardtack,9,41,41,1,1
+83,Ragusa,Naples,Wine,4,69,0,0,0
+83,Ragusa,Barcelona,Wool Cloth,3,107,0,0,0
+83,Genoa,Alexandria,Bread / Hardtack,12,50,36,0,0
+83,Genoa,Naples,Wine,5,65,36,0,0
+83,Genoa,Barcelona,Wool Cloth,4,74,36,0,0
+83,Naples,Alexandria,Bread / Hardtack,11,43,40,0,0
+83,Naples,Barcelona,Wool Cloth,3,82,40,0,0
+84,Alexandria,Naples,Wine,5,98,45,0,0
+84,Alexandria,Barcelona,Wool Cloth,4,128,45,0,0
+84,Tunis,Alexandria,Bread / Hardtack,10,42,30,0,0
+84,Tunis,Naples,Wine,4,65,30,0,0
+84,Tunis,Barcelona,Wool Cloth,3,77,30,0,0
+84,Venice,Alexandria,Bread / Hardtack,13,47,41,0,0
+84,Venice,Naples,Wine,6,75,41,0,0
+84,Venice,Barcelona,Wool Cloth,4,103,41,0,0
+84,Genoa,Alexandria,Bread / Hardtack,11,50,35,0,0
+84,Genoa,Naples,Wine,5,65,35,0,0
+84,Genoa,Barcelona,Wool Cloth,3,74,35,0,0
+84,Constantinople,Alexandria,Bread / Hardtack,13,38,48,1,1
+84,Constantinople,Naples,Wine,6,88,10,0,0
+84,Constantinople,Barcelona,Wool Cloth,4,120,10,0,0
+84,Naples,Alexandria,Bread / Hardtack,10,43,38,0,0
+84,Naples,Barcelona,Wool Cloth,3,82,38,0,0
+84,Barcelona,Alexandria,Bread / Hardtack,10,53,32,0,0
+84,Barcelona,Naples,Wine,4,78,32,0,0
+84,Ragusa,Alexandria,Bread / Hardtack,9,41,40,0,0
+84,Ragusa,Naples,Wine,4,69,40,0,0
+84,Ragusa,Barcelona,Wool Cloth,3,107,40,0,0
+85,Barcelona,Alexandria,Bread / Hardtack,9,53,30,0,0
+85,Barcelona,Naples,Wine,4,78,30,0,0
+85,Ragusa,Alexandria,Bread / Hardtack,9,41,35,0,0
+85,Ragusa,Naples,Wine,5,69,35,0,0
+85,Ragusa,Barcelona,Wool Cloth,3,107,35,0,0
+85,Constantinople,Alexandria,Bread / Hardtack,13,38,48,1,1
+85,Constantinople,Naples,Wine,6,88,10,0,0
+85,Constantinople,Barcelona,Wool Cloth,4,120,10,0,0
+85,Venice,Alexandria,Bread / Hardtack,12,47,40,0,0
+85,Venice,Naples,Wine,6,75,40,0,0
+85,Venice,Barcelona,Wool Cloth,4,103,40,0,0
+85,Alexandria,Naples,Wine,5,98,70,0,0
+85,Alexandria,Barcelona,Wool Cloth,4,128,70,0,0
+85,Naples,Alexandria,Bread / Hardtack,10,43,34,0,0
+85,Naples,Barcelona,Wool Cloth,3,82,34,0,0
+85,Genoa,Alexandria,Bread / Hardtack,10,50,39,0,0
+85,Genoa,Naples,Wine,5,65,39,0,0
+85,Genoa,Barcelona,Wool Cloth,3,74,39,0,0
+85,Tunis,Alexandria,Bread / Hardtack,9,42,45,1,1
+85,Tunis,Naples,Wine,4,65,3,0,0
+85,Tunis,Barcelona,Wool Cloth,3,77,3,0,0
+86,Ragusa,Alexandria,Bread / Hardtack,9,41,31,0,0
+86,Ragusa,Naples,Wine,4,69,31,0,0
+86,Ragusa,Barcelona,Wool Cloth,3,107,31,0,0
+86,Alexandria,Naples,Wine,5,98,42,0,0
+86,Alexandria,Barcelona,Wool Cloth,4,128,42,0,0
+86,Genoa,Alexandria,Bread / Hardtack,11,50,33,0,0
+86,Genoa,Naples,Wine,5,65,33,0,0
+86,Genoa,Barcelona,Wool Cloth,3,74,33,0,0
+86,Venice,Alexandria,Bread / Hardtack,12,47,40,0,0
+86,Venice,Naples,Wine,5,75,40,0,0
+86,Venice,Barcelona,Wool Cloth,4,103,40,0,0
+86,Naples,Alexandria,Bread / Hardtack,10,43,38,0,0
+86,Naples,Barcelona,Wool Cloth,3,82,38,0,0
+86,Tunis,Alexandria,Bread / Hardtack,9,42,34,0,0
+86,Tunis,Naples,Wine,4,65,34,0,0
+86,Tunis,Barcelona,Wool Cloth,3,77,34,0,0
+86,Constantinople,Alexandria,Bread / Hardtack,12,38,50,1,1
+86,Constantinople,Naples,Wine,6,88,12,0,0
+86,Constantinople,Barcelona,Wool Cloth,4,120,12,0,0
+86,Barcelona,Alexandria,Bread / Hardtack,9,53,35,0,0
+86,Barcelona,Naples,Wine,4,78,35,0,0
+87,Naples,Alexandria,Bread / Hardtack,10,43,32,0,0
+87,Naples,Barcelona,Wool Cloth,3,82,32,0,0
+87,Venice,Alexandria,Bread / Hardtack,13,47,52,1,1
+87,Venice,Naples,Wine,5,75,5,0,0
+87,Venice,Barcelona,Wool Cloth,4,103,5,0,0
+87,Barcelona,Alexandria,Bread / Hardtack,10,53,30,0,0
+87,Barcelona,Naples,Wine,4,78,30,0,0
+87,Constantinople,Alexandria,Bread / Hardtack,12,38,42,1,1
+87,Constantinople,Naples,Wine,6,88,4,0,0
+87,Constantinople,Barcelona,Wool Cloth,4,120,4,0,0
+87,Tunis,Alexandria,Bread / Hardtack,9,42,35,0,0
+87,Tunis,Naples,Wine,5,65,35,0,0
+87,Tunis,Barcelona,Wool Cloth,3,77,35,0,0
+87,Alexandria,Naples,Wine,5,98,71,0,0
+87,Alexandria,Barcelona,Wool Cloth,4,128,71,0,0
+87,Genoa,Alexandria,Bread / Hardtack,10,50,36,0,0
+87,Genoa,Naples,Wine,4,65,36,0,0
+87,Genoa,Barcelona,Wool Cloth,3,74,36,0,0
+87,Ragusa,Alexandria,Bread / Hardtack,10,41,46,1,1
+87,Ragusa,Naples,Wine,4,69,5,0,0
+87,Ragusa,Barcelona,Wool Cloth,3,107,5,0,0
+88,Constantinople,Alexandria,Bread / Hardtack,12,38,40,1,1
+88,Constantinople,Naples,Wine,6,88,2,0,0
+88,Constantinople,Barcelona,Wool Cloth,4,120,2,0,0
+88,Barcelona,Alexandria,Bread / Hardtack,9,53,30,0,0
+88,Barcelona,Naples,Wine,4,78,30,0,0
+88,Alexandria,Naples,Wine,5,98,72,0,0
+88,Alexandria,Barcelona,Wool Cloth,3,128,72,0,0
+88,Ragusa,Alexandria,Bread / Hardtack,10,41,35,0,0
+88,Ragusa,Naples,Wine,4,69,35,0,0
+88,Ragusa,Barcelona,Wool Cloth,3,107,35,0,0
+88,Naples,Alexandria,Bread / Hardtack,9,43,30,0,0
+88,Naples,Barcelona,Wool Cloth,3,82,30,0,0
+88,Venice,Alexandria,Bread / Hardtack,11,47,46,0,0
+88,Venice,Naples,Wine,5,75,46,0,0
+88,Venice,Barcelona,Wool Cloth,4,103,46,0,0
+88,Tunis,Alexandria,Bread / Hardtack,10,42,38,0,0
+88,Tunis,Naples,Wine,4,65,38,0,0
+88,Tunis,Barcelona,Wool Cloth,3,77,38,0,0
+88,Genoa,Alexandria,Bread / Hardtack,9,50,33,0,0
+88,Genoa,Naples,Wine,4,65,33,0,0
+88,Genoa,Barcelona,Wool Cloth,3,74,33,0,0
+89,Venice,Alexandria,Bread / Hardtack,10,47,41,0,0
+89,Venice,Naples,Wine,5,75,41,0,0
+89,Venice,Barcelona,Wool Cloth,4,103,41,0,0
+89,Tunis,Alexandria,Bread / Hardtack,10,42,30,0,0
+89,Tunis,Naples,Wine,4,65,30,0,0
+89,Tunis,Barcelona,Wool Cloth,3,77,30,0,0
+89,Naples,Alexandria,Bread / Hardtack,9,43,33,0,0
+89,Naples,Barcelona,Wool Cloth,3,82,33,0,0
+89,Ragusa,Alexandria,Bread / Hardtack,9,41,36,0,0
+89,Ragusa,Naples,Wine,4,69,36,0,0
+89,Ragusa,Barcelona,Wool Cloth,3,107,36,0,0
+89,Genoa,Alexandria,Bread / Hardtack,10,50,33,0,0
+89,Genoa,Naples,Wine,4,65,33,0,0
+89,Genoa,Barcelona,Wool Cloth,3,74,33,0,0
+89,Constantinople,Alexandria,Bread / Hardtack,12,38,49,1,1
+89,Constantinople,Naples,Wine,5,88,11,0,0
+89,Constantinople,Barcelona,Wool Cloth,4,120,11,0,0
+89,Alexandria,Naples,Wine,5,98,84,0,0
+89,Alexandria,Barcelona,Wool Cloth,3,128,84,0,0
+89,Barcelona,Alexandria,Bread / Hardtack,9,53,47,0,0
+89,Barcelona,Naples,Wine,5,78,47,0,0
+90,Tunis,Alexandria,Bread / Hardtack,9,42,31,0,0
+90,Tunis,Naples,Wine,4,65,31,0,0
+90,Tunis,Barcelona,Wool Cloth,3,77,31,0,0
+90,Genoa,Alexandria,Bread / Hardtack,9,50,31,0,0
+90,Genoa,Naples,Wine,4,65,31,0,0
+90,Genoa,Barcelona,Wool Cloth,3,74,31,0,0
+90,Ragusa,Alexandria,Bread / Hardtack,9,41,43,1,1
+90,Ragusa,Naples,Wine,4,69,2,0,0
+90,Ragusa,Barcelona,Wool Cloth,3,107,2,0,0
+90,Constantinople,Alexandria,Bread / Hardtack,12,38,40,1,1
+90,Constantinople,Naples,Wine,5,88,2,0,0
+90,Constantinople,Barcelona,Wool Cloth,3,120,2,0,0
+90,Barcelona,Alexandria,Bread / Hardtack,10,53,30,0,0
+90,Barcelona,Naples,Wine,4,78,30,0,0
+90,Naples,Alexandria,Bread / Hardtack,10,43,33,0,0
+90,Naples,Barcelona,Wool Cloth,3,82,33,0,0
+90,Venice,Alexandria,Bread / Hardtack,11,47,45,0,0
+90,Venice,Naples,Wine,5,75,45,0,0
+90,Venice,Barcelona,Wool Cloth,3,103,45,0,0
+90,Alexandria,Naples,Wine,5,98,44,0,0
+90,Alexandria,Barcelona,Wool Cloth,3,128,44,0,0
+91,Genoa,Alexandria,Bread / Hardtack,10,50,32,0,0
+91,Genoa,Naples,Wine,5,65,32,0,0
+91,Genoa,Barcelona,Wool Cloth,3,74,32,0,0
+91,Tunis,Alexandria,Bread / Hardtack,10,42,43,1,1
+91,Tunis,Naples,Wine,4,65,1,0,0
+91,Tunis,Barcelona,Wool Cloth,3,77,1,0,0
+91,Constantinople,Alexandria,Bread / Hardtack,12,38,40,1,1
+91,Constantinople,Naples,Wine,5,88,2,0,0
+91,Constantinople,Barcelona,Wool Cloth,4,120,2,0,0
+91,Alexandria,Naples,Wine,4,98,79,0,0
+91,Alexandria,Barcelona,Wool Cloth,3,128,79,0,0
+91,Naples,Alexandria,Bread / Hardtack,9,43,48,1,1
+91,Naples,Barcelona,Wool Cloth,3,82,5,0,0
+91,Venice,Alexandria,Bread / Hardtack,11,47,42,0,0
+91,Venice,Naples,Wine,5,75,42,0,0
+91,Venice,Barcelona,Wool Cloth,3,103,42,0,0
+91,Ragusa,Alexandria,Bread / Hardtack,10,41,62,1,1
+91,Ragusa,Naples,Wine,4,69,21,0,0
+91,Ragusa,Barcelona,Wool Cloth,3,107,21,0,0
+91,Barcelona,Alexandria,Bread / Hardtack,9,53,39,0,0
+91,Barcelona,Naples,Wine,5,78,39,0,0
+92,Alexandria,Naples,Wine,5,98,33,0,0
+92,Alexandria,Barcelona,Wool Cloth,3,128,33,0,0
+92,Venice,Alexandria,Bread / Hardtack,11,47,35,0,0
+92,Venice,Naples,Wine,5,75,35,0,0
+92,Venice,Barcelona,Wool Cloth,4,103,35,0,0
+92,Genoa,Alexandria,Bread / Hardtack,10,50,30,0,0
+92,Genoa,Naples,Wine,4,65,30,0,0
+92,Genoa,Barcelona,Wool Cloth,3,74,30,0,0
+92,Barcelona,Alexandria,Bread / Hardtack,10,53,30,0,0
+92,Barcelona,Naples,Wine,4,78,30,0,0
+92,Tunis,Alexandria,Bread / Hardtack,9,42,53,1,1
+92,Tunis,Naples,Wine,5,65,11,0,0
+92,Tunis,Barcelona,Wool Cloth,3,77,11,0,0
+92,Ragusa,Alexandria,Bread / Hardtack,9,41,33,0,0
+92,Ragusa,Naples,Wine,4,69,33,0,0
+92,Ragusa,Barcelona,Wool Cloth,3,107,33,0,0
+92,Naples,Alexandria,Bread / Hardtack,9,43,33,0,0
+92,Naples,Barcelona,Wool Cloth,3,82,33,0,0
+92,Constantinople,Alexandria,Bread / Hardtack,12,38,41,1,1
+92,Constantinople,Naples,Wine,5,88,3,0,0
+92,Constantinople,Barcelona,Wool Cloth,4,120,3,0,0
+93,Venice,Alexandria,Bread / Hardtack,10,47,37,0,0
+93,Venice,Naples,Wine,5,75,37,0,0
+93,Venice,Barcelona,Wool Cloth,4,103,37,0,0
+93,Alexandria,Naples,Wine,5,98,52,0,0
+93,Alexandria,Barcelona,Wool Cloth,3,128,52,0,0
+93,Ragusa,Alexandria,Bread / Hardtack,9,41,48,1,1
+93,Ragusa,Naples,Wine,4,69,7,0,0
+93,Ragusa,Barcelona,Wool Cloth,3,107,7,0,0
+93,Naples,Alexandria,Bread / Hardtack,10,43,31,0,0
+93,Naples,Barcelona,Wool Cloth,3,82,31,0,0
+93,Constantinople,Alexandria,Bread / Hardtack,11,38,42,1,1
+93,Constantinople,Naples,Wine,5,88,4,0,0
+93,Constantinople,Barcelona,Wool Cloth,4,120,4,0,0
+93,Genoa,Alexandria,Bread / Hardtack,9,50,32,0,0
+93,Genoa,Naples,Wine,4,65,32,0,0
+93,Genoa,Barcelona,Wool Cloth,3,74,32,0,0
+93,Tunis,Alexandria,Bread / Hardtack,9,42,39,0,0
+93,Tunis,Naples,Wine,4,65,39,0,0
+93,Tunis,Barcelona,Wool Cloth,3,77,39,0,0
+93,Barcelona,Alexandria,Bread / Hardtack,10,53,33,0,0
+93,Barcelona,Naples,Wine,5,78,33,0,0
+94,Venice,Alexandria,Bread / Hardtack,11,47,38,0,0
+94,Venice,Naples,Wine,5,75,38,0,0
+94,Venice,Barcelona,Wool Cloth,3,103,38,0,0
+94,Genoa,Alexandria,Bread / Hardtack,9,50,37,0,0
+94,Genoa,Naples,Wine,5,65,37,0,0
+94,Genoa,Barcelona,Wool Cloth,3,74,37,0,0
+94,Ragusa,Alexandria,Bread / Hardtack,9,41,50,1,1
+94,Ragusa,Naples,Wine,4,69,9,0,0
+94,Ragusa,Barcelona,Wool Cloth,3,107,9,0,0
+94,Barcelona,Alexandria,Bread / Hardtack,10,53,30,0,0
+94,Barcelona,Naples,Wine,4,78,30,0,0
+94,Tunis,Alexandria,Bread / Hardtack,9,42,37,0,0
+94,Tunis,Naples,Wine,4,65,37,0,0
+94,Tunis,Barcelona,Wool Cloth,3,77,37,0,0
+94,Constantinople,Alexandria,Bread / Hardtack,11,38,41,1,1
+94,Constantinople,Naples,Wine,5,88,3,0,0
+94,Constantinople,Barcelona,Wool Cloth,3,120,3,0,0
+94,Alexandria,Naples,Wine,4,98,75,0,0
+94,Alexandria,Barcelona,Wool Cloth,3,128,75,0,0
+94,Naples,Alexandria,Bread / Hardtack,10,43,41,0,0
+94,Naples,Barcelona,Wool Cloth,3,82,41,0,0
+95,Ragusa,Alexandria,Bread / Hardtack,9,41,33,0,0
+95,Ragusa,Naples,Wine,4,69,33,0,0
+95,Ragusa,Barcelona,Wool Cloth,3,107,33,0,0
+95,Tunis,Alexandria,Bread / Hardtack,9,42,32,0,0
+95,Tunis,Naples,Wine,4,65,32,0,0
+95,Tunis,Barcelona,Wool Cloth,3,77,32,0,0
+95,Constantinople,Alexandria,Bread / Hardtack,10,38,35,0,0
+95,Constantinople,Naples,Wine,5,88,35,0,0
+95,Constantinople,Barcelona,Wool Cloth,4,120,35,0,0
+95,Genoa,Alexandria,Bread / Hardtack,10,50,31,0,0
+95,Genoa,Naples,Wine,4,65,31,0,0
+95,Genoa,Barcelona,Wool Cloth,3,74,31,0,0
+95,Venice,Alexandria,Bread / Hardtack,9,47,33,0,0
+95,Venice,Naples,Wine,4,75,33,0,0
+95,Venice,Barcelona,Wool Cloth,3,103,33,0,0
+95,Barcelona,Alexandria,Bread / Hardtack,10,53,35,0,0
+95,Barcelona,Naples,Wine,4,78,35,0,0
+95,Alexandria,Naples,Wine,5,98,41,0,0
+95,Alexandria,Barcelona,Wool Cloth,3,128,41,0,0
+95,Naples,Alexandria,Bread / Hardtack,10,43,43,1,1
+95,Naples,Barcelona,Wool Cloth,3,82,0,0,0
+96,Ragusa,Alexandria,Bread / Hardtack,10,41,30,0,0
+96,Ragusa,Naples,Wine,4,69,30,0,0
+96,Ragusa,Barcelona,Wool Cloth,3,107,30,0,0
+96,Constantinople,Alexandria,Bread / Hardtack,10,38,36,0,0
+96,Constantinople,Naples,Wine,5,88,36,0,0
+96,Constantinople,Barcelona,Wool Cloth,3,120,36,0,0
+96,Alexandria,Naples,Wine,4,98,31,0,0
+96,Alexandria,Barcelona,Wool Cloth,3,128,31,0,0
+96,Genoa,Alexandria,Bread / Hardtack,9,50,30,0,0
+96,Genoa,Naples,Wine,4,65,30,0,0
+96,Genoa,Barcelona,Wool Cloth,3,74,30,0,0
+96,Naples,Alexandria,Bread / Hardtack,10,43,40,0,0
+96,Naples,Barcelona,Wool Cloth,3,82,40,0,0
+96,Tunis,Alexandria,Bread / Hardtack,10,42,31,0,0
+96,Tunis,Naples,Wine,4,65,31,0,0
+96,Tunis,Barcelona,Wool Cloth,3,77,31,0,0
+96,Venice,Alexandria,Bread / Hardtack,10,47,35,0,0
+96,Venice,Naples,Wine,4,75,35,0,0
+96,Venice,Barcelona,Wool Cloth,3,103,35,0,0
+96,Barcelona,Alexandria,Bread / Hardtack,10,53,33,0,0
+96,Barcelona,Naples,Wine,4,78,33,0,0
+97,Venice,Alexandria,Bread / Hardtack,9,47,31,0,0
+97,Venice,Naples,Wine,4,75,31,0,0
+97,Venice,Barcelona,Wool Cloth,3,103,31,0,0
+97,Naples,Alexandria,Bread / Hardtack,10,43,36,0,0
+97,Naples,Barcelona,Wool Cloth,3,82,36,0,0
+97,Alexandria,Naples,Wine,5,98,31,0,0
+97,Alexandria,Barcelona,Wool Cloth,3,128,31,0,0
+97,Barcelona,Alexandria,Bread / Hardtack,9,53,30,0,0
+97,Barcelona,Naples,Wine,4,78,30,0,0
+97,Genoa,Alexandria,Bread / Hardtack,9,50,36,0,0
+97,Genoa,Naples,Wine,5,65,36,0,0
+97,Genoa,Barcelona,Wool Cloth,3,74,36,0,0
+97,Ragusa,Alexandria,Bread / Hardtack,9,41,54,1,1
+97,Ragusa,Naples,Wine,4,69,13,0,0
+97,Ragusa,Barcelona,Wool Cloth,3,107,13,0,0
+97,Constantinople,Alexandria,Bread / Hardtack,10,38,39,1,1
+97,Constantinople,Naples,Wine,5,88,1,0,0
+97,Constantinople,Barcelona,Wool Cloth,3,120,1,0,0
+97,Tunis,Alexandria,Bread / Hardtack,9,42,32,0,0
+97,Tunis,Naples,Wine,4,65,32,0,0
+97,Tunis,Barcelona,Wool Cloth,3,77,32,0,0
+98,Alexandria,Naples,Wine,4,98,46,0,0
+98,Alexandria,Barcelona,Wool Cloth,3,128,46,0,0
+98,Ragusa,Alexandria,Bread / Hardtack,10,41,35,0,0
+98,Ragusa,Naples,Wine,4,69,35,0,0
+98,Ragusa,Barcelona,Wool Cloth,3,107,35,0,0
+98,Barcelona,Alexandria,Bread / Hardtack,10,53,39,0,0
+98,Barcelona,Naples,Wine,4,78,39,0,0
+98,Naples,Alexandria,Bread / Hardtack,10,43,33,0,0
+98,Naples,Barcelona,Wool Cloth,3,82,33,0,0
+98,Venice,Alexandria,Bread / Hardtack,9,47,47,1,1
+98,Venice,Naples,Wine,5,75,0,0,0
+98,Venice,Barcelona,Wool Cloth,3,103,0,0,0
+98,Genoa,Alexandria,Bread / Hardtack,9,50,30,0,0
+98,Genoa,Naples,Wine,4,65,30,0,0
+98,Genoa,Barcelona,Wool Cloth,3,74,30,0,0
+98,Tunis,Alexandria,Bread / Hardtack,10,42,32,0,0
+98,Tunis,Naples,Wine,4,65,32,0,0
+98,Tunis,Barcelona,Wool Cloth,3,77,32,0,0
+98,Constantinople,Alexandria,Bread / Hardtack,11,38,39,1,1
+98,Constantinople,Naples,Wine,5,88,1,0,0
+98,Constantinople,Barcelona,Wool Cloth,3,120,1,0,0
+99,Naples,Alexandria,Bread / Hardtack,9,43,30,0,0
+99,Naples,Barcelona,Wool Cloth,3,82,30,0,0
+99,Tunis,Alexandria,Bread / Hardtack,9,42,32,0,0
+99,Tunis,Naples,Wine,4,65,32,0,0
+99,Tunis,Barcelona,Wool Cloth,3,77,32,0,0
+99,Barcelona,Alexandria,Bread / Hardtack,9,53,34,0,0
+99,Barcelona,Naples,Wine,4,78,34,0,0
+99,Venice,Alexandria,Bread / Hardtack,10,47,30,0,0
+99,Venice,Naples,Wine,4,75,30,0,0
+99,Venice,Barcelona,Wool Cloth,3,103,30,0,0
+99,Ragusa,Alexandria,Bread / Hardtack,9,41,73,1,1
+99,Ragusa,Naples,Wine,4,69,32,0,0
+99,Ragusa,Barcelona,Wool Cloth,3,107,32,0,0
+99,Constantinople,Alexandria,Bread / Hardtack,10,38,33,0,0
+99,Constantinople,Naples,Wine,5,88,33,0,0
+99,Constantinople,Barcelona,Wool Cloth,3,120,33,0,0
+99,Genoa,Alexandria,Bread / Hardtack,10,50,31,0,0
+99,Genoa,Naples,Wine,4,65,31,0,0
+99,Genoa,Barcelona,Wool Cloth,3,74,31,0,0
+99,Alexandria,Naples,Wine,4,98,63,0,0
+99,Alexandria,Barcelona,Wool Cloth,3,128,63,0,0
+100,Constantinople,Alexandria,Bread / Hardtack,9,38,32,0,0
+100,Constantinople,Naples,Wine,4,88,32,0,0
+100,Constantinople,Barcelona,Wool Cloth,3,120,32,0,0
+100,Naples,Alexandria,Bread / Hardtack,9,43,49,1,1
+100,Naples,Barcelona,Wool Cloth,3,82,6,0,0
+100,Barcelona,Alexandria,Bread / Hardtack,10,53,34,0,0
+100,Barcelona,Naples,Wine,4,78,34,0,0
+100,Tunis,Alexandria,Bread / Hardtack,9,42,35,0,0
+100,Tunis,Naples,Wine,4,65,35,0,0
+100,Tunis,Barcelona,Wool Cloth,3,77,35,0,0
+100,Genoa,Alexandria,Bread / Hardtack,9,50,30,0,0
+100,Genoa,Naples,Wine,4,65,30,0,0
+100,Genoa,Barcelona,Wool Cloth,3,74,30,0,0
+100,Venice,Alexandria,Bread / Hardtack,10,47,34,0,0
+100,Venice,Naples,Wine,4,75,34,0,0
+100,Venice,Barcelona,Wool Cloth,3,103,34,0,0
+100,Ragusa,Alexandria,Bread / Hardtack,9,41,58,1,1
+100,Ragusa,Naples,Wine,4,69,17,0,0
+100,Ragusa,Barcelona,Wool Cloth,3,107,17,0,0
+100,Alexandria,Naples,Wine,5,98,52,0,0
+100,Alexandria,Barcelona,Wool Cloth,3,128,52,0,0
