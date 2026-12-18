@@ -42,7 +42,7 @@ def _chart_exports(result: dict[str, Any], chart_dir: Path) -> None:
         ax.grid(alpha=0.25)
         ax.legend(ncol=4, fontsize=8)
         fig.tight_layout()
-        fig.savefig(chart_dir / filename, dpi=130)
+        fig.savefig(chart_dir / f"{result['name']}_{filename}", dpi=130)
         plt.close(fig)
 
     line_chart("wealth", "City Wealth Over Time", "Coins", "wealth_over_time.png")
@@ -61,7 +61,7 @@ def _chart_exports(result: dict[str, Any], chart_dir: Path) -> None:
     ax.set_xticks(tick_rounds, [str(rounds[index]) for index in tick_rounds])
     fig.colorbar(image, ax=ax, label="Fulfillment")
     fig.tight_layout()
-    fig.savefig(chart_dir / "fulfillment_heatmap.png", dpi=130)
+    fig.savefig(chart_dir / f"{result['name']}_fulfillment_heatmap.png", dpi=130)
     plt.close(fig)
 
     global_by_round: dict[int, list[dict[str, Any]]] = defaultdict(list)
@@ -83,7 +83,7 @@ def _chart_exports(result: dict[str, Any], chart_dir: Path) -> None:
     axes[-1].set_xlabel("Round")
     axes[0].legend(ncol=5, fontsize=6)
     fig.tight_layout()
-    fig.savefig(chart_dir / "global_stock_trends.png", dpi=130)
+    fig.savefig(chart_dir / f"{result['name']}_global_stock_trends.png", dpi=130)
     plt.close(fig)
 
     final_items = [item["name"] for item in result["items"] if item["tier"] == "final"]
@@ -101,7 +101,7 @@ def _chart_exports(result: dict[str, Any], chart_dir: Path) -> None:
     ax.legend()
     ax.grid(axis="y", alpha=0.2)
     fig.tight_layout()
-    fig.savefig(chart_dir / "prod_vs_cons_final.png", dpi=130)
+    fig.savefig(chart_dir / f"{result['name']}_prod_vs_cons_final.png", dpi=130)
     plt.close(fig)
 
     selected_rounds = sorted(set(
@@ -125,7 +125,7 @@ def _chart_exports(result: dict[str, Any], chart_dir: Path) -> None:
     ax.set_xticks(range(len(selected_rounds)), selected_rounds)
     fig.colorbar(image, ax=ax, label="Price ratio")
     fig.tight_layout()
-    fig.savefig(chart_dir / "price_ratio_heatmap.png", dpi=130)
+    fig.savefig(chart_dir / f"{result['name']}_price_ratio_heatmap.png", dpi=130)
     plt.close(fig)
 
     coin_matrix = np.zeros((len(cities), len(cities)))
@@ -141,7 +141,7 @@ def _chart_exports(result: dict[str, Any], chart_dir: Path) -> None:
     ax.set_yticks(range(len(cities)), cities)
     fig.colorbar(image, ax=ax, label="Coins transferred")
     fig.tight_layout()
-    fig.savefig(chart_dir / "trade_volume_matrix.png", dpi=130)
+    fig.savefig(chart_dir / f"{result['name']}_trade_volume_matrix.png", dpi=130)
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(12, 7))
@@ -161,7 +161,7 @@ def _chart_exports(result: dict[str, Any], chart_dir: Path) -> None:
     ax.grid(alpha=0.2)
     ax.legend(ncol=3, fontsize=6)
     fig.tight_layout()
-    fig.savefig(chart_dir / "workshop_levels_timeline.png", dpi=130)
+    fig.savefig(chart_dir / f"{result['name']}_workshop_levels_timeline.png", dpi=130)
     plt.close(fig)
 
 

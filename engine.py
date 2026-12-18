@@ -484,6 +484,23 @@ class Simulation:
                         pp_available * (1 - self.config["UNPAID_UPKEEP_PP_PENALTY"])
                     )
                     self._say(f"  PP penalty applied: {pp_available} available")
+                key_items = {
+                    item["name"] for item in self.items if item["isEssential"]
+                } | set(city["rawGeneration"])
+                for workshop_name in city["workshops"]:
+                    key_items.update(
+                        recipe[0]
+                        for recipe in self.workshop_by_name[workshop_name]["recipes"]
+                    )
+                key_stock_summary = ", ".join(
+                    f"{item['name']}={city['stocks'][item['name']]}"
+                    for item in self.items
+                    if item["name"] in key_items
+                )
+                self._say(
+                    f"  TURN START SNAPSHOT: PP={pp_available}; "
+                    f"key stocks: {key_stock_summary}"
+                )
                 for item_name, qty in city["rawGeneration"].items():
                     city["stocks"][item_name] += qty
                     self._say(f"  RAW {city_name}: +{qty} {item_name}")
