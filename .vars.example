@@ -26,6 +26,11 @@ K_DIST=0.0005
 # Production priority
 NEED_FACTOR_FLOOR=0.1
 
+# Production capacity: positive integers; partial 1:1 batches use the full PP cost.
+# Older configs without these entries use 1.
+RAW_GENERATION_MULT=100
+WORKSHOP_BATCH_SIZE=100
+
 # Coin sinks and upkeep
 WORKSHOP_UPKEEP_PER_LEVEL=12
 WEALTH_DECAY_RATE=0.04

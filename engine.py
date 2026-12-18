@@ -95,6 +95,14 @@ class Simulation:
         self.seed = seed
         self.rng = random.Random(seed)
         self.config = load_config(config_path)
+        multipliers = {}
+        for key in ("RAW_GENERATION_MULT", "WORKSHOP_BATCH_SIZE"):
+            value = self.config.get(key, 1)
+            if not math.isfinite(value) or value < 1 or not float(value).is_integer():
+                raise ValueError(f"{key} must be a positive integer.")
+            multipliers[key] = int(value)
+        self.raw_generation_mult = multipliers["RAW_GENERATION_MULT"]
+        self.workshop_batch_size = multipliers["WORKSHOP_BATCH_SIZE"]
         self.data = load_data(data_dir)
         self.items = self.data["items"]
         self.item_by_name = {item["name"]: item for item in self.items}
@@ -218,7 +226,7 @@ class Simulation:
                 workshop_inputs[input_name] += min(
                     quotas[workshop_name] // cost,
                     pp // cost,
-                )
+                ) * self.workshop_batch_size
         for tier, item_names in (
             (1, essentials),
             (2, list(workshop_inputs)),
@@ -283,14 +291,15 @@ class Simulation:
             if best is None:
                 break
             score, workshop_name, input_name, output_name, cost = best
-            city["stocks"][input_name] -= 1
-            city["stocks"][output_name] += 1
+            qty = min(self.workshop_batch_size, city["stocks"][input_name])
+            city["stocks"][input_name] -= qty
+            city["stocks"][output_name] += qty
             pp -= cost
             used += cost
             quotas[workshop_name] -= cost
-            self.round_produced[output_name] += 1
+            self.round_produced[output_name] += qty
             self._say(
-                f"  PRODUCE {city_name}: {workshop_name} crafted 1 {output_name} "
+                f"  PRODUCE {city_name}: {workshop_name} crafted {qty} {output_name} "
                 f"from {input_name} (priority={score:.4f}, PP={cost})"
             )
         return used
@@ -502,6 +511,7 @@ class Simulation:
                     f"key stocks: {key_stock_summary}"
                 )
                 for item_name, qty in city["rawGeneration"].items():
+                    qty *= self.raw_generation_mult
                     city["stocks"][item_name] += qty
                     self.round_produced[item_name] += qty
                     self._say(f"  RAW {city_name}: +{qty} {item_name}")

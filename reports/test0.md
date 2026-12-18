@@ -3,7 +3,7 @@
 ## Run and outcome
 
 - Command: `.venv\Scripts\python.exe cli.py --name test0 --rounds 100 --seed 888035835`
-- Configuration: `.vars` was an exact copy of [`.vars.example`](../.vars.example); input data and engine are the checked-in snapshot.
+- Configuration: `.vars` was an exact copy of `.vars.example` at commit `e7cb1b6`; input data and engine were that baseline snapshot. The current example configuration has since changed.
 - The complete simulation history reproduced exactly with the same seed in the restored virtual environment.
 - The run completed, but the economy failed: all eight cities began shrinking on turn 2 and remained below 60% aggregate essential fulfillment for every remaining turn.
 - Population fell from 9,200 initially to 1,606 on turn 100. Seven cities hit the configured floor of 200; Constantinople ended at 206. The floor prevents actual extinction, so it must not be mistaken for recovery.
@@ -76,4 +76,4 @@ These are hypotheses for controlled follow-up tests, not fixes established by te
 
 ## Artifacts
 
-The four run CSVs and generated summary are committed under [`runs/test0_20261218_185633`](../runs/test0_20261218_185633). The full history JSON, event log and eight charts are also present there locally but remain ignored by Git; rerun the command above to regenerate them. No balancing changes were made in test 0.
+The four run CSVs and generated summary are committed under [`runs/test0_20261218_185633`](../runs/test0_20261218_185633). The full history JSON, event log and eight charts are also present there locally but remain ignored by Git. To reproduce the original run with the current engine, provide the original `.vars.example` from commit `e7cb1b6` using `--config`; the production multipliers default to 1 when absent. No balancing changes were made in test 0.
