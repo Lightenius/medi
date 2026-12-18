@@ -1,0 +1,24 @@
+round,city,workshop,old_level,new_level,cost,step1_pct,step2_pct
+1,Genoa,Cannon Foundry,1,2,400,74.8579,74.8579
+1,Alexandria,Bakery,1,2,400,20.1201,20.1201
+1,Naples,Presshouse,1,2,400,100.0,100.0
+1,Tunis,Kiln,1,2,400,100.0,100.0
+1,Barcelona,Weaver,1,2,400,66.5853,66.5853
+1,Venice,Mint,1,2,400,50.0,50.0
+1,Constantinople,Silk Weaver,1,2,400,50.0,50.0
+2,Venice,Carpenter / Shipyard,1,2,400,50.0,66.6667
+2,Naples,Winery / Brewery,1,2,400,100.0,100.0
+2,Genoa,Smelter,1,2,400,100.0,100.0
+2,Tunis,Tannery,1,2,400,100.0,100.0
+2,Ragusa,Sawmill,1,2,400,100.0,100.0
+3,Ragusa,Smithy,1,2,400,100.0,100.0
+4,Ragusa,Sawmill,2,3,900,100.0,100.0
+4,Alexandria,Mill,1,2,400,100.0,100.0
+6,Barcelona,Spinner,1,2,400,100.0,100.0
+6,Genoa,Cannon Foundry,2,3,900,100.0,100.0
+8,Ragusa,Smithy,2,3,900,100.0,100.0
+12,Ragusa,Sawmill,3,4,1800,100.0,100.0
+14,Naples,Presshouse,2,3,900,100.0,100.0
+16,Ragusa,Smithy,3,4,1800,100.0,100.0
+24,Ragusa,Sawmill,4,5,3200,100.0,100.0
+43,Ragusa,Smithy,4,5,3200,100.0,100.0
