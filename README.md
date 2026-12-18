@@ -27,7 +27,7 @@ Each run is written to a timestamped folder under `runs/`, including the event l
 python web.py
 ```
 
-Open <http://127.0.0.1:5000>. Runs are computed in full before playback; the UI can also load histories from `runs/`.
+Open <http://127.0.0.1:5000>. Runs are computed in full before playback; the saved-run menu discovers histories recursively under timestamped folders in `runs/`. Select a city to see its current local item prices alongside stock. The global economy panel reports cumulative production-to-consumption coverage on a 0–1 scale.
 
 ## Reproducibility
 

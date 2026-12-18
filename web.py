@@ -36,10 +36,27 @@ def asset(filename: str):
 
 @app.get("/api/runs")
 def list_runs():
-    RUNS_DIR.mkdir(exist_ok=True)
+    RUNS_DIR.mkdir(parents=True, exist_ok=True)
+    runs_root = RUNS_DIR.resolve()
     histories = []
-    for path in sorted(RUNS_DIR.glob("*_history.json"), key=lambda item: item.stat().st_mtime, reverse=True):
-        histories.append({"filename": path.name, "name": path.stem.removesuffix("_history")})
+    for path in RUNS_DIR.rglob("*_history.json"):
+        try:
+            resolved_path = path.resolve(strict=True)
+            relative_path = resolved_path.relative_to(runs_root).as_posix()
+        except (OSError, ValueError):
+            continue
+        if not resolved_path.is_file():
+            continue
+        histories.append({
+            "filename": path.name,
+            "name": path.stem.removesuffix("_history"),
+            "run": path.parent.name,
+            "path": relative_path,
+            "modified": resolved_path.stat().st_mtime,
+        })
+    histories.sort(key=lambda item: item["modified"], reverse=True)
+    for history in histories:
+        del history["modified"]
     return jsonify(histories)
 
 
@@ -61,12 +78,25 @@ def run():
     return jsonify({"history": result, "saved": output_dir.name})
 
 
+@app.get("/api/history")
 @app.get("/api/history/<path:filename>")
-def get_history(filename: str):
-    if Path(filename).name != filename or not filename.endswith("_history.json"):
+def get_history(filename: str | None = None):
+    relative_filename = filename or request.args.get("path", "")
+    if (
+        not relative_filename.endswith("_history.json")
+        or "\\" in relative_filename
+    ):
         return jsonify({"error": "Invalid history filename."}), 400
-    path = (RUNS_DIR / filename).resolve()
-    if path.parent != RUNS_DIR.resolve() or not path.is_file():
+    relative_path = Path(relative_filename)
+    if relative_path.is_absolute() or ".." in relative_path.parts:
+        return jsonify({"error": "Invalid history filename."}), 400
+    runs_root = RUNS_DIR.resolve()
+    path = (runs_root / relative_path).resolve()
+    try:
+        path.relative_to(runs_root)
+    except ValueError:
+        return jsonify({"error": "Invalid history filename."}), 400
+    if not path.is_file():
         return jsonify({"error": "Saved history not found."}), 404
     try:
         with path.open(encoding="utf-8") as source:

@@ -11,7 +11,9 @@ async function loadRuns() {
   const runs = await response.json();
   const select = $("#saved-runs");
   select.replaceChildren(new Option("Saved histories…", ""));
-  runs.forEach((run) => select.add(new Option(`${run.name} · ${run.filename}`, run.filename)));
+  runs.forEach((run) => {
+    select.add(new Option(`${run.name} · ${run.run}`, run.path));
+  });
 }
 
 function installHistory(history) {
@@ -72,14 +74,24 @@ function renderCity(snapshot) {
     ` · quota ${workshop.quota} · upkeep ${workshop.upkeep}` +
     (workshop.last_upgrade ? `<br>Last upgrade: ${workshop.last_upgrade.step1_pct}% / ${workshop.last_upgrade.step2_pct}%` : "") +
     "</div>").join("");
-  const multiplier = { raw: 1, primary: 3, final: 7 };
+  const config = state.history.config || {};
+  const tierMultipliers = {
+    raw: config.TIER_MULT_RAW ?? 1,
+    primary: config.TIER_MULT_PRIMARY ?? 3,
+    final: config.TIER_MULT_FINAL ?? 7,
+  };
+  const priceMin = config.PRICE_MIN_MULT ?? 0.5;
+  const priceMax = config.PRICE_MAX_MULT ?? 2.5;
   const rows = state.history.items.map((item) => {
     const center = city.balance_centers?.[item.name]
-      ?? city.population * item.baseBalance * multiplier[item.tier];
+      ?? city.population * item.baseBalance * tierMultipliers[item.tier];
     const qty = city.stocks[item.name] || 0;
     const ratio = qty / Math.max(1, center);
     const cls = ratio < 0.9 ? "stock-low" : ratio > 1.3 ? "stock-high" : "stock-balanced";
-    return `<tr><td class="${cls}">${esc(item.name)}</td><td class="${cls}">${qty}</td></tr>`;
+    const priceMultiplier = Math.min(priceMax, Math.max(priceMin, center / Math.max(1, qty)));
+    const localPrice = item.baseValue * priceMultiplier;
+    return `<tr><td class="${cls}">${esc(item.name)}</td><td class="${cls}">${qty}</td>` +
+      `<td>${localPrice.toFixed(2)}</td></tr>`;
   }).join("");
   const events = (city.events || []).join("\n");
   content.innerHTML = `<h2 class="city-heading">${esc(city.name)} · Round ${state.round}</h2>
@@ -89,7 +101,7 @@ function renderCity(snapshot) {
     <span>Essential fulfillment</span><strong>${(fulfillment * 100).toFixed(1)}%</strong></div>
     <div class="fulfillment-track"><div class="fulfillment-fill" style="width:${fulfillment * 100}%"></div></div>
     <h3>Workshops</h3>${workshops}<h3>Inventory</h3>
-    <table class="inventory"><thead><tr><th>Item</th><th>Stock</th></tr></thead><tbody>${rows}</tbody></table>
+    <table class="inventory"><thead><tr><th>Item</th><th>Stock</th><th>Local price</th></tr></thead><tbody>${rows}</tbody></table>
     <h3>City event log</h3><div class="event-log">${esc(events || "No events for this city.")}</div>`;
 }
 
@@ -109,22 +121,32 @@ function renderEconomy(snapshot) {
     const stats = roundStats[item.name];
     let cumulativeProduced = 0;
     let cumulativeConsumed = 0;
+    const nativeGeneration = item.tier === "raw"
+      ? state.history.cities.reduce(
+        (total, city) => total + (city.rawGeneration?.[item.name] || 0), 0,
+      )
+      : 0;
     for (let round = 1; round <= state.round; round += 1) {
       const history = historyByItem.get(`${round}:${item.name}`);
       if (history) {
-        cumulativeProduced += history.produced;
+        cumulativeProduced += Math.max(history.produced, nativeGeneration);
         cumulativeConsumed += history.consumed;
       }
     }
+    const producedThisRound = Math.max(stats.produced, nativeGeneration);
+    const productionCoverage = Math.min(
+      1,
+      cumulativeProduced / Math.max(1, cumulativeConsumed),
+    );
     const ratio = stats.avg_tx_price == null ? "—" : (stats.avg_tx_price / item.baseValue).toFixed(2);
-    return `<tr><td>${esc(item.name)}</td><td>${stats.stock}</td><td>+${stats.produced}</td>
-      <td>−${stats.consumed}</td><td>${cumulativeProduced}/${cumulativeConsumed}</td><td>${ratio}</td></tr>`;
+    return `<tr><td>${esc(item.name)}</td><td>${stats.stock}</td><td>+${producedThisRound}</td>
+      <td>−${stats.consumed}</td><td>${productionCoverage.toFixed(2)}</td><td>${ratio}</td></tr>`;
   }).join("");
-  $("#economy-content").innerHTML = `<p>Round ${state.round} · stock / produced / consumed / cumulative P:C / price ratio</p>
+  $("#economy-content").innerHTML = `<p>Round ${state.round} · stock / produced / consumed / cumulative P:C coverage (0–1) / price ratio</p>
     <div class="tabs">${["all", "raw", "primary", "final"].map((filter) =>
       `<button data-filter="${filter}" class="${state.filter === filter ? "active" : ""}">${filter}</button>`
     ).join("")}</div>
-    <table class="economy-table"><thead><tr><th>Item</th><th>Stock</th><th>Prod</th><th>Cons</th><th>P:C</th><th>Price</th></tr></thead>
+    <table class="economy-table"><thead><tr><th>Item</th><th>Stock</th><th>Prod</th><th>Cons</th><th>P:C (0–1)</th><th>Price</th></tr></thead>
     <tbody>${rows}</tbody></table>`;
   $("#economy-content").querySelectorAll("[data-filter]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -204,7 +226,7 @@ $("#saved-runs").addEventListener("change", async (event) => {
   if (!event.target.value) return;
   status("Loading saved history…");
   try {
-    const response = await fetch(`/api/history/${encodeURIComponent(event.target.value)}`);
+    const response = await fetch(`/api/history?path=${encodeURIComponent(event.target.value)}`);
     const body = await response.json();
     if (!response.ok) throw new Error(body.error || "Unable to load history.");
     installHistory(body.history);

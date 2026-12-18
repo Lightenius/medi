@@ -503,6 +503,7 @@ class Simulation:
                 )
                 for item_name, qty in city["rawGeneration"].items():
                     city["stocks"][item_name] += qty
+                    self.round_produced[item_name] += qty
                     self._say(f"  RAW {city_name}: +{qty} {item_name}")
                 tax_income = round(city["population"] * self.config["TAX_PER_POP"])
                 city["wealth"] += tax_income
