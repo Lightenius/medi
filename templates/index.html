@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mediterranean Trade Simulation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar frame">
+      <div class="brand">MEDITERRANEAN <span>TRADE &amp; ECONOMY</span></div>
+      <form id="run-form">
+        <label>Name <input id="sim-name" name="name" value="baseline" maxlength="80" required></label>
+        <label>Rounds <input id="round-count" name="rounds" type="number" min="1" max="1000" value="30" required></label>
+        <label>Seed <input id="seed" name="seed" type="number" value="42" required></label>
+        <button type="submit" id="run-button">Run Simulation</button>
+      </form>
+      <label class="load-label">Load
+        <select id="saved-runs"><option value="">Saved histories…</option></select>
+      </label>
+      <span id="status" role="status">Ready</span>
+    </header>
+
+    <section class="map" aria-label="Mediterranean trade map">
+      <svg id="route-layer" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div id="city-pins"></div>
+      <aside id="city-panel" class="side-panel frame hidden">
+        <button class="close" id="close-city" aria-label="Close city details">×</button>
+        <div id="city-content"></div>
+      </aside>
+      <aside id="economy-panel" class="economy-panel frame">
+        <button class="close" id="toggle-economy" aria-label="Toggle global economy">−</button>
+        <h2>Global Economy</h2>
+        <div id="economy-content">Run or load a simulation to inspect the market.</div>
+      </aside>
+      <button id="routes-toggle" class="route-toggle frame" aria-pressed="false">Trade routes: off</button>
+    </section>
+
+    <footer class="playback frame">
+      <button id="start" title="Start">|&lt; Start</button>
+      <button id="prev" title="Previous round">&lt; Prev</button>
+      <label class="round-control">Round <input type="range" id="round-slider" min="0" max="0" value="0">
+        <output id="round-label">No simulation</output>
+      </label>
+      <button id="next" title="Next round">Next &gt;</button>
+      <button id="end" title="End">End &gt;|</button>
+    </footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>

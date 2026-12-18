@@ -1,0 +1,9 @@
+.vars
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+.vscode/
+/map.png
+/ui_box.png
+/font.ttf
